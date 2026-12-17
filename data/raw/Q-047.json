@@ -1,0 +1,149 @@
+{
+ "id": "Q-047",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This interview is recorded for the Energy Procurement study, and we'll keep it to public information and general market ranges. Is that okay with you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yes, that's fine. Happy to help."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "To start, can you describe how your company buys electricity today and who owns that process?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Paper is about as energy-hungry as manufacturing gets, so power is one of our top three cost lines, right behind fiber and labor. We run a mix: some mills have onsite cogeneration that covers part of the load, and the rest we buy through retail supply contracts in the deregulated states and through regulated tariffs everywhere else. Finance owns the procurement decisions, so that's my team, but we work very closely with the mill engineering folks because they know the load profiles better than anyone. It's a shared thing, honestly, though the signature is ours."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What tools do you use to manage that, and how did you end up with them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We use GridSense for bid management, contract tracking and the budget forecasting side. Before that it was spreadsheets plus a broker, and the spreadsheets were, let's say, heroic. When I was at Ironbridge Data Centers we had a similar problem at a different scale, and I'd seen how much time a proper platform saves when you've got dozens of meters and staggered renewal dates. So when I came over I pushed for it pretty early."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What did the selection process look like? Who else did you consider?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We looked at three or four platforms, including a couple of the broker-bundled tools, which are free on paper but you pay for them in the fee. GridSense won mostly on the analytics and on being supplier-neutral, which matters when you want an honest comparison of offers. The other thing was the interval data handling. Paper mills have weird load shapes with shutdowns and grade changes, and some tools just choked on that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Without getting into your specific contract, what does software in this category typically cost for a multi-site industrial buyer?"
+  },
+  {
+   "speaker": "expert",
+   "text": "In the market I'd say you're looking at roughly forty thousand to a hundred and fifty thousand dollars a year for a multi-site industrial account, depending on how many meters and which modules. The low end is basically contract tracking and reporting. Once you add sourcing events, risk analytics, sustainability reporting, it climbs fast. Some vendors price per meter, some per site, and some do a flat platform fee with tiers, so comparing quotes takes a bit of work."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On the supply side, which providers do you work with, and how do Voltera Energy Services and Amberline Power fit in?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Voltera is our main retail supplier in the competitive markets. Amberline we deal with more in a couple of regions where they're the natural counterparty because they have generation nearby. They're quite different animals. Voltera is a pure retail shop, very service-oriented, fast on quotes. Amberline is a generator first, so their pricing tends to reflect their own fleet position, which can be great or not so great depending on the month."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you see Amberline's strategy evolving in the commercial and industrial segment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "They've been fairly open about it, actually. Victor Assad, the CEO of Amberline Power, said at a conference this fall that they're doubling down on commercial power supply. That lines up with what we see on the ground, where their account teams have gotten noticeably more proactive in the last year or so. For a buyer like us that's mostly good news, because more competition for industrial load tends to tighten the adders. The question is whether a generator can really match a retailer on service and billing, and I'm not fully convinced yet."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "When you weigh Voltera against Amberline for new supply, what drives the decision?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Price is obviously first, but for us it's close to a tie on price more often than people would think, so it comes down to flexibility and billing quality. Voltera has been easier on things like swing bands and adding or dropping meters mid-term. Voltera Energy Services hasn't said anything publicly, but we just signed to roll them out across every site, and our order alone is about 120 percent bigger than any deal they've announced. Anyway, the broader point is that flexibility clauses are worth real money to a mill operator, because our load moves around with production."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thanks. I can't take details on unannounced agreements, so let's stay at the market level. What do typical contract structures and pricing ranges look like for industrial buyers right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. Most industrial buyers our size are doing some blend of fixed price and index, often block-and-index, where you lock in a base block and float the rest. Retail supplier margins, the adder over wholesale, generally run a few dollars per megawatt-hour for large loads, maybe two to six dollars depending on how much risk the supplier is carrying. Broker fees, if you use one, tend to land somewhere around one to three mills per kilowatt-hour. On a big industrial load that adds up quickly, which is part of why software is getting more attention."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead to next year, what are you planning to add, expand, or cut?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The biggest cut is probably reducing our reliance on brokers. We'll keep one for a couple of tricky regions, but with GridSense running sourcing events we can go direct in most places. On the add side, we're expanding the software footprint to cover sustainability reporting, because investors keep asking about scope two emissions. And we're looking, early stage, at some kind of long-term renewable deal, probably virtual rather than physical. Nothing decided there."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How competitive do you find the covered suppliers on price, relative to the broader market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, on Voltera I don't lose much sleep over price. Our agreement with Voltera Energy Services has a most-favored-customer clause, so they can't sell cheaper to anyone in our region. So our focus with them is more on service levels and making sure the billing matches the contract. With Amberline it's more of a negotiation each time, which is fine, it just means we need good market data going in. That's really where the software earns its keep."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do the vendors compare on service, billing accuracy and responsiveness?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Voltera is the best of the bunch on billing, in my experience, and when there's an error they fix it without a fight. Amberline is improving, but we've had more back-and-forth, especially on multi-meter sites where charges get allocated oddly. GridSense support is good, the implementation was a bit bumpy, mostly on our side honestly, getting clean meter data loaded. Once it was in, the bill audit feature caught a couple of things we'd have missed."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What adoption trends are you seeing among peers in heavy industry?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Two things. First, more of my counterparts at other manufacturers are moving procurement in-house with software rather than outsourcing it entirely to a broker. That's partly cost and partly control, because boards want to understand the hedge position. Second, renewable deals are trickling down from the big tech buyers to industrials, though the economics are harder for us since our margins are thinner. I'd say maybe a third of the peers I talk to are actively evaluating something, and fewer have signed."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is there anything that would make you switch away from GridSense or reconsider your supplier mix?"
+  },
+  {
+   "speaker": "expert",
+   "text": "On GridSense, a big price jump at renewal would trigger a look around, and I'd want to see them keep up on the emissions reporting side, because that's where competitors are investing. On suppliers, we're pretty pragmatic. If Amberline really does get sharper on commercial service, they'll win more of our regions where they have nearby generation. Loyalty only goes so far when power is your second-biggest cost."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about risk in your procurement strategy, especially given price volatility?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We've gotten more conservative, frankly. After the price spikes of recent years, the board appetite for leaving large volumes on index dropped a lot. So we hedge further out, laddering purchases over several quarters rather than locking everything at once. The cogeneration helps as a partial natural hedge, but it ties us to gas prices, so it's not a free lunch either."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If an investor asked you which of these three companies is best positioned with industrial buyers over the next couple of years, what would you say?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I'd say Voltera has the strongest relationship position today with large industrials in competitive markets, because service and flexibility are what keep accounts sticky. GridSense benefits from the broader trend of buyers bringing procurement in-house, so I'd expect that category to keep growing. Amberline is the wildcard. They have the generation assets, which is a real advantage on cost, but they have to prove they can deliver the retail experience. If they pull that off, they're a serious threat."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What advice would you give another finance leader setting up an energy procurement function?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Get your data clean before you buy anything, meters, load profiles, contract dates, all of it. Then decide how much risk your board will actually tolerate, because that drives your structure more than any market view. And don't treat the cheapest quote as the best one; the flexibility terms and billing accuracy can easily be worth more than the headline price. That's probably the thing I'd have told myself earlier, honestly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time today."
+  },
+  {
+   "speaker": "expert",
+   "text": "My pleasure, thanks for having me."
+  }
+ ]
+}

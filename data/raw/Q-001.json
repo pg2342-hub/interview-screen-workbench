@@ -1,0 +1,169 @@
+{
+ "id": "Q-001",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This interview is recorded for the Enterprise Applications study, so please stick to public information and skip anything confidential or personal. To start, which of the covered categories does your team run today, and on which platforms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. Corvane is our CRM, mostly for managing agency and broker relationships, not direct consumer sales. Lumetric is the ERP, covering finance, procurement and some HR pieces. Tessaro handles IT service management, and Brightwell Data is the integration layer that moves data between all of those and our core policy and claims systems, which are specialty insurance platforms and outside this study."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with Tessaro. What were you on before, and what pushed you to look at alternatives?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We were on an older ITSM suite that we'd basically customized into a corner. Every upgrade was a project, and the asset side was weak. The bigger issue was scale, because our footprint changed fast once we pushed more claims adjusters and field staff onto managed hardware. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. The old tool could log tickets fine, but it couldn't tell us reliably what was out there, who owned it, or what was patched."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did the evaluation run? Who was on the shortlist and what decided it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We had three on the shortlist, Tessaro and two others I won't name since they aren't in your study. We did scripted demos and then a proof of concept where we gave each vendor a sandbox and a messy slice of our real asset data. Tessaro's discovery and the way it reconciled duplicate records were clearly better, and frankly their implementation team asked better questions. Price was in the middle of the pack, so it didn't really decide things either way."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did the cutover itself go?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, better than I expected, and I went in pretty skeptical. In my 11 years running this function here, I've never seen a vendor switch go this smoothly. We ran both systems in parallel for about six weeks, froze customizations, and only moved over workflows we could actually justify. That last part was the real discipline."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I can't take personal details like that, so let's move on. From a process standpoint, what made the migration work?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly saying no. We cut something like two-thirds of the old custom fields because nobody could tell us what they were for. We also put the service desk leads in the room from day one instead of handing them a finished design. And we used Brightwell to do the historical data load, which saved us from writing a bunch of one-off scripts."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On pricing, how is ITSM typically sold in this market, and what ranges do buyers see?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The core is usually per agent seat. In the market you'll see roughly 60 to 120 dollars per agent per month depending on tier, and the premium tiers bundle in change management and the AI triage stuff. Discovery and endpoint monitoring are where it gets more complicated. Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off. So for a distributed company like an insurer with lots of field offices, the site count can end up mattering more than the agent count, and that surprises people."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is the AI triage worth the premium tier, in your view?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Partly. The ticket categorization and routing is genuinely useful, and it's cut down on tickets bouncing between queues. The generative summaries are nice but I wouldn't pay a big uplift just for that. I'd say it's worth it for a service desk with more than, say, 30 or 40 agents, and probably not below that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's turn to CRM. How did Corvane end up as your platform, and how is it holding up?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Corvane predates a lot of us here, it was chosen when the distribution team wanted better visibility into agency production. It's solid, the core account and opportunity model is mature, and the reporting is good. The pain point is that insurance distribution doesn't map cleanly to a classic sales pipeline, so we've built a fair amount of custom objects for agency appointments and commissions. That customization is what makes renewals and upgrades heavier than they should be."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do buyers generally pay for CRM in your segment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Market-wide, enterprise CRM seats run somewhere around 80 to 200 dollars per user per month, and the higher end is where the analytics and AI add-ons sit. Then there's a long tail of add-ons, things like partner portals or extra sandbox environments, that can add another 20 or 30 percent to the total. Most insurers I talk to underestimate those add-ons when they budget."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you considering replacing Corvane, or is the plan to stay?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Stay, at least for the next couple of years. The switching cost is just too high given how much of our agency data lives there. What we're doing instead is trimming, like reviewing licenses quarterly and pulling seats from people who log in twice a year. I think a lot of companies have 10 to 15 percent of CRM seats that are basically shelfware."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to ERP. How has Lumetric worked for you, and where does it fall short?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Lumetric is good on the finance core, the general ledger, close process, consolidation. For a public company the audit trail and controls are a big deal and they're strong there. Where it's weaker is procurement usability, our business users find it clunky, so adoption on that module is lower than we'd like. We're on their cloud version now, and the forced upgrade cadence is a mixed bag, you get new features but you also have to regression test a few times a year."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do ERP costs typically break down for a company your size?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Subscription is only part of it. Across the market, for a mid-to-large insurer, I'd say annual ERP subscription lands somewhere in the high six figures to low seven figures, and that varies a lot with modules and user counts. Then the implementation partner and ongoing support often match or exceed the license over the first few years. People focus on the license line and get surprised by the services line."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Where does Brightwell Data fit, and why an integration platform rather than building in-house?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We used to have a lot of point-to-point integrations, some written by people long gone, and every system change broke something. Brightwell gave us one place to manage connectors, monitor failures, and handle the transformations. The prebuilt connectors to Corvane and Lumetric are decent, maybe 80 percent of what we need, and we build the rest on their framework. For insurance specifically, the hard part is the core policy systems, and there we still do custom work."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How is integration software priced in the market, and how does Brightwell compare?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Integration platforms usually price on some mix of connectors, data volume, and environments. Enterprise deals in the market tend to run from the low six figures to well into the high six figures annually, depending on volume. Brightwell is more predictable than some of the consumption-based models, which our finance team appreciates. The risk with pure consumption pricing is that one bad batch job can blow up your month."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at the next 12 to 24 months, where are you planning to spend more, and where are you cutting?"
+  },
+  {
+   "speaker": "expert",
+   "text": "More on integration and data quality, because every AI initiative leadership wants depends on clean data moving reliably. Probably more on Tessaro too, specifically extending it into HR and facilities requests so employees have one front door. Cuts are mostly in CRM seat rationalization and retiring a couple of niche reporting tools that overlap with what Corvane and Lumetric now do natively. Overall I'd call our application budget flat to slightly up, maybe low single digits."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does that compare with what you saw in your previous role in healthcare?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Healthcare was more fragmented, a lot more clinical systems, and the integration problem was even worse because of all the regulatory data flows. Budgets there were tighter on the back office because clinical spend came first. In insurance, there's more willingness to invest in distribution and service tools, since they tie directly to revenue and retention. But the pattern of too many point integrations was honestly the same in both places."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to rank the four covered vendors on value for money, how would you order them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Tessaro first, it's been the best value relative to what we pay and what we got. Brightwell second, it quietly does a lot of work. Lumetric third, strong product but expensive once you count services. Corvane fourth, not because it's bad, it isn't, but because the add-on pricing and the customization overhead make it the one I scrutinize most at renewal."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What about vendor responsiveness and roadmap credibility? Any differences there?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Tessaro and Brightwell, being private and smaller, are more responsive, you can actually get product managers on a call. The public ones, Corvane and Lumetric, have bigger roadmaps and more resources, but you're one of thousands of customers. Roadmap credibility is decent across all four, though I take any AI feature timelines with a grain of salt. Everyone's announcing faster than they're shipping right now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What advice would you give a peer at another insurer evaluating these categories?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Run a real proof of concept with your own ugly data, not the vendor's demo data. Budget services at least as seriously as license. Get your site and asset counts right before you negotiate anything priced on footprint. And plan the integration layer first, because that's what determines whether the rest of it actually works together."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Anything else on adoption trends you'd flag for readers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Just that consolidation is the theme, everyone wants fewer vendors and fewer contracts. That favors platforms that can extend into adjacent use cases, like Tessaro moving beyond IT. The flip side is lock-in, so I'd negotiate exit and data export terms carefully up front. That's about it from me."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thank you for your time and insights today."
+  }
+ ]
+}

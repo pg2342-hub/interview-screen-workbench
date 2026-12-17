@@ -1,0 +1,157 @@
+{
+ "id": "Q-029",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This interview is recorded for the Energy Procurement study, and please keep to your own experience and avoid nonpublic or personal details. To start, how does your team handle energy procurement today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. We're a hospital network, so it's mostly acute care campuses running around the clock, plus a bunch of smaller outpatient and admin sites. Electricity is the big line, natural gas second, and procurement sits in finance, not facilities, which surprises people. We buy retail supply through a couple of suppliers, Voltera and Amberline both show up in our footprint, and we run the whole thing on a software platform from GridSense for bill data and tracking contracts."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Why does procurement sit in finance rather than facilities?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, it's about budget risk. Facilities cares about uptime and the chillers running, which, fair, that's life or death in a hospital. But energy price swings hit our operating margin directly, and hospital margins are thin, so the CFO wanted the hedging decisions next to the people who own the forecast. Facilities still gives us load data and flags any big equipment changes, we just make the buy decisions."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you structure the supply contracts, at a general level?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Generally we layer it. For the big campuses we'll lock a good chunk of the expected load on fixed pricing and leave a slice floating on index, because a hospital's base load is really predictable, it barely moves. The outpatient sites are smaller and messier, so those usually just go on simple fixed products. We've talked about going more aggressive on index but the board doesn't love surprises, so we stay pretty conservative."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "You mentioned a previous role in cold storage. Does that shape how you think about it here?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A lot, actually. Cold storage is basically refrigeration with a building around it, so energy was the whole game there, and you got very comfortable with load shifting and demand charges. Hospitals are different, you can't pre-cool an operating room and then shut things off at peak. So some of what I learned carries over, the discipline on demand charges especially, but the flexibility I had before just isn't there."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about the software side. How did you end up choosing GridSense?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a fairly standard selection, looked at three or four platforms, did demos, called references at other health systems. GridSense won mostly on bill ingestion, they could take utility bills and supplier invoices across all our sites and normalize them without us keying stuff in. The contract tracking was decent too, renewal dates, volumes, that kind of thing. Their sourcing tools, the actual RFP to suppliers piece, we use less than I expected."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How is that kind of software typically priced, in market terms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's mostly per site or per meter, with some add-ons for sourcing events or advisory hours. Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off. Where you land past that depends on term length and how many modules you take. For a network with a few dozen sites you're generally looking at low-to-mid six figures a year all in, though the advisory piece can push it up if you lean on it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Has the implementation gone smoothly?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mixed. The bill data side was good once it was running, but getting it to feed into our general ledger cleanly took a lot longer than anyone promised. Our controller, Greg Novak, rebuilt the whole month-end process after the last migration and still complains about it. The core issue is mapping, every utility codes charges differently, and the accrual logic for a site where the bill shows up six weeks late is just painful."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. I'll need to keep us away from details about specific individuals, so let's move on. How do the retail suppliers compare, at a general level?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. On Voltera, they're really built for multi-site commercial buyers, so the account management feels set up for an organization like ours. Billing consolidation is their strength, one invoice view across lots of accounts. Amberline feels more like a generator that also sells retail, which is a different flavor, they're very strong on the larger, longer-dated structured deals, less so on the small-site stuff. Both are fine, I'd say they're good at different jobs."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Does Amberline owning generation matter to you as a buyer?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It matters some. With a generator behind the supply, the theory is they're naturally hedged and can offer longer terms, and in public materials they talk up that integrated model a lot. For us the practical upside is credit comfort, we want to know the counterparty survives a bad summer. The downside, and this is more market chatter than anything, is that integrated players can be less flexible on terms for smaller accounts, they'd rather do the big ones."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you weigh supplier pricing against service when you go out to bid?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Price wins most of the time, I won't pretend otherwise. But we do score service, mostly billing accuracy and how fast they fix errors, because a messy bill costs my team hours every month. If two bids are within a percent or so, the cleaner biller wins. If one's meaningfully cheaper, it's really hard to justify passing on it to the CFO, even if I know the invoices will be a headache."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are you planning to buy or expand over the next year or two?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Two things on the list. One is better interval data and analytics, we want to actually see load shapes at the campuses, because I think we're over-hedging some of them. The second is looking at renewable content, our board and frankly our clinicians are asking about it, so we'll probably test a green product or some kind of renewable attribute purchase on part of the load. We're not ready for anything like a long-term offsite deal, that's a bigger commitment than we can stomach right now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Would the analytics come from GridSense or from somewhere else?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Probably GridSense first, just because the data's already there and nobody wants another migration, I mean, nobody on my team anyway. But I'll be honest, their interval analytics are thinner than the bill side. If they can't show us something solid we'll look at the suppliers' own portals, some retail suppliers bundle decent load analytics, and Voltera in particular pitches that pretty hard. Worst case we build something internally with our data team."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is there anything you're planning to cut?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly the advisory hours. When we started we leaned on outside help for sourcing events and market views, and now my team is more confident running RFPs ourselves. So I'd expect us to trim that spend at renewal and keep the core platform. There's also a bit of consolidation, we have a handful of small sites with odd one-off contracts that we want to fold into the main structure."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you see renewable products being priced in the market right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It varies a lot by region and by what you're actually buying. Simple renewable certificates layered on standard supply are usually a small adder, a few tenths of a cent per kilowatt-hour in a lot of markets, sometimes less. Products tied to specific new projects cost more and come with longer terms. The suppliers all have versions of it, Amberline talks about their own generation, Voltera tends to pitch flexibility and blending. For a first step we'd probably take the simple adder and see how it plays."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Stepping back, what's the hardest part of energy procurement for a hospital network?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Timing, I think. You've got budgets set well ahead, the board wants certainty, and the market moves on its own clock. If renewals line up with a price spike, you're stuck choosing between locking in high or staying exposed, and neither looks great in a board deck. We try to stagger renewals so we're never buying everything at once, which helps, but it doesn't make the problem go away."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you stagger renewals in practice?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We split the portfolio into tranches by campus and by product, and we aim to have maybe a third rolling in any given year. It's not perfect, acquisitions and new sites throw it off. Contract tracking in GridSense helps here, the renewal calendar is probably the feature I'd miss most if we dropped it. Before we had it, it was a spreadsheet and a lot of hoping."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you were advising a peer network starting from scratch, what would you tell them about choosing vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Start with your data before you pick anything. Most of the pain we had came from messy bill data and the ledger mapping, not from the procurement decisions themselves. On suppliers, run a real competitive process and score billing quality, because that cost is hidden. And on software, negotiate the per-site pricing hard and don't overbuy modules you think you'll grow into, we did a bit of that and still don't use half of it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Any last thoughts on where the market is heading for buyers like you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I think software and supply are slowly converging. Suppliers keep adding analytics, and the software players keep adding sourcing and advisory, so at some point buyers will have to decide whether they want one throat to choke or an independent view. Personally I like having the software separate from the supplier, it keeps everyone honest. But I could see that changing if the supplier tools get good enough, so ask me again in a couple of years."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help, thanks for having me."
+  }
+ ]
+}

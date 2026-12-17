@@ -1,0 +1,133 @@
+{
+ "id": "Q-033",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is for the Advanced Manufacturing study, and please keep to public or general information rather than anything confidential. To start, could you describe your scope and what your team runs on the shop floor today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I run operations engineering for an industrial equipment maker, so equipment selection, line layout, controls standards, and capex justification across our plants all land on my desk. The machining side is mostly CNC, and the bulk of our newer machining centers are from Kinsey Machine Tools. On controls, Meridel Controls is our standard on, I'd say, about 70 percent of lines. We also have a small additive footprint, a handful of Axiom Additive printers, mostly polymer plus one metal unit, used mainly for tooling and fixtures."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did Meridel become the controls standard? Was it a formal selection or more legacy?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, a bit of both. When I came over from Vantor Motors, I brought a pretty strong bias toward standardizing on one controls platform, because in automotive we got burned by having three or four ecosystems and nobody who could support all of them. We did run a proper evaluation, and Meridel won mostly on integrator availability in our regions and spare parts commonality, not on raw features. If I'm being fair, a couple of the alternatives were technically just as good."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does a typical controls investment look like for you in rough ranges?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a full line retrofit, controls hardware plus engineering software and integration usually lands somewhere between 150 and 400 thousand dollars, depending on how many axes and safety zones you're dealing with. Engineering software seats run a few thousand a year each, and that number has been creeping up. Support and maintenance agreements in this market tend to run 15 to 20 percent of the hardware value annually. Integration labor is often the biggest single chunk, honestly, bigger than people budget for."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you read Meridel's strategic direction, and does it change how you think about them as a long-term standard?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We do watch where they're pointing their R&D, because we're locked in for a while. Sandra Okafor, the CEO of Meridel Controls, said at a conference this fall that they're doubling down on aerospace tooling. That's a reasonable bet for them, there's real money in that segment, but we're general industrial, not aerospace. So my worry is less that they'll abandon us and more that the mid-market product line gets maintained rather than improved. We'll see how their release cadence looks over the next year or so."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to machine tools: why Kinsey, and what did you compare them against?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We compared them against two or three of the bigger established builders. Kinsey won on mid-size five-axis work, where their machines are rigid, the price was competitive, and lead times were shorter than the big names when we were buying. Being private, they also seemed more willing to work with us on configuration, tooling packages, that kind of thing. The trade-off is they don't have the same depth of service network, which I'll get to."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are the market price ranges you see for that class of equipment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Roughly, a decent three-axis vertical machining center is 100 to 250 thousand dollars depending on size and spindle. Five-axis is a big jump, anywhere from about 400 thousand up toward 900 thousand once you add probing, pallet changers, and the automation interface. Then tooling and workholding can add another 10 to 15 percent on top. People forget that line item all the time."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "You mentioned service depth. How has Kinsey's support actually been?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mixed, I'd say. The regional field techs are genuinely good, like when you get one on site, the problem gets fixed. The issue is getting one on site fast, and parts lead times for anything non-standard, spindles especially. We've started stocking more critical spares ourselves to hedge that, which is cost we didn't plan for originally."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On additive, what role do the Axiom printers play, and what do they cost in the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly jigs, fixtures, soft jaws, assembly aids, and a few low-volume brackets that would otherwise be machined. Industrial polymer machines in this class run about 50 to 150 thousand dollars. Metal is a different world, 500 thousand to maybe 1.5 million for the printer, and then post-processing, powder handling, and heat treat can nearly match that again. The polymer units pay back fast for us; the metal one, I'd say, is still proving itself."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you planning to expand the additive fleet, and would you recommend peers buy Axiom equipment right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We had a second metal unit penciled into next year's plan, and I've pushed that out for now. The thing we call Kestrel internally replaces the whole current line by spring, so I'd hold off on buying the current version. Polymer I'm less worried about, those machines are mature and the payback math is simple. For metal, I'd tell anyone to look hard at timing before committing that much capital."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Stepping back to the overall budget: what are you planning to buy, and what are you cutting next year?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Capex is tighter, so priorities are controls retrofits on the oldest lines and a couple of robotic machine-tending cells, because those have the clearest payback. We're cutting some of the nice-to-have stuff, like a planned upgrade to our plant-floor visualization software. Headcount pressure is part of why automation keeps winning the budget fights. Our reduction in force hasn't been announced yet, but about 120 people in operations are out next month. So the business case for tending cells is basically writing itself right now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I can't take that kind of detail, so let's set it aside. On the machine-tending cells, how do Kinsey machines and Meridel controls fit together there?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. Kinsey machines have a reasonably standard automation interface, so the robot can open doors, trigger cycles, read status, all of that. Where it gets messy is the cell-level controls, because the cell controller is usually Meridel and the handshake between that and the machine's own CNC control takes real integration effort. Not a dealbreaker, but plan on a few weeks of integrator time per cell. A tending cell all-in, robot, guarding, controls, integration, tends to land in the 150 to 300 thousand range in my experience."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to compare the three covered vendors head to head on strengths and weaknesses, how would you summarize?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Meridel is the safe, standardized choice: strong ecosystem, lots of integrators, but pricing power has gone to their head a little on software licensing. Kinsey is great value on the iron itself and flexible to work with, weaker on service response and parts logistics. Axiom has good polymer machines that our engineers like, and the metal side is capable but expensive to operate, and you really need in-house expertise to get value from it. If I ranked by satisfaction, I'd put Kinsey first on the machine, Meridel first on ecosystem, and Axiom is more use-case dependent."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What pricing trends are you seeing across these categories?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Machine tool list prices have been rising, roughly mid-single digits a year, though discounting has come back a bit as lead times eased. The bigger shift is in controls software, which is moving toward subscriptions, so the upfront cost looks lower but the lifetime cost goes up. Additive consumables, powders and resins, are where vendors make a lot of their margin, and that's worth modeling carefully. Actually, I'd say consumables are the most under-modeled line item I see in additive business cases."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would it take for you to switch your controls standard away from Meridel?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A lot, honestly. Switching costs are enormous: retraining maintenance staff, rewriting logic, requalifying lines, re-stocking spares. It would probably take a sustained decline in mid-market product investment combined with a licensing change that pushed our annual software spend up meaningfully, say 30 percent or more. Even then, we'd probably go hybrid on new lines first rather than rip and replace."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking out two to three years, what adoption trends should investors and operators watch in this space?"
+  },
+  {
+   "speaker": "expert",
+   "text": "First, machine tending and lights-out machining for mid-sized manufacturers. That's moving from a large-company thing to a normal thing. Second, controls vendors pushing software and data services, which will change how we budget, more opex, less capex. Third, additive becoming routine for tooling and fixtures, while metal production parts stay niche outside aerospace and medical. And I'd keep an eye on service capacity generally; skilled field techs are scarce across all these vendors, and that may end up being the real differentiator."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Good luck with the study."
+  }
+ ]
+}

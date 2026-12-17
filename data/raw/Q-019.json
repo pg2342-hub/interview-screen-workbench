@@ -1,0 +1,157 @@
+{
+ "id": "Q-019",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is recorded for publication, so please leave out anything confidential or personal while we cover your enterprise applications stack, buying plans, and how Corvane, Lumetric, Tessaro and Brightwell Data compare."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, that works. I run enterprise applications for a trucking and logistics company, so ERP, CRM, service management, and the integration layer that ties it all together. Basically everything that isn't the core dispatch and transportation system, although I end up in those conversations too."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with the landscape. What are you running today across those categories?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Lumetric is our ERP, covering finance, procurement, and a good chunk of fleet asset accounting. Corvane is our CRM, mostly used by the sales team managing shipper accounts, lanes, and rate requests. Tessaro handles IT service management, and Brightwell Data sits in the middle moving data between all of those and our transportation management system. That TMS is, well, not homegrown exactly, but customized enough that it might as well be."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did Lumetric end up as the ERP? What was the selection process like?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a fairly formal evaluation a while back, three vendors to the final round, scripted demos, reference calls with other carriers. Lumetric won mostly on asset accounting, because depreciating a fleet of tractors and trailers with different lifecycles is messier than people think. The runner-up had a nicer interface, honestly, but their fixed-asset module would've needed a lot of custom work. And Lumetric had more transportation customers we could actually call."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Migrations like that tend to have rough spots. Where did it hurt most operationally?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Finance took the brunt of it, no question. Month-end close went from a fairly predictable rhythm to something nobody fully trusted for a few cycles. Our controller, Sam Whitaker, rebuilt the whole month-end process after the last migration and still complains about it. The lesson for us was that we under-invested in reconciliation tooling and over-invested in data migration scripts. If I did it again, I'd put a dedicated finance-systems analyst on the project from day one instead of borrowing people."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On pricing, what ranges do you see in the market for ERP at a company your size?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a mid-size carrier, cloud ERP subscriptions generally land somewhere in the high six figures to low seven figures annually once you count all the modules. List pricing for a full-function user is often in the $150 to $250 per month range, and discounts of 20 to 40 percent off list are pretty normal if you sign multi-year. Then implementation is the real wildcard, it can easily run one to two times the first-year subscription. People always forget to budget for the second wave of work after go-live."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to CRM. How is Corvane working for your sales team, and what does that category cost in general?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's solid for what we use it for, which is pipeline, account history, and rate-quote tracking. Adoption was the hard part, drivers' managers and sales reps in logistics aren't exactly eager to log activities. Market pricing for mid-tier CRM is roughly $75 to $200 per user per month, and the top tiers with forecasting and analytics push past $250. We're somewhere in the middle tier, a few hundred seats, and the add-ons are where the bill creeps up."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you seeing any shifts in how vendors are positioning in CRM, particularly across the ERP and CRM boundary?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, that's been a live topic. Priya Natarajan, the CEO of Lumetric, said at a conference this fall that they're doubling down on mid-market CRM. So we've had their account team pitching us on consolidating CRM into the ERP suite, one contract, one data model, the usual story. I'm skeptical, at least for now. Their CRM capability feels a generation behind for sales users, even if the finance integration is tempting."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would it take for that consolidation argument to win you over?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, a real reduction in integration work, not just a slide that says it. Right now we spend a lot of effort keeping customer master data consistent between CRM and ERP, so if they could eliminate that, it's worth a look. But the sales team would revolt if the user experience got worse. I'd want to see at least two or three logistics companies running it in production before I'd even pilot it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about Tessaro. Why did you choose them for IT service management?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We looked at a couple of the big platforms and they were frankly overbuilt for us. Tessaro was faster to stand up, the workflow designer is something our own admins can manage without consultants, and the asset discovery handled our mix of office endpoints and in-cab devices reasonably well. Market pricing for ITSM is usually somewhere around $60 to $150 per agent per month, depending on the tier. We have under a hundred agents, so it's not a huge line item compared to ERP."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you plan to expand Tessaro beyond IT?"
+  },
+  {
+   "speaker": "expert",
+   "text": "That's the plan, cautiously. We're piloting it for HR case management and for facilities requests at the terminals, things like dock door repairs and yard lighting. If the pilots go okay, I'd expect our Tessaro footprint to grow maybe 30 to 50 percent over the next year or so. The risk is that every department wants its own special workflow and suddenly you've got a mess."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Now Brightwell Data. What role does it play, and how is that category typically priced?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's our integration backbone, so it moves orders and invoices between the TMS and Lumetric, syncs accounts to Corvane, and pulls telematics and ELD data into our warehouse. Pricing in data integration has mostly gone consumption-based, so you're paying on rows moved or compute, and for a company like ours annual spend tends to run low to mid six figures. Our agreement with Brightwell Data has a most-favored-customer clause, so they can't sell cheaper to anyone in our region. Anyway, the bigger issue for us is predictability. Telematics volume spikes during peak season and the bill spikes right along with it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "We can't include that kind of detail, so let's leave it there. How are you managing that consumption variability?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly by being smarter about what we move and how often. We cut a bunch of pipelines that were syncing every few minutes when hourly was fine, and that alone took a noticeable chunk off. We also negotiate committed-spend tiers, which is pretty standard in the market now, so you trade flexibility for a lower unit rate. Finance likes the predictability more than the savings, to be honest."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at the next 12 to 18 months, what are you planning to buy, and what are you planning to cut?"
+  },
+  {
+   "speaker": "expert",
+   "text": "On the buy side, it's mostly expanding what we have, more Tessaro modules and probably some analytics add-ons in the ERP. On the cut side, we've got a handful of point solutions, a contract management tool, a separate survey tool, a couple of reporting tools, that overlap with what the platforms already do. I'd guess we retire four or five of those. Net spend is roughly flat, maybe up slightly, but the mix shifts toward the core vendors."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "You were previously at Halvern Bancorp. How does evaluating enterprise software differ between banking and logistics?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Night and day, really. At the bank, every evaluation started with security and regulatory review, and that could take longer than the actual product evaluation. In logistics, the priority is whether it works in the field, on a terminal floor, with spotty connectivity and people who don't sit at desks. Security still matters, of course, but the bar for usability is way higher here because nobody has patience for a clunky screen at 4 a.m."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you compare the four vendors head to head, from your seat as a customer?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Tessaro is probably the happiest relationship, responsive, easy to work with, priced reasonably. Brightwell Data is technically strong but the pricing model takes active management. Lumetric is the strategic one, deep product, slower to move, and their account team is clearly trying to expand the footprint. Corvane is good product, but the commercial side feels more anxious lately. As Corvane said on its last earnings call, demand in mid-market CRM has been soft for two quarters. You can kind of feel that in how flexible they've been in renewal conversations generally."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How are AI features figuring into your evaluations of these vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Everyone's pitching them, and we're piloting a couple. The ones that seem genuinely useful are in Tessaro, ticket summarization and routing, which actually saves our agents time. In CRM, the email drafting and call summaries are fine but adoption is low. I'm resistant to paying a big premium for AI tiers until we can measure the time saved, so right now we're treating it as nice-to-have, not a reason to switch."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would trigger you to replace one of these vendors outright?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A big price jump at renewal without matching value would be the most likely trigger, especially in CRM where switching is less painful than ERP. For ERP, honestly, it would take a lot, the switching cost is enormous and we just went through it. For integration, if consumption costs kept climbing faster than our volume, I'd look at alternatives. Tessaro I don't see us leaving unless something changes dramatically."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What advice would you give peers in logistics evaluating these categories?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Talk to other carriers, not just the references the vendor hands you, because the logistics-specific gaps only show up in real operations. Budget for the integration layer as seriously as the applications themselves, since that's where things break. And get finance involved early in any ERP project, I can't stress that one enough. Everything else is negotiable."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thanks for your time and the detail on how your stack and plans are evolving."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help, thanks for having me."
+  }
+ ]
+}

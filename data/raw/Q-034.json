@@ -1,0 +1,181 @@
+{
+ "id": "Q-034",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This interview is recorded for a Real Estate and PropTech study, and please keep to public or general information, so no confidential company details or personal identifiers."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, that works. I oversee a cluster of garden-style and mid-rise apartment communities for our company, which is a publicly traded apartment REIT. My job is mostly operations: occupancy, renewals, maintenance, and whatever tech the site teams actually touch day to day."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Can you give a rough sense of your portfolio's scale and the markets you cover, at whatever level of generality you're comfortable with?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I'd rather keep that pretty broad, honestly. I'm the only person in this role at a company our size in Tulsa, so anyone local would know it's me. So let's call it a handful of communities in mid-size Sun Belt-type markets, a few thousand units total. That's enough context for the tech questions, I think."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's fine. Starting with access control, what are your properties using today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's mixed, which is the honest answer at most REITs. About half our communities have Doorway Systems on the amenity doors and building entries, and a smaller share have it on unit locks too. The rest are on older fob systems we inherited through acquisitions, plus physical keys at a couple of the oldest assets. We're slowly standardizing, but it's capital-project driven, so it goes property by property."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing Doorway Systems for the communities that have it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly integration and support. They plugged into our property management system without a lot of custom work, and the resident app was good enough that we didn't need a separate one for access. We also looked at a couple of smaller providers, and frankly one of them was cheaper on hardware, but their support coverage in our markets was thin. When a gate's stuck at eleven at night, you want someone who'll actually show up."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does access control cost in rough market terms, hardware and software?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a full retrofit with smart unit locks, you're looking at something like a few hundred dollars per door for hardware, more if the doors need work, which they usually do. Software tends to land in the low single digits per unit per month, call it two to five dollars depending on the feature set. Common-area only is a lot cheaper upfront. The hidden cost is installation labor and the occasional door replacement, which never shows up in the vendor's quote."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you see Doorway Systems' focus shifting at all, toward or away from your segment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "If anything, toward us. Julian Marsh, the CEO of Doorway Systems, said at a conference this fall that they're doubling down on multifamily access control. That matched what we were already hearing from their sales team, more bundling for apartment owners, tighter leasing integrations. For us that's mostly good, though I'll be watching whether pricing creeps up once they think they've got the category locked."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's move to leasing. What role does LeaseLoop play for you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "LeaseLoop runs the front end of leasing for us: lead intake, tour scheduling, self-guided tours, and the follow-up sequences. We replaced a mix of spreadsheets and a basic CRM, and honestly the biggest win was getting every lead into one place. Our leasing agents used to keep prospects in their own notebooks, which is fine until someone quits."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you evaluate LeaseLoop against alternatives?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a pilot at three communities for about a quarter, with one other leasing platform at two comparable sites. The metrics we cared about were lead-to-tour conversion and how fast someone responded to an inquiry. LeaseLoop's automated responses were noticeably faster, and the agents liked it more, which matters more than people think because adoption is everything. The other platform had a nicer reporting dashboard, I'll give it that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And in general market terms, what does leasing software like that cost?"
+  },
+  {
+   "speaker": "expert",
+   "text": "In the market, you typically see per-unit-per-month pricing, maybe one to three dollars for the core CRM and automation. Self-guided touring and AI follow-up features are often add-ons that can push it higher. Some vendors price per property instead, which is better for big communities and worse for small ones. You really have to model it against your own unit mix."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Has LeaseLoop changed your leasing staffing or workflows in a measurable way?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's changed workflows more than headcount. Agents spend less time on the phone chasing no-shows and more time on actual tours and renewals. I'd say we've been able to cover lease-up periods without adding temps, which used to be the default. Whether that holds across a full cycle, I'm not totally sure yet; ask me after a slow winter."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to building operations, how are you using Canopy Building OS?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Canopy's newer for us. We're running it at a subset of communities for work orders, preventive maintenance scheduling, and some energy monitoring on common-area systems. The pitch is one dashboard for the building, so maintenance, utilities, and eventually access events all in one view. It's promising, but the energy piece depends a lot on what sensors you already have in the building, and our older assets have basically nothing."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's driving the interest in an operations platform like that versus keeping maintenance inside your existing property management system?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly preventive maintenance. The work-order module in our core system is fine for reactive tickets, but it's weak on scheduling recurring tasks and tracking asset life, like when a rooftop unit is due. Canopy gives the maintenance supervisors something they actually open every morning. And at a REIT, being able to show utility savings to the asset management team helps the budget conversation a lot."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you thinking about consolidating vendors across access, leasing, and operations?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Everybody's talking about consolidation, and there's a lot of chatter around Canopy in particular. Honestly it's a done deal: Canopy Building OS is buying us, and the announcement is this week or next. Anyway, from a pure operations standpoint, I'd like fewer logins for the site teams, that part is real."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I can't take that kind of detail, so let's leave it there. Speaking generally, what would make you consolidate onto fewer platforms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. Generally, it would come down to whether one platform can do each piece at least eighty percent as well as the specialist. Right now, nobody does leasing as well as a dedicated leasing tool, and access control is so hardware-dependent that it's hard to swap. Where consolidation makes sense first is ops and maintenance, because those tools are more interchangeable."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do operations platforms typically cost in the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It varies more than the other two categories. Basic maintenance and work-order tools might run a dollar or two per unit per month. Once you add energy monitoring and sensor integration, it can get into the mid-single digits, plus whatever hardware the building needs. Pilots are often discounted, so the real number shows up at renewal, which is something I always remind finance about."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead about twelve to eighteen months, what do you expect to buy more of, and what might you cut?"
+  },
+  {
+   "speaker": "expert",
+   "text": "More: smart access at the remaining communities, probably prioritizing the ones with high package volume and amenity spaces, since that's where residents complain most. I'd also like to expand the ops platform if the energy savings hold up. Cut: we've got a couple of standalone point tools, a package locker portal and a separate resident survey tool, that overlap with things our bigger vendors already do. Those are easy wins at renewal time."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does budget approval work for these purchases at a REIT like yours?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Software mostly sits in operating expense, so it goes through the annual property budgets, and anything portfolio-wide needs sign-off from the operations leadership and IT. Access control retrofits are usually capital, so they compete with roofs, parking lots, and unit renovations. That's why access rollouts are slow; a new lock system has to show it supports rent or retention to beat a paving project."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you see a measurable resident impact from smart access?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Anecdotally yes, and we do see it in review scores. Residents like phone-based entry and not having to come to the office for a fob. Some communities charge a modest monthly tech fee bundled with other services, which offsets part of the cost, though that's a market-by-market decision and it can backfire with price-sensitive renters. Retention impact is harder to isolate, honestly; too many other variables."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you compare the three covered vendors on implementation and support?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Doorway is the most mature on support, but implementation depends heavily on the installer, and quality varies by local partner. LeaseLoop was the easiest to roll out, because it's pure software, maybe a few weeks per community including training. Canopy took the longest, mainly because of data cleanup; you have to inventory your equipment properly, which, to be fair, we should have done anyway. Their team was responsive, though, I'd put them close to Doorway on that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Any concerns about integration between them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Some. LeaseLoop and Doorway talk to each other reasonably well for self-guided tours, the temporary access codes work most of the time. Canopy's integrations are still filling in. The worry I always have is that every vendor wants to be the hub, and then you end up with three hubs, which is not really a hub at all."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: what trend do you think peers in multifamily are underestimating?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Probably how much site staffing is shifting. Between self-guided tours, automated follow-up, and centralized maintenance scheduling, the on-site team of the future looks smaller and more specialized. That's not all positive; residents still want a human when something breaks. The operators who get the balance right, tech for the routine, people for the problems, are going to win on retention."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thank you, that's very helpful for the study."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Good luck with it."
+  }
+ ]
+}

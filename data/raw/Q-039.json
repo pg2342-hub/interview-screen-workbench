@@ -1,0 +1,181 @@
+{
+ "id": "Q-039",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; this interview is recorded for a published advanced manufacturing study, so please keep to your own experience and public information, and skip anything confidential or personal."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, that works. I'll stick to what I can talk about from the quality side and keep anything customer-specific out of it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "To start, can you describe the production environment your quality team oversees today, at a high level?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're an aerospace components supplier, mostly structural brackets, housings, and some fluid-handling parts. The floor is still majority subtractive: five-axis machining centers plus some turning. Over the last few years we've added a small metal additive cell, mostly for tooling and fixtures and a handful of qualified flight parts. My team owns inspection, first article, process qualification, and the data side of all that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Which of the covered vendors show up on your floor, and in what roles?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Kinsey Machine Tools is a big share of our machining capacity, probably the backbone of the five-axis work. Meridel Controls is in the automation layer, so cell controllers, some of the PLC-level stuff, and increasingly the data collection that feeds into our quality systems. Axiom Additive is the additive cell. We've got their metal powder bed machines and one polymer unit we use for jigs and check fixtures."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's take the machining side first. How did Kinsey end up as the main CNC supplier?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, a lot of it was repeatability. When we qualified the five-axis work, the thermal stability over a long shift was the thing that mattered, because we were chasing tight positional tolerances on thin-wall parts. Kinsey's machines held up better in our capability studies than the two alternatives we trialed. Service mattered too, being private they're, I'd say, more willing to send an applications engineer out without a lot of back and forth."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Can you give a sense of what machines in that class cost in the market, in rough ranges?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a production-grade five-axis machining center in the size we run, you're generally looking at somewhere in the mid six figures to a bit over a million, depending on options, pallet systems, and probing. Add automation like a pallet pool or a robot load and it climbs fast. Annual service agreements tend to land in the low-to-mid single-digit percent of the machine price, roughly. Those are market numbers, not anything specific to our deals."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "From a quality standpoint, where does Kinsey fall short?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Software and connectivity, mostly. The mechanics are great, but getting clean, structured process data off the controls has taken work. In-process probing data, spindle load, that kind of thing, it's there, but it's not always in a format our quality system wants. That's partly why Meridel ended up playing a bigger role, they sit in the middle and normalize a lot of it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Tell me more about that Meridel role. How did you choose them for the controls and data layer?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We came to it from the compliance angle more than the automation angle. Aerospace traceability is brutal, every part, every lot, you need to be able to reconstruct the process conditions. Meridel's platform had decent audit trail features out of the box and it talked to more of our equipment than the competitors did. Actually, let me correct that slightly, it talked to more of our equipment with less custom integration, which is the part that really matters when you're budgeting engineering hours."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does that category of spend typically look like, controls plus data collection, for a plant your size?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's lumpier than people think. Hardware for the controls is a capital item, but the data and analytics layer is increasingly subscription. Across the market, for a mid-sized plant, I'd say the software subscriptions for connectivity and analytics run anywhere from low six figures a year up toward half a million once you include integration support. The integration labor is often equal to or more than the license in year one."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you happy with the value you're getting there?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly, yes. The traceability piece has paid for itself in audit prep time alone, we used to spend weeks pulling records before a customer audit and now it's days. Where I'm less thrilled is the analytics modules, some of the predictive quality features feel like they're priced ahead of what they actually deliver. We'll probably be selective about which modules we keep at renewal."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to additive, how did you decide to bring in Axiom Additive?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We started with tooling, honestly as a low-risk way to learn. Drill guides, check fixtures, conformal-cooled inserts for one molding supplier we work with. Axiom had the best combination of build volume and process monitoring in the machines we evaluated. The in-situ monitoring, the melt pool and layer imaging, was the selling point for quality, because it gives you something to put in front of a customer when they ask how you know the part is good."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does the qualification burden for additive compare with machining from your seat?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's much heavier, no contest. With machining the process is mature, the material properties come from the bar stock, you're mostly proving geometry. With additive you're essentially making the material and the part at the same time, so you're qualifying powder lots, parameter sets, heat treat, HIP, the whole chain. A qualified flight part on additive can take, roughly, a year or more of work before you ship it, and that's if nothing goes sideways."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do industrial metal printers in that class typically cost, again as a market range?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a production-capable metal powder bed system, you're usually in the high six figures to a couple of million, depending on laser count and build envelope. Then the hidden costs: powder handling, inert gas, post-processing equipment, and a lot of inspection, CT scanning in particular. I usually tell people to roughly double the machine price to get the real cost of standing up a qualified cell. Polymer systems for fixtures are a fraction of that, tens of thousands to low six figures."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you see Axiom's strategic direction, particularly toward aerospace customers like you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I think they're leaning in pretty hard on our segment. Theo Lindqvist, the CEO of Axiom Additive, said at a conference this fall that they're doubling down on aerospace tooling. That matches what we've seen from them on the ground, more aerospace-specific parameter sets and more attention to documentation for qualification. For us that's a good sign, because tooling is exactly where we've gotten the clearest return so far."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Does that focus change your buying plans for additive over the next couple of years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It nudges us toward expanding rather than holding steady. We're looking at adding capacity in the additive cell, probably one more metal system, mostly for tooling and some repeat brackets where we already have the qualification. What we're not going to do is chase lots of new flight parts at once. The qualification cost is too high to spread ourselves thin."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On the machining side, are you planning to add, replace, or cut anything?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Replace more than add. We've got some older three-axis machines that are getting to the end of their useful life, and I'd expect us to retire some of those and consolidate onto fewer, more capable five-axis cells. Kinsey is the default for that, but we'll run a real comparison, partly because procurement insists and partly because I want to see where competitors are on connectivity. Mechanically they'd have to be very close for us to switch."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And on controls and software, what's on the list to buy or trim?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Buy: more connectivity, getting the remaining legacy equipment onto the data layer, plus better integration with our CMM and inspection systems. Trim: probably one or two of the analytics modules that haven't earned their keep. I'd rather put that money into the inspection side, automated CMM programming, maybe more CT capacity for additive."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to compare the three covered vendors head to head on what matters to a quality leader, how would you rank them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Different strengths, so it's not quite apples to apples. On process capability and repeatability, Kinsey is strongest, that's their core. On traceability and data, Meridel is ahead, it's basically what they sell. Axiom is the most interesting on in-process monitoring, but additive as a category is less mature, so they carry more qualification risk, not their fault, just the nature of the process. If you made me pick one that's most important to my job day to day, it'd probably be Meridel, because data is what I live in."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What about support and responsiveness across the three?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Kinsey is the most hands-on, smaller company feel, you get the same people. Meridel is solid but more process-driven, you're opening tickets and working through tiers, which is fine for routine stuff and slow for urgent things. Axiom has been good on applications support, sort of mixed on spare parts lead times. I'd say that's improved recently, but there were stretches where a part on backorder took a machine down for longer than I'd like."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at the broader market, what adoption trends do you see among aerospace suppliers in your tier?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Three things. First, everybody's trying to get machine data into the quality system automatically, because primes are asking for more digital evidence, not just paper certs. Second, additive is growing, but mostly in tooling and non-critical parts, the flight-critical stuff is still slow. Third, labor is the constraint, so anything that reduces skilled hours on inspection or setup gets budget priority, even over capacity."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do pricing pressures from your customers affect what you can spend on this equipment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It squeezes capital, no question. Primes push for annual price reductions, so the business case for a new machine has to show real cycle time or scrap gains, not just nice-to-haves. Quality investments are easier to justify when they're tied to audit findings or escape reduction. If I can show fewer nonconformances, I usually get the budget, if it's just better dashboards, it's a harder conversation."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Final question: what advice would you give an investor or operator evaluating these three vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Look at how well they play with others. No plant runs a single vendor, so integration and data openness end up mattering more than the spec sheet over a five-year horizon. For additive specifically, weigh the qualification support heavily, because that's where the real cost sits. And talk to quality people, not just manufacturing engineers, we see the pain points the sales decks leave out."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thank you, that's very helpful. That covers everything on our list for today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Good luck with the study."
+  }
+ ]
+}

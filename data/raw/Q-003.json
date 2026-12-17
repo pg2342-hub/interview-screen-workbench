@@ -1,0 +1,133 @@
+{
+ "id": "Q-003",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; this conversation is recorded for a published advanced manufacturing study, so please avoid nonpublic or personal information. To start, can you describe what your operations engineering team is responsible for today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I run operations engineering, so that's process engineering, equipment strategy, and the automation and controls group across our motor plants. Basically, if a line needs a new machine, a retrofit, or a controls standard, it comes through us. We also own the capital plan for production equipment, at least the first draft of it before finance gets their hands on it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with controls. What does your factory automation stack look like, and how big is the connected footprint you manage?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's mostly Meridel Controls on the PLC and motion side, with some legacy stuff we inherited that we're slowly standardizing away from. The connected footprint grew a lot faster than I expected, honestly. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. That growth is mostly sensors, drives and edge gateways, not new PLCs, but it all has to be managed and patched, which is where the real workload landed."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up standardizing on Meridel Controls rather than keeping a mixed environment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A mixed environment sounds flexible until you're trying to staff it. We had technicians who were great on one platform and lost on another, and every plant had its own way of doing things. Meridel won on three things: the engineering software is consistent across their hardware range, their drive integration for motor test stands is really good, and their distribution and support coverage lined up with where our plants are. Price was not the deciding factor; it was more about not having to train people twice."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what does a controls refresh cost for a typical production line in your world?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It depends a lot on how much motion is involved, but for a winding or assembly line I'd say the controls hardware and engineering together land somewhere in the low hundreds of thousands, maybe 150 to 400 thousand dollars per line in the market generally. The hardware is often less than half of that. Integration labor, validation, and downtime cost \u2014 well, downtime isn't on the invoice, but it's the number that actually scares people. Software licensing has crept up too, I'd guess it's now 10 to 15 percent of a refresh where it used to be an afterthought."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How is overall capital spending trending for your team this year compared to last?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's up, and frankly we're getting more room than we planned. Demand on the EV traction motor side has been strong and that drives the equipment conversations. Our quarter came in around 1,140 million and margin was a little under 41.2 percent, so whatever the analysts are modeling is going to look light. So the budget discussion has shifted from 'justify every dollar' to 'where can we add capacity without wrecking quality.'"
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I can't take nonpublic financial results, so let's set that aside. Turning to additive, how are you using industrial 3D printing today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly for tooling and fixtures, plus some prototype housings. We run a couple of Axiom Additive polymer systems in our engineering center and one metal system that we use for conformal-cooled tooling inserts and some cooling jacket prototypes. We're not printing production motor parts at volume \u2014 the economics aren't there yet for our part counts. But for fixtures it's been a real win; we went from waiting weeks on a machined fixture to having one on the line in a couple of days."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do these systems cost in the market, and how do you think about the total cost beyond the purchase price?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Industrial polymer machines in the class we use run roughly 100 to 300 thousand dollars, and metal powder bed systems are more like half a million up to one and a half million depending on build volume and laser count. The purchase price is honestly the easy part. Service contracts typically run 8 to 12 percent of list per year, the materials carry a premium, and for metal you need powder handling, a proper room, post-processing, heat treat \u2014 that whole chain can double what you thought you were spending. I tell people to budget the room before the printer."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you choose Axiom Additive, and what else was in the evaluation?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a structured evaluation with sample builds \u2014 our own fixture designs and a tooling insert \u2014 scored on dimensional accuracy, surface finish, and how much post-processing each part needed. Axiom was strong on repeatability and their software for build prep was better than I expected. Procurement handled the commercial side and pushed hard on the service terms. If your team wants the details, our procurement lead Luis Ortega is at 555-0199. Where Axiom was weaker was lead time on spare parts early on, though that's improved."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to machining, where does Kinsey Machine Tools fit in your operations?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Kinsey is our main supplier for CNC machining centers, mostly for shafts, end bells and housings. We have a mix of their horizontal machining centers and some five-axis machines for the more complex housings. They're private, so you don't see as much about them publicly, but in our experience they're very responsive \u2014 application engineers actually show up, which is rarer than it should be."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are typical market price ranges for the kinds of machines you buy from Kinsey or its peers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a production horizontal machining center with pallet changer you're generally looking at something like 300 to 700 thousand dollars, depending on spindle and automation. Five-axis machines in the size we use are in a similar band, maybe a bit higher, 400 to 900 thousand if you add probing and automation cells. Tooling and workholding add another 10 to 20 percent easily. And again, installation, foundations and the first few months of tuning \u2014 that's on you."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you characterize Kinsey's reliability compared with the other machine tool vendors you've used?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's been good, genuinely. Spindle life has met or beaten spec, and when we've had issues the root cause was usually us \u2014 coolant management, mostly. I've used other builders at my previous company, Granick Industries, and the support difference was noticeable. You can email my old manager, Neil Banerjee, at neil.banerjee@vantor.example, and they'd tell you the same thing. I'd put Kinsey's uptime on our lines in the same range as the best we've run, maybe slightly better on the horizontals."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead twelve to eighteen months, what are you planning to buy, and is there anything you expect to cut back?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Buy-wise, more machining capacity is the clearest one \u2014 housings are a bottleneck, so a few more horizontals, likely with pallet automation. On controls, we're continuing the Meridel standardization, the remaining legacy lines get converted. Additive, I'd say modest growth: probably another polymer system for fixtures at a second site, but we're holding off on a second metal machine until we can prove a production part case. Where we'll cut is custom one-off automation from small integrators \u2014 we've been burned by orphaned code, so we want more standard cells and less bespoke stuff."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do the three covered vendors compare on software and data, given your growing connected footprint?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Meridel is the most mature on data \u2014 their controllers expose data cleanly and their gateway options are solid, so they're the backbone. Kinsey's controls integration is decent, they play well with standard protocols, but their own analytics software is a bit thin; we mostly pull the data out and do our own thing. Axiom's build data is rich, almost too rich, and getting it into our quality system took some custom work. If I'm ranking on how easy it is to get data into our systems, it's Meridel, then Kinsey, then Axiom, though Axiom's gotten better."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What trends are you seeing in pricing or commercial terms across these categories?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Software and subscription pricing is the big shift. Everyone wants recurring revenue now \u2014 controls software, additive build-prep licenses, even machine monitoring on CNCs. Hardware pricing has been more stable, maybe low single-digit increases annually, but lead times have come down from where they were a couple years ago. The thing I watch is service contract escalators; those quietly add up, and I think buyers underweight them."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If an operator in a similar position asked you for one piece of advice on equipment strategy right now, what would it be?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Standardize earlier than feels comfortable. The cost of a mixed fleet doesn't show up in any single purchase, it shows up in training, spares, and how long it takes to fix a line at two in the morning. And plan the whole system \u2014 room, people, software, data \u2014 not just the machine. The machine is usually the least risky part of the decision."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and the detail on the vendors and price ranges."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Good luck with the study."
+  }
+ ]
+}

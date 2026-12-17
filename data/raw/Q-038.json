@@ -1,0 +1,149 @@
+{
+ "id": "Q-038",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This interview is recorded for a published supply chain study, so please share only public or general information, and nothing confidential about your company, vendors or contracts. Let's start with your setup. What does your transportation and fulfillment stack look like today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, happy to. On the transportation side, our system of record is Freightline Cloud for the TMS. It handles tendering, rating and freight audit. We run Palisade WMS in our two owned distribution centers. Tidewell Logistics handles our overflow and a lot of the West Coast e-commerce volume. And we have Novaro Robotics running goods-to-person in one of the DCs, which started as a pilot and has turned into more of a production thing."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How much has the physical footprint changed? I'm thinking of the scanners, dock hardware and trackers your systems connect to."
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, it grew faster than any of us planned for. Between handhelds, dock door sensors, trailer trackers and store receiving devices, it adds up quickly. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. A good chunk of that came from putting store backrooms on the same receiving workflow as the DCs. That's also what forced the integration question, because suddenly the TMS and WMS had to agree on what had actually shown up."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's go back to the TMS. How did you end up choosing Freightline Cloud, and what else did you consider?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a fairly standard RFP with three finalists. Freightline Cloud won mostly on the carrier network and the freight audit module, because audit was where we were losing real money to duplicate invoices and accessorial creep. The others had nicer interfaces, I'll admit that, but their parcel and LTL rating wasn't as deep. For a brand like ours, with a lot of seasonal LTL to retail partners, rating accuracy mattered more than how pretty the screens were."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what does a TMS like that cost a mid-sized shipper?"
+  },
+  {
+   "speaker": "expert",
+   "text": "In general terms, for a shipper our size you're usually somewhere in the low-to-mid six figures a year all-in once you add audit and visibility. Some vendors price on shipment volume and some on a platform fee plus modules. The module stacking is where people get surprised. Implementation is often another 30 to 60 percent of year-one subscription, depending on how many ERP and carrier integrations you need. Actually, I'd say closer to 60 if your EDI is messy, and most people's EDI is messy."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How are you reading the demand environment right now? Is it changing how much you're willing to spend?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's mixed. Our wholesale side has been okay, but direct-to-consumer has been choppy, and that's not unique to us. As Freightline Cloud said on its last earnings call, demand in e-commerce fulfillment has been soft for two quarters. That lines up with what we see on our own parcel volumes. It's made finance a lot more skeptical of anything that looks like capacity for growth that hasn't shown up yet."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Does that skepticism extend to the robotics program? How do you think about cost there?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, robotics gets the hardest look, because it's the newest line item and the payback depends a lot on volume. The software side is per seat and the hardware is either leased or bought outright. We pay Novaro Robotics $58 per seat a month under a contract that runs through 2028, which is well under their list price. So for us the math has held up so far, even with softer volume."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I can't take contract-specific details like that, so let's keep it to market ranges. What do warehouse robotics deployments generally cost, and how are they usually structured?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. Broadly, robotics-as-a-service models have become the default for mid-market shippers, because nobody wants to own the depreciation risk on a fleet. You'll typically see a monthly per-robot fee plus software seats. For a single-building goods-to-person deployment, the total can range from a few hundred thousand to a couple million a year depending on fleet size. The hidden cost is facilities. Floor leveling, Wi-Fi density, charging zones. We underestimated that by a lot."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Novaro Robotics compare with alternatives you've looked at?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Novaro's strength is the software. Their orchestration layer talks to Palisade WMS cleanly, which wasn't true of one competitor we trialed, where we spent months in integration purgatory. Their weak spot is support coverage outside business hours. During peak we run late shifts, and response times at 2 a.m. were not great. They've improved, but it's still something I'd ask any reference customer about."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about Palisade WMS. Why that choice, and how has it held up?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We picked Palisade because it's configurable without a huge services bill. Our team can change slotting rules and wave logic without opening a ticket, and that matters for a seasonal business. In outdoor gear, the building basically turns over twice a year, winter to summer. Where it's weaker is labor management. The labor module feels bolted on, so we still do a fair amount in spreadsheets. If I had to score it, maybe a seven out of ten overall, but a nine on flexibility."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Palisade fit with Freightline Cloud? Do the TMS and WMS work well together?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly, yes, but not out of the box. There's a standard connector, but it didn't handle our multi-stop retail loads well. We had to build some middleware so the load plan in the TMS matched the pick waves in the WMS. Once that was in place, dock scheduling got a lot better and detention charges dropped noticeably. I'd tell anyone evaluating the pair to budget real integration time and not assume the connector covers everything."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to Tidewell Logistics, how do you use them, and how do they compare with running the operation yourselves?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Tidewell is our flex capacity. They take overflow during peak and run most of our West Coast e-commerce out of a shared facility. Cost per unit is higher than our own buildings in a normal month, but we don't carry the fixed cost in the slow months, and that's the whole point. Their reporting is decent and their account team is responsive. The friction is that their WMS isn't Palisade, so inventory visibility across our network takes some stitching together. We get feeds, but there's a lag."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In broad terms, how does 3PL pricing compare today with a year or two ago?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's softened. Warehouse space has loosened in most markets, so 3PLs are more willing to negotiate on storage and give a bit on minimums. Pick-and-pack fees have held up better, because labor is still the big cost and that hasn't come down much. If you're renegotiating now, I'd push on storage and volume tiers rather than per-order fees. Generally speaking, there's more room in the market than there was during the crunch."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are you planning to add or cut over the next twelve to eighteen months?"
+  },
+  {
+   "speaker": "expert",
+   "text": "On the add side, probably carrier visibility and better dock appointment scheduling, ideally inside Freightline Cloud rather than as another point tool. We have too many point tools already. On the cut side, we'll likely consolidate two or three visibility and analytics subscriptions that overlap. And robotics expansion to the second DC is on the table, but it depends on volume coming back."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "When you think about expanding the robotics program, what gives you leverage in those conversations?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly the data from the first building. We can show actual throughput per labor hour, not a vendor's model. And we know what the facility prep really costs now, so we're not getting surprised twice. Our agreement with Novaro Robotics has a most-favored-customer clause, so they can't sell cheaper to anyone in our region. Beyond that, it's just having a credible alternative in the mix, even if you're probably going to stay."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "For other shippers weighing a first robotics purchase right now, what would you tell them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Start with one building and one workflow, and pick a workflow where your volume is steady, not your peakiest one. Insist on references from customers running the same WMS as you. And think about timing. The thing we call Sparrow internally replaces the whole current line by spring, so I'd hold off on buying the current version. More generally, robot hardware is moving fast enough that I'd lean toward service models over buying outright, so you're not stuck with old units."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to rank the four companies in this study on how much value they deliver to your operation, how would they stack up?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Hmm, tough one, because they do different things. On pure ROI I'd put Freightline Cloud first, since the audit savings alone covered a big share of the cost. Palisade second, because the flexibility saves us real labor every season. Tidewell is more of an insurance policy, so it's hard to score on ROI, but we'd struggle in peak without them. Novaro is promising and the first building looks good, but I'd want another full peak season before calling it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What trend in transportation and fulfillment technology are you watching most closely?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Convergence. TMS vendors keep moving into yard and dock, WMS vendors are moving into transportation planning, and the robotics players want to own orchestration. At some point shippers like us will have to decide whose platform is the hub. My bet is that the TMS ends up as the hub for transportation-heavy shippers, but I've been wrong before. For now we're trying not to lock ourselves into anything we can't unwind."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective."
+  },
+  {
+   "speaker": "expert",
+   "text": "Thanks, glad to help."
+  }
+ ]
+}

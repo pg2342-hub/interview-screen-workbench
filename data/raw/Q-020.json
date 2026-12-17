@@ -1,0 +1,165 @@
+{
+ "id": "Q-020",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; this conversation is recorded for publication, so please stick to public information and skip personal details, and today we're covering transportation software, warehouse management, warehouse robotics and third-party logistics."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, happy to do it. I run fulfillment for a beverage business, so a lot of what I'll say is colored by heavy cases, date codes and very seasonal volume. Summer and the holidays basically define our year."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with the stack. What does your team actually run today across transportation, warehousing and outsourced logistics?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Transportation is on Freightline Cloud, which handles load planning, carrier tendering and freight audit. Our owned distribution centers run Palisade WMS, and we have one building piloting Novaro Robotics units for pallet and case movement. Tidewell Logistics handles overflow storage and some regional distribution, mostly in peak. It's a fairly common mix for a mid-to-large shipper, honestly nothing exotic."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up on Freightline Cloud? What were you replacing and what did the selection look like?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We were on an older on-premise TMS that had been customized to death, and every carrier integration was its own little project. We ran a formal RFP with three finalists and Freightline won mainly on the carrier network and the rating engine. The other two were fine on paper, but their demos fell apart a bit when we threw our real multi-stop beverage routes at them. That's always the test, by the way: give them your ugliest lanes, not the clean ones."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did the cutover itself go? Transportation migrations have a reputation for being painful."
+  },
+  {
+   "speaker": "expert",
+   "text": "We phased it by region and ran parallel for about six weeks, which felt slow at the time but paid off. Carrier onboarding was the part I was most nervous about, and Freightline's team had most of our core carriers already connected. In my 13 years running this function here, I've never seen a vendor switch go this smoothly. We had a couple of hiccups with accessorial charges in freight audit, but nothing that hit customers."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In broad market terms, what does a TMS at your scale tend to cost?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a shipper moving tens of thousands of loads a year, cloud TMS subscriptions generally land in the low to mid six figures annually. Some vendors price per load or by freight spend under management, others by modules and users. Implementation typically runs somewhere between half and a full year's subscription on top. Freightline sits toward the upper-middle of that range in my experience of the market, but you're paying for the carrier connectivity, so I think it's defensible."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to warehouse management. Why Palisade WMS, and how is it performing?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Beverage has some specific needs: lot tracking, best-by dates, first-expired-first-out picking, and a lot of mixed-pallet builds for retail. Palisade handles the date and lot logic really well out of the box, which mattered more to us than flashy features. Where it's weaker is labor management; the engineered standards module feels a generation behind. We've patched around that with reporting, but it's a known gap."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's the plan for Palisade going forward? Expanding, holding steady, or trimming?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Trimming, but not because we're unhappy. When we rolled it out we licensed basically everyone who touched the floor, and a lot of supervisors and office folks barely log in. We plan to cut our warehouse management seats by about a third at renewal next year. The core sites stay on it; it's really just right-sizing the license count to who actually uses it daily."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "For context, what do cloud WMS licenses typically run per user in the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Broadly, I see cloud WMS pricing somewhere around one hundred to two hundred fifty dollars per user per month, often with a per-site platform fee layered in. Volume tiers help, and multi-year terms usually knock something off. The catch is that a lot of vendors are moving toward site-based or volume-based pricing, so the seat count matters less over time. Palisade still leans on seats, which is partly why the cleanup makes sense for us."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Palisade compare with what you've used elsewhere?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Before this I was at Kestrel Outdoor, which was much more each-pick e-commerce, small parcel, lots of returns. We ran a heavier tier-one system there that could do anything, but every change needed a consultant. Palisade is faster to configure and the admin screens are something my own team can actually maintain. For case-heavy distribution like ours I'd pick it again; for a complex e-commerce operation, I'd want to look harder."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about the Novaro Robotics pilot. What are the robots doing and how is it going?"
+  },
+  {
+   "speaker": "expert",
+   "text": "They're autonomous mobile units moving pallets and full cases between receiving, storage and staging in one building. Beverage is heavy, so payload capacity was the first filter, and Novaro was one of the few that handled our loads without derating. Directionally it's going well; travel time for our drivers is down and we're seeing fewer forklift touches in the aisles. It's not a lights-out warehouse or anything, it's very targeted."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Was the business case easy to get approved internally?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Not at first, no. Finance looked at the labor math a couple of years ago and it just didn't pencil out with the wage rates at the time. You can email my old manager, Maria Okonjo, at maria.okonjo@bracken.example, and they'd tell you the same thing. What changed it was turnover and overtime costs in peak, which made the reliability argument a lot more compelling than the pure headcount argument."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How are robotics deals generally structured and priced in the market right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "You see two models: robots-as-a-service and outright purchase. Subscription pricing for heavier-payload mobile robots tends to run roughly fifteen hundred to thirty-five hundred dollars per robot per month, depending on payload and software. Buying outright is more like thirty thousand to eighty thousand plus per unit, and then integration and site mapping on top. Novaro offers both, which helped, because nobody wanted to commit capital before the pilot proved out."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you expect to expand robotics beyond the pilot site?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Probably, but I'm hedging on timing. The big question is integration; Novaro has a connector to Palisade, and it works, but task interleaving between the robots and our human drivers still needs tuning. If we get that right, a second building in the next couple of years seems reasonable. If not, we stay at one site and keep learning."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Tidewell Logistics fit into the picture, and how has that relationship evolved?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Tidewell started purely as peak overflow, pallets we couldn't fit in our own buildings in the summer. Over time they picked up some regional distribution and display builds for retail promotions. They've been reliable, and their systems talk to Freightline without much fuss. Honestly it's a done deal: Tidewell Logistics is buying us, and the announcement is this week or next."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I can't take that kind of information here, so let's set it aside. Speaking generally, what do 3PL services like overflow storage and handling cost in the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Got it, fair enough. Pallet storage generally runs something like fifteen to thirty dollars per pallet per month depending on region and whether it's temperature controlled. Handling in and out is often priced per pallet or per case, and value-added work like display builds is usually hourly or per unit. Peak surcharges are where people get surprised, so I always push for those to be spelled out up front."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Stepping back, how would you compare the four vendors in terms of strengths and weak spots?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Freightline is strongest on network and carrier connectivity; the weak spot is that analytics feel bolted on and we still export a lot. Palisade is solid on inventory accuracy and lot control, weaker on labor tools. Novaro has good hardware for heavy loads, but they're smaller, so their professional services bench gets stretched. Tidewell is dependable on execution; I'd just say their pricing transparency in peak could be better."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Where is spend shifting for you over the next year or two? What grows and what shrinks?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Software spend is roughly flat, maybe slightly down on warehouse management because of the license cleanup. Automation is the growth area, but measured, pilot first, then scale. Transportation we'll keep investing in, mostly around dock scheduling and better visibility. Outsourced logistics depends a lot on how peak forecasts look, so that line moves around year to year."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What adoption trends are you seeing among peers in beverage and consumer goods?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Everybody's talking about automation, but actual deployments are still pretty targeted, pallet movement and case picking more than full goods-to-person. Cloud TMS is basically the default now; I rarely hear of anyone going back on-prem. The other thing is consolidation of point tools; people are tired of ten small vendors and want fewer platforms that integrate cleanly. And labor, honestly, is still the driver behind almost every decision."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. If a peer were evaluating these categories today, what's the one piece of advice you'd give?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Test with your worst data, not your best. Make vendors run your ugliest lanes, your messiest SKUs, your peak-week volumes, and watch what breaks. And for robotics specifically, start on subscription so you can walk away if the integration doesn't land. That's saved us more than once, well, at least it's kept options open."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and for the detail on pricing ranges and vendor comparisons."
+  },
+  {
+   "speaker": "expert",
+   "text": "Anytime, it was good to think it through out loud. Thanks for having me."
+  }
+ ]
+}

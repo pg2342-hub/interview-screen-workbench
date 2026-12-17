@@ -1,0 +1,149 @@
+{
+ "id": "Q-048",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is recorded for a published research transcript, so please keep to your own experience and public information, and skip anything confidential or personal. Today's scope is grid storage, transformers and solar inverters. To start, what does your team own on the electrical side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I sit over the electrical design side for a solar developer, so basically everything from the module string out to the point of interconnection lands on my desk at some point. That's inverter selection, the collection system, the medium-voltage and substation transformers, and more and more the storage piece, since a lot of what we're building now is solar-plus-storage. I'm not the buyer of record, procurement signs the POs, but they don't sign much in my area without our sign-off."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How big is the fleet you're designing and supporting today, roughly?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's grown faster than our tooling has, honestly. We're mostly distributed and small utility-scale, so lots of sites rather than a handful of giant ones. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. That counts inverters, meters, tracker controllers, the storage controllers, all of it talking back to our monitoring platform. That growth is a big reason we've become a lot pickier about what we put in the field."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with inverters. What are you running, and how did you land on it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly string inverters, and Brightgate Inverters is our largest share on the newer builds. We still have some central inverter sites from before, but for the site sizes we do, strings just win on redundancy, one unit goes down and you lose a sliver of the site instead of a quarter of it. When we picked Brightgate, the deciding things were the grid-support functions, how cleanly they met the interconnection requirements in our states, and frankly how good their commissioning documentation was. Price mattered, but the spread between the top few vendors was smaller than the spread in how painful they were to commission."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does the pricing range look like for string inverters in your segment right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For commercial and small utility-scale strings, you're generally looking at something like four to seven cents a watt AC for the hardware, depending on volume, the power class and how much you're bundling in. Larger orders push you toward the bottom of that. Where people get surprised is the service side, extended warranties and service agreements can add a meaningful chunk over the life of the site, sometimes a cent or two a watt equivalent once you annualize it. So we look at it as a total-cost number, not the sticker."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How has Brightgate performed in the field compared with other options you've used?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Pretty well, with some caveats. Failure rates have been in line with what we'd expect, nothing alarming, and their firmware updates have actually improved things rather than breaking them, which is not something I can say about every vendor. The weak spot was early on, their field service coverage was thin in a couple of our regions and turnaround on replacements could stretch. It's gotten better. If you want to sanity-check the reliability side, it's well known among people who've worked with our fleet. You can email my old manager, Maria Okonjo, at maria.okonjo@solace.example, and they'd tell you the same thing. Anyway, overall I'd put them in the top tier for our use case."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to transformers, how do you source pad-mounts and substation units, and where does Ferrovane fit?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Ferrovane Transformers is one of our main suppliers for the pad-mount step-ups and some of the larger units. Transformers were the bottleneck for the industry for a good while, lead times on some units stretched past a year, and the vendors who actually delivered on their quoted dates earned a lot of loyalty. That's really how Ferrovane got in with us. They weren't the cheapest quote but they hit their dates, and a missed transformer delivery can blow up a whole interconnection schedule."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are typical price ranges and lead times you're seeing for those units?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Lead times have come in from the worst of it, but they're still long, I'd say six months to a year for a typical pad-mount in the low-megavolt-amp range, longer for anything substation-class. Price-wise a standard pad-mount in that size has been landing somewhere in the mid five figures up into low six figures, depending on the spec, and substation units are a whole different conversation. On our side the commercial structure has been decent. Our agreement with Ferrovane Transformers has a most-favored-customer clause, so they can't sell cheaper to anyone in our region. That gives procurement some comfort when the market moves."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I'll need to leave that kind of detail out of the transcript, so let's move on. How do you evaluate transformer vendors technically, beyond delivery?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. Technically it's losses, efficiency at partial load, the fluid type, and how the design handles the harmonic content from inverters. Solar transformers see a weird duty cycle, heavy loading midday, light loading the rest of the time, so no-load losses matter a lot more than people think. We also look at how responsive the engineering team is on custom taps or impedance tweaks, because utilities sometimes come back late in interconnection with a change and you need the vendor to turn that around."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On storage, what's your current approach, and how does Quillon Grid Storage factor in?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Storage is newer for us at scale, but most of our pipeline now has it attached in some form. Quillon Grid Storage is one of the integrated system vendors we've deployed, and the appeal there is that they deliver a fairly complete package, the battery enclosures, power conversion and controls, so there are fewer interfaces for us to own. Being public, their financial position is also easier for our finance folks to get comfortable with, and that matters on a fifteen-to-twenty-year asset where you care whether the warranty provider will still be around."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What price ranges are you seeing for integrated storage systems?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's moved a lot, mostly down. For a fully integrated system at the size we do, you're probably somewhere in the range of two hundred fifty to four hundred dollars per kilowatt-hour installed, and the spread depends heavily on duration, site work and the interconnection costs. Two-hour systems carry a higher per-kWh number than four-hour, since the power electronics get spread over less energy. And then the long-term service agreement and augmentation plan, that's where vendors really differentiate, and where you need to read carefully."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Quillon compare on the operations side once systems are live?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Their controls integration has been solid, and the dispatch behaved the way we modeled, which is honestly the main thing. Where I'd ding them a bit is on data access, getting the cell-level and thermal data out of their platform into our own monitoring took more work than it should have. That was a theme across storage vendors, to be fair, not just them. Availability numbers have been in the high nineties on what we have, which is roughly what we contracted for."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead, what are you planning to buy more of, and what are you cutting back on?"
+  },
+  {
+   "speaker": "expert",
+   "text": "More storage, for sure, that's the clearest trend in our budget. On the inverter side we're actually trimming spend, mostly because we've built up our own field capability and the fleet has matured. We plan to cut our inverter service contracts by about a third at renewal next year. We're not changing vendors, we're just bringing more first-line troubleshooting in-house and keeping the manufacturer for the deep repairs and warranty work."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's driving that shift toward in-house service?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mainly the numbers. With that many devices in the field, paying a premium for a truck roll on every nuisance fault stopped making sense, a lot of trips were firmware resets or a tripped breaker. Our monitoring is good enough now that we can triage remotely and only send someone when there's real hardware involved. I'd guess other developers our size are doing the same math, so inverter vendors probably see more pressure on service revenue going forward."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to rank the three covered vendors on how critical they are to your pipeline, how would you put it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Hmm, honestly the transformer piece is still the one that can stop a project dead, so Ferrovane is critical in the sense that a slip there costs us the most. Quillon is critical in the sense that storage is where the growth is, so that relationship gets more strategic every year. Brightgate is the most mature, I'd call it essential but replaceable, there are a few credible inverter alternatives if we ever needed them, which isn't as true for transformers right now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would make you switch away from any of them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For transformers, missed delivery dates, full stop, that's the one thing that would get us shopping. For storage, it'd be warranty or augmentation terms that don't hold up, or if the data access stays clunky as we scale. For inverters, probably a meaningful price gap combined with equivalent grid-support features, because switching costs there are mostly re-qualification with utilities and retraining our techs, which is real but manageable."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Any trends in grid codes or interconnection that are changing what you specify?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, the grid-support requirements keep tightening, more ride-through, more voltage and frequency response, and in some places utilities want grid-forming capability on the storage side. That pushes us toward inverters and power conversion systems with more advanced firmware, and it favors vendors who can actually certify against the newer standards quickly. It's also adding transformer and protection studies earlier in our process, which, sorry, I should say it's adding time more than cost, but time is cost for a developer."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What's one thing investors in this space tend to misunderstand?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I'd say they underweight the boring equipment. Everyone looks at module and battery prices, but transformers and switchgear quietly set schedules, and schedule is where developers make or lose money. And on storage, the headline per-kWh number gets all the attention when the long-term service and augmentation terms are what actually decide whether a project pencils out over its life."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thanks for your time today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help, thanks."
+  }
+ ]
+}

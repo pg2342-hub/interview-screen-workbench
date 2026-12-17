@@ -1,0 +1,157 @@
+{
+ "id": "Q-055",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. As a reminder, this conversation is recorded for a published study on enterprise applications, and we'll stay away from nonpublic or personal details. To start, can you give a quick picture of the application landscape your team runs today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. We're a regional hospital system, privately held, so the clinical record system is the center of gravity, but that's not really what you're asking about. Around it we run Lumetric for finance, supply chain and HR, Corvane for referral management and some patient outreach, Tessaro for the service desk, and Brightwell Data for a chunk of our integration work. There's also a long tail of departmental stuff I'd rather not count, honestly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with the ERP side. How did Lumetric end up as your system of record for finance and supply chain?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It predates some of my involvement, but I sat on the re-evaluation when we moved to their cloud version. The big thing for us was supply chain, because in a hospital the item master and par levels are basically patient safety issues, not just accounting. Lumetric had decent healthcare-specific content out of the box, like implant tracking and recall workflows. The competing bids were either more flexible and way more custom, or cheaper and thinner on the supply side."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How has the cloud move gone in practice?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly fine, a little painful. The quarterly update cadence is the adjustment, because you can't just freeze the system the way we used to, and our clinical departments hate surprises. We ended up building a small regression testing routine around every release. Net, though, I'd say we spend less time on the platform itself and more on process, which is where you want to be."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Before we go further, could you describe how your IT organization is structured, at a general level, so readers understand the context of your decisions?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Generally, I own applications, infrastructure and the service desk, and security reports up separately to the CIO, which is pretty common in health systems now. One thing \u2014 please keep my title generic in whatever you publish. I'm the only person in this role at a company our size in Billings, so anyone local would know it's me. Anyway, the short version is I have application leads for ERP, clinical-adjacent systems and integration, and they each run small teams."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood, I'll steer clear of that kind of detail. Let's move to the CRM side. What role does Corvane play in a hospital setting?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's less about sales and more about referrals and access. We track physician referral relationships, leakage out of network, and we run outreach campaigns, like screening reminders and post-discharge follow-ups. Corvane has a healthcare data model that saves you from bending a sales CRM into shape, which I learned the hard way at my previous employer, an insurer, where we built a lot of that ourselves. The catch is it's not cheap, and you need someone who really knows the platform or it sprawls fast."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Corvane's pricing land for an organization of your size, in rough terms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's per user, with add-ons for the healthcare data model and the marketing module, and the add-ons are where it gets you. For a regional system with a few hundred users, you're talking mid six figures a year all in, roughly, once you add the marketing piece. Could be a bit higher depending on how many contact center seats you license. I'd say it's priced at a premium to alternatives, and they know they're the default choice."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to IT service management, how did you choose Tessaro, and how is it priced?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We picked Tessaro because it was easier to stand up than the big enterprise platforms and our service desk team could configure it themselves without a consultant for every change. The pricing model is what's interesting. Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off. We have multiple hospitals plus clinics, so the per-site structure actually matters a lot for us, and frankly it's pushed us to consolidate how we count sites. Per agent pricing would probably have been cheaper in our shape, but that's not the model they lead with."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How satisfied is your team with Tessaro day to day?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The agents like it, the portal is clean, and the knowledge base is decent. Where it falls short is asset management and anything resembling medical device tracking \u2014 we've got biomed equipment on the network and Tessaro doesn't really understand that world. And the reporting is fine until leadership wants something cross-functional, then we're exporting to a spreadsheet, which, you know, defeats the purpose."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you planning any changes to that spend?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yes, and it's less about the vendor and more about our own footprint. We've had a lot of license creep \u2014 people who got agent seats during a project and never gave them up, a couple of sites that got merged operationally but still count separately. We plan to cut our help-desk software by about a third at renewal next year. Some of that is right-sizing, some is pushing more tier-one into self-service and automation so we need fewer full seats. We'll still be on the platform, just leaner."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Would you consider replacing Tessaro outright with a larger ITSM platform?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We've talked about it. The pitch from the bigger players is always the single platform, ITSM plus asset plus HR service delivery, and that's appealing on a slide. But the migration cost and the admin overhead scare me, honestly, for a team our size. I'd want to see Tessaro fall further behind on asset management before I'd go through that. So: watching, not shopping."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about Brightwell Data. What problems does it solve for you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Integration is the unglamorous heart of a hospital. We've got the clinical system, Lumetric, Corvane, payroll, a bunch of lab and imaging feeds, plus external partners. We still have a traditional clinical interface engine for the real-time clinical messaging, and Brightwell handles the business and analytics flows \u2014 moving data into the warehouse, syncing master data between ERP and CRM, that kind of thing. It replaced a lot of hand-written scripts that only one or two people understood."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Brightwell compare to the integration tooling bundled with Corvane or Lumetric?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The bundled tools are good inside their own walls, and they're fine for point-to-point, like Lumetric to Corvane for provider master data. The problem is once you have five or six systems, each vendor's tool wants to be the hub, and you end up with three hubs. Brightwell is neutral, which is the whole value. Its connectors for the big enterprise suites are solid; the healthcare-specific connectors are thinner, so we still write some custom pieces."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does Brightwell cost, roughly, and how is it trending?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's consumption-based now, which, mixed feelings. We're in the low-to-mid six figures annually, and the number creeps every year as we add pipelines. The consumption model is fair in principle but hard to budget for in healthcare, where finance wants a fixed number twelve months out. We've negotiated some committed-use structure to make it predictable, which I'd recommend to anyone."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Across the four vendors, which relationship would you describe as strongest, and which needs the most work?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Strongest is probably Brightwell \u2014 they're small enough that we get real engineering attention and they actually take roadmap input. Lumetric is solid but very process-driven; you feel like one of many. Corvane is the one that needs the most work, mostly because of how aggressive the account team is on upsell \u2014 every quarterly review turns into a pitch for another module. Tessaro's fine, kind of in the middle, responsive but limited in what they can do for us product-wise."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Where is AI showing up in your buying decisions across these categories?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Everyone's pitching it. The places I actually see value are service desk \u2014 ticket triage, suggested answers, summarizing long threads \u2014 and in Lumetric, invoice matching and anomaly flags in supply spend. On the CRM side, the AI features are mostly about content generation for outreach, and in healthcare we're cautious, because anything patient-facing goes through compliance and legal. What I don't love is that AI is usually a separate SKU, so it inflates the renewal for features we haven't validated yet."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How are you evaluating whether those AI add-ons are worth paying for?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We try to run time-boxed pilots with clear metrics before committing. For the service desk it's straightforward \u2014 deflection rate, time to resolve, agent handle time. For the ERP side it's harder, because the benefit shows up as fewer exceptions in accounts payable, and that takes a few months to measure. If a vendor won't give us a pilot window, that's a yellow flag for me, honestly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at the next twelve to eighteen months, where do you expect your overall spend across these categories to go?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Roughly flat overall, but shifting underneath. ERP holds steady, maybe up a little with the annual uplift. CRM probably grows, because access and referral management are board-level priorities right now. Integration grows modestly. Service desk shrinks, like I mentioned. Hospital margins are tight, so anything that grows has to be paid for by something else shrinking \u2014 that's just the reality."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What advice would you give to peers at similar health systems evaluating these vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Get your integration strategy straight before you buy the next application, because that's where the hidden cost lives. Push for committed-use or capped pricing on anything consumption-based. And at renewal, do a real license audit \u2014 we found, I want to say, close to a fifth of seats in a couple of tools weren't being used meaningfully. Actually, it was a bit less in one of them, but the point stands. Nobody volunteers that money back; you have to go find it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to. Good luck with the study."
+  }
+ ]
+}

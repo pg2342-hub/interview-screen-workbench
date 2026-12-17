@@ -1,0 +1,125 @@
+{
+ "id": "Q-009",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is recorded for an advanced manufacturing study, so please stick to public information and leave out confidential or personal details. To start, what does your quality organization rely on today across machining, automation controls and additive?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. On the machining side, most of our valve bodies and pump housings run through CNC cells, and a good chunk of those are Kinsey Machine Tools horizontals and a couple of five-axis machines. Our assembly and test lines run on Meridel Controls, including the PLCs, the HMI layer and some of their data collection modules. Axiom Additive printers mostly handle fixtures, gauges and some prototype work. Quality touches all three, because if a cell drifts, it shows up in my scrap numbers before anyone else notices."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing Kinsey for the machining cells? What did the evaluation look like?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, repeatability was the whole conversation. When I was at Selbrook Aerospace Components, we learned the hard way that a machine that holds tolerance in the demo and then wanders after a thermal cycle is a nightmare. So we ran capability studies on sample parts from each shortlisted builder, did warm-up and cool-down runs, and looked at how stable the Cpk stayed over a full shift. Kinsey wasn't the cheapest, but the thermal compensation was good and their service techs actually show up. Being private, they also felt a bit more flexible on configuration, which mattered for us."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what does a machine in that class cost, and how much does the purchase price drive the decision?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a mid-size horizontal machining center you're generally looking at the mid six figures once it's tooled up with probing and a pallet changer. Five-axis machines can push well past that, especially with automation attached. Purchase price matters, but on our side the bigger number is the cost of quality over the life of the machine, meaning scrap, rework and inspection time. A machine that saves us a CMM check on every tenth part pays back faster than people expect."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's turn to controls. How is software and licensing typically priced in that category, and how has it changed?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It has shifted a lot toward subscription, especially for the analytics and data layers sitting on top of the hardware. The hardware still gets bought outright, but the software is increasingly an annual line item. Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off. On top of that you have integration costs, which can honestly match the license if your plant is a patchwork like most are. I always tell finance to budget for the integrator, not just the vendor."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Helpful. How are you thinking about additive over the next year or two? Is it growing in your operation, holding steady, or shrinking?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's growing, mainly because fixtures and inspection gauges turned out to be a great fit. We used to wait weeks for machined fixtures, and now the team prints them overnight. Axiom Additive hasn't said anything publicly, but we just signed to roll them out across every site, and our order alone is about 50 percent bigger than any deal they've announced. So that's where most of our additive attention is going right now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I need to stop there. I can't take that kind of detail, so let's keep to general trends. From a quality standpoint, how hard is it to qualify printed parts compared with machined ones?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. For fixtures and gauges it's manageable. You verify dimensions, check for warp after a few use cycles, and you're mostly done. Production parts that see pressure are a different story. In a valve, a printed component that holds pressure needs material certification, porosity checks and usually some destructive testing, so the qualification burden is several times what you'd carry for a machined equivalent. That's the main reason additive stays in tooling for us and isn't creeping into wetted parts yet."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you compare Meridel Controls with the alternatives you've seen? Where are they strong and where are they weak?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Their strength is the hardware. It's rugged and the uptime is excellent, and the line guys trust it. Where they've been weaker is getting clean data out of the controllers and into quality systems without a lot of custom work. On the side I advise Meridel Controls on their product roadmap, so I know where they're headed better than most. Sticking to what they've shown publicly, though, they've clearly been investing in the data side, and the recent releases are easier to connect to an SPC platform than the older generation was."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at the broader demand picture for these vendors, what signals are you watching in the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I watch aerospace closely, partly from my Selbrook background and partly because that's where tight-tolerance tooling demand tends to lead. As Meridel Controls said on its last earnings call, demand in aerospace tooling has been soft for two quarters. That lines up with what I hear informally from suppliers, since lead times on some tooling have come in noticeably. For industrial valves and pumps, things feel steadier, mostly driven by replacement cycles and some energy infrastructure work."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On the budget side, what are you planning to add, and what are you planning to cut or consolidate?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Adding: more in-process probing on the machining side, so we catch drift at the machine instead of at final inspection. We're also looking at better data connectivity off the controllers. Cutting: we have a couple of standalone legacy SPC tools that nobody loves, and we want to consolidate them into one platform. We'll probably also retire some older manual gauging stations once the probing is in. I'd say net spend is flat to slightly up, but the mix shifts toward data and away from manual inspection labor."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you see additive replacing CNC for any of your parts, or are they complementary?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Complementary, at least for a valve and pump maker. Machining is still how you get sealing surfaces and bores to the finish and tolerance we need. Where additive steals work is in low-volume tooling, and occasionally a complex internal geometry on a prototype that would be painful to machine. Even then, the printed part usually gets finish-machined on a CNC afterward, so in a funny way Axiom Additive and Kinsey end up feeding each other."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do the three covered vendors compare on service and support, which you mentioned earlier?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Kinsey is the best of the three on field service in my experience. They're smaller, so you get a person who knows your machine. Meridel's support is solid but more tiered, and you sometimes go through a queue before reaching an engineer who can actually help. Axiom Additive is improving, but additive support still feels like it depends a lot on which application engineer you get, with materials questions in particular sometimes bouncing around. To be fair, that's more of an industry maturity thing than a knock on them specifically."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "When contracts come up for renewal, what levers do buyers in your position typically use?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Multi-site commitments are the big one, since vendors want the footprint. Service level guarantees are another, like response times and parts availability, because those matter more to us than a few points on price. We also push for training credits, because turnover on the shop floor means we're constantly retraining operators. And for software, buyers increasingly want the right to export their data in a usable format, so they aren't locked in if they switch analytics tools later."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What adoption trends do you expect across advanced manufacturing over the next two to three years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Closed-loop quality is the big one, meaning the machine measures itself, adjusts, and logs it without a person in the middle. We're not fully there yet, but the pieces exist. I also expect more consolidation of quality data into one place, which helps the controls vendors with good connectivity. On additive, I think it keeps growing steadily in tooling and spare parts, with production use moving slower than the hype suggests, at least in regulated or pressure-rated parts. And labor is the wildcard, because skilled machinists and inspectors are hard to find, and that pushes automation faster than any ROI spreadsheet does."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you were advising an operator evaluating these three vendors today, what's the one thing you'd tell them to test before buying?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Test them on your worst part, not your best one. Every vendor's demo part looks great, so bring the geometry that gives you trouble, run it through a real shift, and measure it yourself. For controls, ask to see data flowing into your own quality system, not their demo dashboard. And for additive, print the fixture, use it for a month, and then measure it again. That last step catches more problems than people expect."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very practical. Thank you for your time and perspective today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Good questions, and it was nice to talk shop for a bit."
+  }
+ ]
+}

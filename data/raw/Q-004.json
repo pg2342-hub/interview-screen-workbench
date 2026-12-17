@@ -1,0 +1,149 @@
+{
+ "id": "Q-004",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; as a reminder, this conversation is recorded for a research study on Real Estate and PropTech, and we'll keep it to general market views, not confidential or personal information."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, understood. Happy to talk about how we think about the stack and the market. I'll keep it at a level I'm comfortable with."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "To start, what does your team use today across access control, leasing and building operations?"
+  },
+  {
+   "speaker": "expert",
+   "text": "On access control we're mostly on Doorway Systems, readers, panels and the cloud management layer, with a handful of legacy buildings still on older on-prem systems we inherited through acquisitions. Leasing workflow, deal tracking and tenant prospecting, a big chunk of that runs through LeaseLoop now. Building operations is the messiest piece, honestly. We've got Canopy Building OS in a subset of the portfolio, and the rest is a patchwork of BMS vendors and spreadsheets the property teams won't let go of."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How large is the footprint you're managing on the device side, roughly, and how has it changed?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's grown faster than I expected, mostly because every renovation now comes with sensors, smart locks, occupancy counters, the whole kit. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. A lot of that is access hardware, but a growing share is air quality and occupancy sensing that tenants now ask about in lease negotiations. That growth is really what pushed us to take a platform approach instead of letting each building pick its own tools."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing Doorway Systems for access control?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It came down to three things: cloud management, mobile credentials, and the integrator network. Office tenants, especially the bigger ones, want badge-on-phone, and they want it to work the same in every building they occupy. We ran a bake-off with two other providers, and Doorway was not the cheapest, but their integrators were in more of our markets, which matters a lot when a reader dies on a Friday afternoon. The API was also decent, well, decent enough, for pushing tenant data in from our leasing side."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does access control run in market terms, hardware and software?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a typical class A office retrofit, you're looking at something like fifteen hundred to three thousand dollars per door installed, depending on how much cabling you have to pull and whether you need new locks. The software side for cloud platforms in the market tends to land somewhere in the range of five to fifteen dollars per door per month, with mobile credentials sometimes priced separately per user. The software line is what grows quietly on you. Hardware is a one-time hit you plan around, but the subscription compounds as you add doors."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to leasing, how do you see LeaseLoop's position against other leasing tools?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I should flag something before I answer that. On the side I advise LeaseLoop on their product roadmap, so I know where they're headed better than most. So take whatever I say about them with that in mind, and I'll keep it to what any customer can see. From a user standpoint, their strength is the deal pipeline and the broker-facing side, which is where a lot of older tools are clunky. Where they're thinner is the lease administration and accounting handoff; we still reconcile a fair amount manually against our property management system."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. What does leasing software tend to cost for a portfolio like yours?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Pricing in that category is all over the place. Some vendors price per user, roughly a hundred to three hundred dollars per seat per month, and others price per square foot under management, which for office can work out to a few cents per foot per year. For a mid-size office REIT, the all-in for leasing software including implementation often runs somewhere in the low to mid six figures annually. Implementation is the part people underestimate; data migration from old lease abstracts is painful."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How about Canopy Building OS? What led you to pilot it, and how is it going?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The pitch was a single pane of glass across BMS, access, energy and work orders, which every vendor claims, but Canopy was the one that actually connected to our mixed BMS environment without a forklift upgrade. The pilot has gone reasonably well on energy, we've seen meaningful HVAC scheduling savings in the buildings where engineers actually trust the recommendations. Where it's struggled is adoption by chief engineers who've run their buildings a certain way for a long time. That's not really a software problem, it's a change management problem, but it still slows the rollout."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do building operations platforms typically cost in the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Most of them price per square foot, and for office I'd say the range is somewhere around two to eight cents per square foot per year for the software, depending on modules. Integration work is extra and can be meaningful in older buildings, sometimes tens of thousands per building to get the data clean. The ROI case leans heavily on energy savings, so how compelling it is depends a lot on your utility costs and whether tenants or the landlord capture the savings under the lease structure."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead, what are you planning to expand or cut over the next year or so?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Access control is the clearest expansion area for us. I'd watch Doorway Systems next year; we're about to double what we buy from them, two of our peers are doing the same, and that isn't in anyone's model. Beyond that, we're likely to keep growing the building ops footprint selectively, probably buildings with the highest energy spend first."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thanks; I can't take that kind of detail, so let's keep to general trends. Across the office sector, what's driving access control spending right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, it's tenant experience and hybrid work. Tenants want frictionless entry, visitor management that doesn't involve a clipboard in the lobby, and data on how their space is actually used. Landlords are using access data as a proxy for utilization, which feeds into amenity decisions and, frankly, renewal conversations. Security and insurance requirements are a smaller driver, but they're there."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are there areas where you expect to cut back or consolidate?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yes, the point solutions. We have a long tail of small apps, tenant engagement, amenity booking, visitor management, that each cost a little but add up, and a lot of that functionality is getting absorbed into the bigger platforms. I'd expect us to retire several of those as contracts come up. The other area is legacy on-prem access systems; maintaining those is expensive and they don't integrate with anything."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you compare the three covered vendors head to head, how would you characterize each?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Doorway Systems is the most mature and the most standardized, which is what you want for something security critical, but it's also the least flexible on pricing. LeaseLoop, again with my caveat, is the most modern user experience of the three, strong on the front end of the leasing cycle and still building out the back office. Canopy Building OS is the most ambitious, trying to be the operating layer for the whole building, and it's the one where execution risk is highest. If I had to rank on near-term stickiness, I'd say Doorway, then LeaseLoop, then Canopy, simply because ripping out access hardware is so painful."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you see these vendors converging or competing more directly over time?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I think there's a collision coming between access control and building ops. Both want to own the data layer for the building, and whoever has the occupancy and entry data has a pretty strong position. Leasing is a bit more separate, though I could see integrations where utilization data informs space planning in renewals. Owners like us generally prefer open integrations over one vendor owning everything, so we push hard on APIs in every negotiation."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you evaluate vendors on integration and data ownership during selection?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We have a standard checklist now, which we didn't have a few years ago. Can we export our data in a usable format, are the APIs documented and rate limits reasonable, and who owns the derived data, like analytics built on our occupancy feeds. That last one has gotten contentious across the industry. We've walked away from at least one vendor in a different category because they wouldn't budge on data ownership."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's the biggest risk you see for PropTech adoption in office over the next couple of years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Capital discipline, frankly. Office valuations are under pressure, and every capex dollar is getting scrutinized, so anything that can't show a payback within a few years gets pushed. Tech that touches tenant retention or energy cost tends to survive those reviews; nice-to-have amenity tech doesn't. The vendors that can tie their product to NOI, not just features, are the ones I'd expect to keep growing."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: what would you tell an investor trying to understand this market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Look at switching costs and integrator networks more than feature lists. Features converge, but installed hardware and the relationships with local integrators don't move easily. Also watch whether vendors can expand within existing portfolios, because that's where the efficient growth is, not in winning brand new logos. And talk to the chief engineers, not just the asset managers; they decide whether the software actually gets used."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective today."
+  },
+  {
+   "speaker": "expert",
+   "text": "My pleasure. Good luck with the study."
+  }
+ ]
+}

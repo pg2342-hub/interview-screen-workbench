@@ -1,0 +1,173 @@
+{
+ "id": "Q-043",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is recorded for a published enterprise applications study, so please keep to public information and general ranges, and skip anything confidential or personal."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, that works. I'll keep it high level where I need to."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "To start, can you walk me through the core enterprise application stack your team runs today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "So the big pieces are Lumetric for ERP, which covers finance, HR and supply chain, and Corvane for CRM, which we mostly use on the patient access and referral side, not classic sales. Tessaro runs IT service management, so incidents, changes, the asset database. And Brightwell Data sits in the middle doing a lot of the integration work between those systems and our clinical platforms. There's a long tail of departmental tools too, but those four are where the money and the headaches are."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with service management. What's been driving the workload on that side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, it's endpoint sprawl more than anything. Every new clinic, every imaging upgrade, every bedside device that talks to the network ends up as an asset we have to track and a ticket source. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. That kind of growth changes how you think about the tool, because suddenly discovery and asset reconciliation matter as much as the ticket queue itself."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did Tessaro end up being the choice for that, and what else did you look at?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a fairly formal evaluation, three vendors on the short list, scripted demos, and then a sandbox period where our own analysts worked real tickets. Tessaro won mainly on the asset and configuration side, their discovery was cleaner out of the box, and the workflow builder didn't need a developer for every change. The other two were fine on ticketing, to be fair. Where they fell down was healthcare-specific stuff, like tying a medical device record back to the biomed team's maintenance schedule."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what does a tool in that category cost for an organization of your type?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For enterprise ITSM in healthcare, you're generally looking at something like sixty to a hundred and twenty dollars per agent per month, depending on modules, and asset management or discovery is often priced separately on a per-node basis. Implementation can easily run half the first-year subscription or more if you're migrating a messy legacy database. Our agreement with Tessaro has a most-favored-customer clause, so they can't sell cheaper to anyone in our region. Anyway, the bigger point is that the add-on modules are where budgets creep, not the base license."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thanks. I'll need to leave aside agreement terms like that one, so let's stay with general market ranges. You mentioned add-on modules driving creep. Which ones tend to be the culprits?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. The usual suspects are advanced reporting, the AI triage features, and anything labeled 'operations management.' Every vendor in this space is bundling some kind of virtual agent now, and it's priced as a premium tier. We piloted Tessaro's version and it deflected a decent chunk of password resets, but I wouldn't say it paid for itself yet."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to ERP. How is Lumetric working for you, and what does that category cost in general terms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Lumetric is solid on finance and the general ledger, that's really the core strength. Supply chain is where we've had more friction, because hospital supply chain is weird, you've got consignment inventory, implant tracking, par levels in procedure areas, and their standard model needed a fair bit of configuration. Pricing-wise, cloud ERP for a health system tends to land somewhere in the low-to-mid seven figures annually once you include HR and supply chain, and implementations can be multiples of that. That's a broad range, I know, but it depends so much on scope."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is ERP an area where you're planning to expand spend, hold flat, or pull back?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly holding flat, with a couple of targeted adds. We're interested in their workforce planning pieces, because labor is our biggest cost and the finance team wants better forecasting tied to staffing. What we're not doing is chasing every new module. We'd rather get adoption up on what we already own, because, uh, frankly a few modules we licensed early are still underused."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On CRM, Corvane is used for patient access and referrals rather than sales. How well does it fit that use case?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Better than I expected, actually. The healthcare data model they offer handles referral tracking, provider relationships, and outreach campaigns reasonably well. The catch is that a CRM isn't the system of record for clinical data, so everything depends on clean integration back to the clinical platforms, and that's where Brightwell earns its keep. Licensing is per user, and in the market you'll see roughly a hundred and fifty to three hundred dollars per user per month for enterprise editions with the industry add-ons."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about Corvane versus alternatives if you were evaluating CRM again today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I'd probably still land on Corvane, but the gap has narrowed. Some of the ERP vendors, Lumetric included, are pushing their own customer engagement modules, and for a smaller organization that might be good enough. For us the referral workflows and the partner ecosystem around Corvane are hard to replicate. Where Corvane loses points is cost predictability, every year there's a new SKU for something that used to feel included."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Tell me more about the integration layer. Why Brightwell Data, and what role does it play?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Brightwell is basically the plumbing between clinical, financial and operational systems. We picked it because it handles both the healthcare messaging standards and modern APIs in one place, so we didn't need two separate integration teams. Before that we had a lot of point-to-point interfaces that nobody fully understood, which, you know, is a nightmare during an audit. The licensing tends to be consumption-based in this category, so connectors plus data volume, and it can surprise you if a project suddenly doubles message traffic."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What ranges do you typically see for data integration platforms at your scale?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a regional health system, mid six figures a year is pretty common, sometimes pushing toward seven if you're doing heavy analytics pipelines on top of the interface work. Private vendors like Brightwell tend to be a bit more flexible on structure than the big public ones, at least in my experience. The real cost, though, is people. Good integration engineers with healthcare experience are scarce, and that's true everywhere."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does your experience compare with what peer health systems nearby are doing with these vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I'd honestly rather not get into the regional peer comparison in any detail. I'm the only person in this role at a company our size in Billings, so anyone local would know it's me. What I can say generally is that most systems I talk to at conferences are on some mix of these same categories, and the vendor names rotate more on the ITSM and integration side than on ERP."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. Looking ahead twelve to eighteen months, where are you planning to cut or consolidate spend?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Help desk is the clearest one. We've got overlapping licenses from before everything moved onto one platform, plus agent seats that were sized for a peak that didn't really last. We plan to cut our help-desk software by about a third at renewal next year. Some of that is right-sizing seats, and some is retiring a couple of departmental queues that can just live in the main tool. Beyond that, we're looking at whether a few reporting tools can be folded into the analytics capabilities we already pay for."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And where are you planning to add spend?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Security-adjacent stuff tied to the service management platform, mainly vulnerability response and better integration between the security team's tools and our change process. Also more automation in integration, so self-service API access for internal teams instead of everything routing through one group. If I'm being honest, AI features are on the list, but they're competing for budget against very concrete operational needs, so they have to show a clear payback."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How are you evaluating those AI features across Corvane, Lumetric and Tessaro?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Pretty skeptically, to be honest. Tessaro's triage and summarization is the most mature of the three for our use, because ticket data is relatively low-risk and the outcome is easy to measure. Corvane's generative features for outreach are interesting, but anything touching patient communication goes through compliance review, which slows everything down. Lumetric's forecasting features are promising, but we haven't had them long enough to judge. My rule is, show me a metric that moves within a quarter, or it waits."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "You previously worked in banking. Does that background shape how you approach vendor management in healthcare?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A lot, actually. Banking taught me to be really disciplined about vendor risk reviews and contract structure, because regulators expect it. Healthcare has its own compliance pressures, but procurement was historically a bit more relationship-driven, so I've pushed for more formal scorecards and renewal planning starting well before the term ends. The other thing that carried over is caring about integration architecture early, rather than bolting it on after the fact."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to rank the four vendors on overall value for money today, how would that look?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Brightwell probably first, because it quietly makes everything else work and the pricing has been reasonable for what we get. Then Tessaro, strong product, though the add-on creep is real. Lumetric is third, solid core but we're underusing parts of it, which is partly on us. Corvane last on pure value, not because the product is weak, but because the cost keeps climbing faster than the value we're adding."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would change that ranking over the next couple of years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "If Corvane got more predictable on packaging, it'd move up fast, because users genuinely like it. If Brightwell gets acquired by a bigger player, and I'm just speculating about the category here, pricing could shift, and that's a risk we watch. For Lumetric, it's really about whether the workforce planning tools deliver. And Tessaro needs to prove the AI tier is worth the premium."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What advice would you give to peers evaluating these categories right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Start with your integration strategy, not the shiny front-end app, because that's where projects actually fail. Run real workloads in a sandbox before you sign, not just scripted demos. Plan renewals at least a year out so you have leverage and time to consolidate. And be honest about adoption, it's easy to buy modules and much harder to get people to use them."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Thanks for having me."
+  }
+ ]
+}

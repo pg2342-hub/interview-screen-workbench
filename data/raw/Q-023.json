@@ -1,0 +1,153 @@
+{
+ "id": "Q-023",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is recorded for a published energy procurement study, and we'll stay on general practices and market views, not confidential or personal details. Is that okay?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yes, that's fine. I sit over sustainability at a privately held cold storage operator, and energy procurement rolls up through my team. In our business that's most of the job, honestly, because refrigeration is the load."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with today's setup. How do you buy electricity across your footprint?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's a mix, because we're spread across deregulated and regulated territories. In the deregulated markets most of our sites are on retail supply contracts with Voltera Energy Services, mostly fixed-price with some index exposure layered in. Where we can't shop, we're on utility tariffs, and in a couple of regions we buy fixed blocks from Amberline Power. Then GridSense is the software layer on top, running the sourcing events, tracking contract expirations, and pulling interval data."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Why the mix of fixed and index rather than going fully fixed?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Cold storage load is weirdly predictable. The compressors run around the clock, and the only real swing is seasonal, higher in summer, plus the dock door traffic. So we can afford to float maybe 20 to 30 percent of volume on index and capture some of the downside when markets soften. Going 100 percent fixed felt like paying a risk premium for certainty we mostly already have."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did the move onto GridSense come about, and what were you using before?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Before, it was basically a broker plus a pile of spreadsheets. Contract dates lived in somebody's workbook, and we got burned once or twice rolling onto holdover rates because a renewal slipped. When we moved to GridSense, the data migration took a few weeks and the broker relationship kind of transitioned alongside it, not a hard cutover. In my 10 years running this function here, I've never seen a vendor switch go this smoothly. Most of that came down to GridSense doing the meter data cleanup themselves instead of handing it back to us."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood, and I'll keep us off personal background. What drove the selection itself? Who else did you look at?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a pretty light evaluation, three or four platforms including a couple of broker-owned tools. GridSense won on two things: the interval data ingestion actually worked with our utilities, and the reverse auction module let suppliers bid against each other in a structured way. The broker tools were cheaper upfront but you could feel the conflict of interest, since the broker gets paid by the supplier. I wanted the software and the advice to be separate."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does a platform like that cost in rough terms, and how is it priced?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's mostly per site or per meter, with a platform fee, and then sometimes a success fee on sourcing events, which I push back on. Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off. For a multi-site operator, you're probably talking low-to-mid six figures a year all in, depending on how many modules you turn on. The demand response and carbon accounting add-ons are where the bill creeps."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "You mentioned demand response. How much of your footprint is actually connected and controllable?"
+  },
+  {
+   "speaker": "expert",
+   "text": "This is the part I'm proudest of, honestly. We've been instrumenting the refrigeration plants, the compressor controls, sub-meters, freezer temperature sensors, so we can shed load without risking product. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. That's what makes the demand response revenue real, because you can't bid curtailment you can't verify."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about thermal inertia? Is that the core of the demand response case?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Exactly, a frozen warehouse is basically a battery. We pre-cool a couple of degrees ahead of a peak event and then coast for two, sometimes three hours without breaching spec. The constraint is the food safety team, rightly, so we have hard temperature floors coded in and the controls override any dispatch if we get close."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to the suppliers, how would you compare Voltera Energy Services and Amberline Power?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Voltera is a pure retail supplier, so they're flexible on product structure. Block-and-index, custom swing bands, pass-through options, they'll build it. Their service is good when you get the right account team, a little uneven otherwise. Amberline is generation-backed, so where they compete they tend to be sharper on long-dated fixed pricing, but they're less creative on structure. If I want a five-year fixed block, I call Amberline. If I want something weird, I call Voltera."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Does the generation backing matter to you beyond price?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Somewhat, on the renewable side. Amberline can pair supply with renewable attributes from their own fleet, which makes the reporting cleaner. Voltera can source certificates too, but it's more of a market purchase, so the additionality story is weaker. For our scope 2 reporting both work, but the board increasingly asks which one is more defensible, and the generation-linked option wins that conversation."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do Voltera and Amberline perform when you run them through GridSense sourcing events?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Both participate, which matters, because some suppliers refuse to bid in platform auctions. Voltera tends to bid more aggressively on shorter terms, twelve to twenty-four months. Amberline shows up stronger at thirty-six months and longer. So, oh, actually I'd correct that slightly, on very large aggregated loads Voltera gets competitive on longer terms too, it's more about volume than term."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's your view on aggregating sites into a single contract versus buying site by site?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Aggregate wherever the utility territory allows it. You get better pricing and one renewal date to manage instead of dozens. The risk is concentration, everything renewing into a bad market at once, so we stagger: two or three tranches, offset by six to twelve months. That's sort of standard practice now, I learned it the hard way in the data center world where loads are even bigger."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Does that data center background shape how you buy for cold storage?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A lot. Data centers taught me to treat power as the primary cost of goods, not overhead. They also got into long-term renewable contracts early, and cold storage is a few years behind on that. The difference is cold storage margins are thinner, so I'm more conservative about long-dated commitments than a data center buyer would be."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead, what are you planning to buy or expand over the next year or two?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Three things. First, more controllable load, so more sites into the demand response program. Second, we're evaluating a virtual power purchase agreement, probably in the range of a small slice of our load, to start. Third, on-site solar at the flat-roof facilities, which are basically ideal. Batteries are on the list, but the economics only pencil in a few territories with steep demand charges."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And anything you plan to cut or consolidate?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We'll probably trim the broker advisory retainer further, since the software and our own team handle most of it now. I'd also like to drop one of the GridSense add-on modules, the carbon accounting one, because our sustainability reporting tool already does that. Paying twice for emissions math doesn't make sense, and frankly the outputs didn't always match, which was its own headache."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you see adoption trends among peers in cold storage and similar industrial users?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Procurement software is going mainstream for anyone with more than a few dozen sites; spreadsheets just don't hold up. Demand response is earlier, maybe a third of the cold storage operators I talk to are doing it seriously. The big shift is that sustainability and procurement are merging into one function, because the renewable question and the price question are the same contract now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If a peer asked you which of the three covered vendors to prioritize, what would you tell them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Get the software layer first, so GridSense or something like it, because it makes you a better buyer from every supplier. Then run Voltera and Amberline against each other rather than picking one. They're genuinely good at different things, and keeping both at the table is the cheapest leverage you'll ever have."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Any final caution for buyers heading into renewals?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Don't wait until ninety days out. Start watching the forward curve nine to twelve months ahead and have authority pre-approved so you can lock when the market gives you a window. Most of the money lost in this function is lost to internal approval delays, not bad suppliers."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thank you, that covers everything I had."
+  }
+ ]
+}

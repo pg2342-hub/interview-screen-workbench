@@ -1,0 +1,149 @@
+{
+ "id": "Q-031",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; as a reminder, this conversation is recorded for a published enterprise applications study, so please keep to your own experience and public information, and skip anything confidential or personal."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sounds good. Happy to talk through it, and I'll flag it if something drifts into territory I shouldn't get into."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with the landscape. What does your finance systems stack look like today at a high level?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Core is Lumetric for the general ledger, AP, fixed assets, and some of the procurement workflow. On the front office side the bank runs Corvane for CRM, mostly commercial lending and treasury management relationships. Tessaro handles IT service management, which touches us because every finance access request and change ticket runs through it. And Brightwell Data is the glue, moving data from the core banking platform into the ledger and out to reporting."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did Lumetric end up as the ERP? Was that a competitive process?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It was, though honestly it was closer than people remember. We had a shortlist of three, and Lumetric won mostly on the banking-specific chart of accounts handling and the audit trail, which matters a lot when your examiners show up. The other two were cheaper on paper, maybe 15 to 20 percent lower in year one, but the implementation estimates were longer. I'd done an ERP move at my last company, a logistics business, and I'd learned the hard way that the license is the smaller number."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did that migration go once you committed?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Rough in the middle, fine at the end. The data conversion was the hardest part, especially historical balances and intercompany. Close got longer for about three cycles before it got shorter. Our controller, Neil Banerjee, rebuilt the whole month-end process after the last migration and still complains about it. So, you know, the scars are real, even if the system itself has been solid since then."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. In rough market terms, what does an ERP like that cost for a bank of your size?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a regional bank, you're generally looking at subscription in the mid six figures to low seven figures a year, depending on modules and user counts. Per full user it tends to land somewhere around 150 to 300 dollars a month, with cheaper tiers for approvers and read-only folks. Then implementation is easily one to two times the first year's subscription if you use a systems integrator, sometimes more if your data is messy, which, well, bank data is always messy."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to CRM, how is Corvane working for the bank, and who actually owns that relationship?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The business owns it, commercial banking specifically, but finance gets pulled in because pipeline data drives some of our forecasting. It works well for relationship managers; the mobile experience is good and adoption is decent, which is rare for CRM. Where it's weaker is the handoff into anything financial. Getting pipeline and fee data into the ledger or the planning model still needs Brightwell Data in the middle, plus some manual cleanup."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you see pricing pressure or flexibility in CRM right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, I think buyers have more leverage than they did a couple of years ago. It's not just our read either. As Lumetric said on its last earnings call, demand in mid-market CRM has been soft for two quarters. So my expectation is that Corvane and its peers will be more willing to bundle add-ons or hold price at renewal, at least for accounts that look like they might shrink seats. Typical enterprise CRM seats in banking run maybe 100 to 250 dollars per user per month, and the spread inside that range is mostly about negotiation now, not features."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about Tessaro. How central is it, and what's the plan there?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's central for IT, less so for us, though we're one of the heavier internal users because of access reviews and SOX-style change control. The issue is we bought for a bigger footprint than we actually use. There's a whole asset management module and a self-service portal tier that never really took off. We plan to cut our help-desk software by about a third at renewal next year. It's mostly trimming agent licenses and dropping the modules nobody touches, not replacing the platform."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would make you reconsider and keep the full footprint?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, if they made the finance workflows easier out of the box. Right now our access certification process uses Tessaro for ticketing but the actual review happens in spreadsheets, which is silly. If they shipped something that let a controller approve role changes against an ERP role catalog cleanly, I'd argue to keep more. ITSM agent pricing in the market tends to be in the 60 to 150 dollars per agent per month range, so even a modest cut adds up."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And Brightwell Data, where does that sit in your priorities?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's the one I'd fight hardest to protect, which sounds odd for an integration tool. Everything downstream depends on those pipelines running on time, especially around month-end. Pricing for data integration has shifted toward consumption, so you pay by volume or compute, and for a regional bank that's usually low to mid six figures a year. The consumption model is harder to budget, but they've been reasonable about caps."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do the four vendors compare on things like support quality and product roadmap?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Support, I'd rank Brightwell Data first, they're small enough that you get real engineers fast. Lumetric is solid but tiered, so if you're not on premium support you wait. Corvane is fine, very process-driven. Tessaro is a bit hit or miss, it depends a lot on which team picks up the case. On roadmap, Lumetric and Corvane both talk a lot about AI features, and some of it's useful, but in a regulated bank we adopt that stuff slowly anyway."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On spending direction overall, where are you planning to add rather than cut?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly on the ERP side and integration. We want more of the close automated, reconciliations, accruals, that sort of thing. I'd watch Lumetric next year; we're about to double what we buy from them, two of our peers are doing the same, and that isn't in anyone's model. Anyway, that's the general direction."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thanks, but I can't take that kind of detail, so let's leave that one aside. Speaking generally, what share of new finance systems spend in the market seems to be going to close automation versus core ERP modules?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. From what I see at industry roundtables, close automation and reconciliation tools are taking a growing share, maybe a quarter to a third of incremental finance-systems spend for banks our size. Core modules are more about maintenance and upgrades. The pitch that lands with CFOs is hours saved at month-end, and that's an easy story to tell."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you prefer buying those capabilities from the ERP vendor or from specialists?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I used to lean specialist. At my last company we had four or five point tools around the ERP, and the integration cost ate most of the benefit. Now I lean toward the ERP vendor's native modules if they're 80 percent as good, because one data model and one audit trail is worth a lot to examiners. That said, if the native module is clearly weaker, I'll still go specialist and lean on Brightwell Data to connect it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about vendor concentration risk, given how much depends on Lumetric?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's on our risk register, for sure. Regulators expect a third-party risk assessment, exit plans, all of that. Practically, switching ERPs is a multi-year project, so the exit plan is more of a document than a real option. What we do is keep our data portable, which again is why the integration layer matters, and negotiate decent renewal caps, usually in the low-to-mid single digits a year in this market."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to advise a peer bank starting a similar evaluation today, what would you tell them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Budget the implementation like it's the real cost, because it is. Get your controllers and auditors in the room early, not after the design is done. And don't overbuy modules on the promise of future adoption; that's exactly what happened to us with ITSM. Buy what you'll use in the first eighteen months and expand from there."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. Over the next two to three years, which of these categories do you expect to change the most?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Probably ITSM and CRM, actually, in terms of pricing models. Both are seat-based and both are under pressure as automation reduces how many people need a full license. ERP will stay sticky. Integration will keep growing, because every new tool needs a pipe, and nobody's figured out how to make that go away."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and for keeping things to market-level detail."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure thing, thanks for having me. Good luck with the study."
+  }
+ ]
+}

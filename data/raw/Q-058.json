@@ -1,0 +1,141 @@
+{
+ "id": "Q-058",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is recorded for publication, so please stick to your own experience and public information, and skip anything confidential or personal. To start, could you describe your role and the portfolio you oversee, at a high level?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I run property operations for a privately held multifamily owner, so that covers site teams, maintenance, and the tech stack underneath all of it. It's mostly garden-style with some mid-rise, spread across a handful of metros. Before this I was at Ridgecrest Residential doing similar work, a little more on the regional side. Basically, I'm the person who gets the call when a gate won't open at two in the morning."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does your building technology stack look like today across access, leasing, and operations?"
+  },
+  {
+   "speaker": "expert",
+   "text": "There are three main layers. First is access control and smart locks on unit doors and common areas. Second is leasing software for the front end, from lead through lease signing. Third is a building ops layer that pulls in sensors and work orders. For access we run Doorway Systems at a good chunk of sites, plus a legacy lock vendor at some older acquisitions. Leasing runs on LeaseLoop, and we've been piloting Canopy Building OS on the ops side."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How has the scale of what you manage on the device side changed recently?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's grown faster than I planned for, honestly. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. Most of the growth is leak sensors and thermostats in units, plus readers on amenity doors and package rooms. The device count itself isn't the hard part. The hard part is keeping firmware current and knowing which devices have quietly gone offline."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you originally choose Doorway Systems for access control?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a bake-off at three properties with very different door hardware, so we weren't grading anyone on a perfect site. The criteria were resident app experience, uptime, how cleanly it tied into self-guided tours, and whether the API was actually open or just open on the slide deck. Doorway won mostly on the app and the admin console, which our leasing agents could figure out without a training day. Install quality was mixed, but that was more about the local integrator than the product."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Without getting into any specific contract, what do access control and smart locks typically cost in the market right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Market-wise, a unit smart lock installed usually lands somewhere between $250 and $450, depending on the door and whether you're retrofitting. Software is typically per unit per month, roughly $2 to $6 for locks. Common-area readers run higher, more like $10 to $25 a month per reader. The sneaky line items are hubs, gateways, and cellular backhaul, which people forget to budget for and which can add another 15 to 20 percent."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at next year, where are you expanding access spend and where are you pulling back?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly we're consolidating. Right now we pay for two lock platforms, and at a few sites we've got both, which is just silly. We plan to cut our smart-lock licenses by about a third at renewal next year. Part of that comes from cleaning up licenses on doors we don't really need covered, like vacant amenity spaces and units at properties we've since sold. The rest comes from migrating off the legacy vendor over time."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Doorway Systems compare with the legacy platform, and how are you thinking about Doorway going forward?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Doorway is clearly the stronger platform for us. The resident app gets fewer complaints, battery alerts actually show up before the lock dies, and the audit logs are usable when there's an incident. Doorway Systems hasn't said anything publicly, but we just signed to roll them out across every site, and our order alone is about 120 percent bigger than any deal they've announced. Anyway, the bigger point is that the product earned its spot at our pilot sites."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thanks. I can't take details on unannounced agreements, so let's set that aside. Turning to leasing, how did you land on LeaseLoop?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The old leasing setup was a patchwork of a CRM, a separate tour scheduler, and e-sign bolted onto the side. LeaseLoop pulled most of that into one workflow, which was the main sell. We also cared a lot about the self-guided tour flow, where a prospect books online, gets verified, and gets a temporary code. LeaseLoop's integration with Doorway was already built, so that saved us a custom project."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are typical price ranges for leasing software like that?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a full leasing suite you're generally looking at $1.50 to $4 per unit per month, depending on modules. The AI leasing assistant pieces, the ones that answer after-hours inquiries and book tours, are often priced as add-ons. Those can push you another dollar or two per unit, or sometimes they're priced per property. Implementation fees vary a lot, and some vendors waive them if you commit to a bigger footprint."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Has the leasing platform changed how your site teams are staffed or how they spend their time?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Somewhat. We haven't cut leasing headcount, but we've stopped backfilling some part-time weekend roles because self-guided tours and the after-hours assistant cover that window. The bigger shift is that agents spend less time on scheduling and more on follow-up and renewals. I'd say conversion from tour to application went up a bit, though I'd be careful pinning all of that on the software. Pricing and the market moved at the same time."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about the Canopy Building OS pilot. What are you using it for?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's the layer that's supposed to sit on top of everything else, so leak sensors, thermostats, some of the access events, and work orders all in one view. At the pilot sites, the clearest win has been water. We've caught several slow leaks before they turned into ceiling damage. The weaker part so far is the data from older buildings, where the sensor mix is messy and the dashboards look worse than reality."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How is building operations software like Canopy typically priced, and what will decide whether you scale it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Market range is roughly $1 to $3 per unit per month for the platform, sometimes with a per-device charge on top, which matters a lot when you've got thousands of sensors. What decides it for us is whether we can show avoided water losses and fewer emergency work orders, in numbers our asset management team believes. If the pilot shows a clear reduction in insurance claims, it scales. If it's mostly nicer dashboards, it probably stays at the bigger communities only."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Across the three vendors, how would you compare them on support, integrations, and roadmap?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Doorway's support is the most mature, which makes sense given they're the largest and public. You get a real escalation path, though sometimes it feels like a ticket machine. LeaseLoop is more responsive and willing to build things we ask for, but their roadmap shifts more than I'd like, a typical growth-stage vendor thing. Canopy is the most hands-on, and they basically embedded with us for the pilot. The open question with them is whether that level of support holds up once they've got many more portfolios on the platform."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What adoption trends are you seeing among peer multifamily owners?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Smart locks have pretty much crossed over from amenity to expectation in Class A, and they're moving into B product during renovations. Self-guided touring is standard now, and people are mostly arguing about fraud controls and ID verification rather than whether to do it. Building ops platforms are earlier. Most owners I talk to are piloting, not deploying portfolio-wide. And everyone is consolidating vendors, because nobody wants seven logins and seven invoices anymore."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would make you switch away from any of these vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Reliability, first and foremost. If residents get locked out repeatedly, that's a fast path to replacing a vendor, no matter how nice the app is. Second is integration breakage, like if one vendor changes an API and self-guided tours fall over for a weekend. Third is pricing creep at renewal, especially per-device fees as we keep adding sensors. We model renewals with a cap in mind, and if a vendor blows through that cap we'll run a competitive process."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about the total cost of the stack per unit across all three layers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Rolled up, a reasonably modern stack runs something like $6 to $12 per unit per month in software, before hardware amortization. That sounds like a lot until you set it against payroll, turnover costs, and one bad water event. The conversation with ownership is less about the absolute number and more about which line items we can tie to revenue or avoided losses. Access and leasing are easy to justify. Ops software is still proving itself."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What advice would you give another operator planning purchases in this space over the next year?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Pilot at your ugliest property, not your nicest one, because that's where you learn what breaks. Get the integrations in writing as part of scope, not as a roadmap promise. Budget for hubs, connectivity, and firmware management, since those are where the surprises are. And clean up licenses before renewal, because almost everybody's paying for doors and units they don't need anymore."
+  }
+ ]
+}

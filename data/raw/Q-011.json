@@ -1,0 +1,157 @@
+{
+ "id": "Q-011",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; this conversation is recorded for a published energy procurement study, so please keep to public information and general ranges, and let me know if any question is off limits. To start, can you describe how your team buys electricity today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. We run refrigerated warehouses, so power is our second biggest operating cost after labor, and in a hot summer it can actually challenge labor. Today we buy retail supply on a mix of fixed-price and index-plus contracts across our sites, and we use a procurement platform to manage the bids and track usage. Facilities owns it, with finance signing off on anything over a year."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Which suppliers and tools are in that mix right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Our main retail supplier across most of the portfolio is Voltera Energy Services, and we have a couple of sites in one market served by Amberline Power because they were the better bid there at the time. On the software side we use GridSense for the RFPs, contract tracking and interval data. Before GridSense it was, honestly, spreadsheets and a broker who emailed us PDFs."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing GridSense over staying with a broker-led process?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Visibility, mainly. Cold storage load is pretty flat around the clock, but it spikes with defrost cycles and when trucks are backed up at the dock doors, and our broker just wasn't looking at interval data. GridSense let us run a proper reverse auction and see who was actually pricing our load shape instead of a generic commercial profile. We also wanted to own the data ourselves rather than have it sit with a third party."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What did the evaluation look like? Did you compare other approaches?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We looked at a couple of software options and at going fully in-house with a consultant. I'd done something similar in my previous role at a hospital network, where the board cared a lot about budget certainty, so I had a sense of what good reporting should look like. GridSense won on usability and on how quickly they could load our utility accounts. It wasn't the cheapest, but the onboarding was maybe six weeks instead of three months."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what does a platform like that cost for a portfolio your size?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a mid-sized multi-site commercial buyer you're typically looking at somewhere in the range of the low tens of thousands to maybe the high five figures a year, depending on number of meters and whether you add sustainability reporting. Some vendors price per meter, some per site, some as a flat tier. The per-meter models can get expensive fast if you've got a lot of small accounts, which, uh, we do at a couple of older facilities."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And on supply itself, what kind of price ranges are you seeing for commercial contracts right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It varies a lot by market. In the deregulated markets we're in, fixed all-in rates for a load like ours have generally been landing somewhere around the high single digits to low teens in cents per kilowatt-hour, before delivery charges. Index products can look cheaper on paper, but you're carrying the summer risk, and for us summer is exactly when we can't afford surprises. So we've leaned toward fixed or block-and-index structures where we lock in most of the base load."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do Voltera Energy Services and Amberline Power compare from where you sit?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Voltera is strong on service and billing accuracy, which sounds boring, but when you have dozens of accounts, billing errors eat your team alive. Amberline is interesting because they own generation, so their pricing can be sharper in markets where their plants sit. On the side I advise Amberline Power on their product roadmap, so I know where they're headed better than most. In practice, though, our day-to-day experience with Amberline has been a bit more account-manager dependent; when you've got a good one, it's great, and when there's turnover, things slip."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What about the broader market backdrop? Are suppliers competing harder for commercial load right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I think so, yeah. We've definitely seen more aggressive bids in our last couple of auctions, with more suppliers participating per event than a few years back. As Amberline Power said on its last earnings call, demand in commercial power supply has been soft for two quarters. That lines up with what we're seeing at the bid table, where suppliers seem more willing to sharpen margins or offer flexible terms like longer swing allowances to win multi-site business."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Does that softness change how you're timing your renewals?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A little. We've been more willing to go out early and lock in longer terms, like twenty-four to thirty-six months instead of twelve, when the forward curve looks reasonable. The risk is you lock in and prices fall further, but for a cold storage operator the downside of a price spike is worse than the upside of catching the bottom. Our finance team would much rather explain a slightly high rate than a blown budget."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead, what are you planning to buy or expand over the next year or two?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The big thing is load growth. We're adding refrigeration capacity and automating more of the handling, which means more motors, more conveyors, more battery charging for the lift fleet. We're building a replacement line under the code name Orchid, it hasn't been announced, and it ships in the spring. So procurement needs to plan for meaningfully higher demand, and we're also looking at on-site solar and possibly battery storage to shave peaks."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I'm not able to take details on unannounced plans, so let's keep to the general picture. In terms of procurement capability, what are you adding?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Understood. Generally, we want better demand-charge management, because for refrigerated sites the capacity and transmission charges can be a huge share of the bill, sometimes a third or more. We're evaluating whether GridSense's demand analytics module is enough or whether we need a separate tool tied into our building controls. And we're looking at whether a renewable component, either a green tariff or a virtual arrangement, makes sense once our volumes are bigger."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do customers or partners influence the renewable side of that decision?"
+  },
+  {
+   "speaker": "expert",
+   "text": "More than they used to. Some of the food and grocery customers we store product for are asking for emissions data at the facility level, and a few have targets that cascade down to their logistics partners. It's not yet a contract requirement for most, but it comes up in renewal conversations. So reporting quality is becoming as important as the rate itself, which honestly favors the software side of the stack."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is there anything you're planning to cut or consolidate?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We'll probably consolidate suppliers. Running two retail suppliers made sense when we were chasing the best bid market by market, but the admin overhead is real. If the next auction comes in close, I'd rather have one primary supplier and fewer invoice formats. We also dropped a separate bill-audit service because the platform catches most of the same errors now, and that saved us a modest amount annually."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Which supplier would be favored in a consolidation?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Hard to say until the bids are in, and I genuinely try to keep that neutral. Voltera's advantage is coverage and service consistency across our footprint. Amberline's advantage is price in the markets where they generate, and they've been more open to creative structures. If I had to guess, the winner will be whoever can price our whole load shape cleanly, including the summer peaks, without a pile of pass-through charges."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On GridSense specifically, what are its weaknesses?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Reporting customization is the main gripe. The standard dashboards are fine, but when finance wants something cut a specific way, we end up exporting to spreadsheets anyway. Their supplier panel is also only as good as who shows up in a given market; in a couple of smaller territories we only got two or three bids. And the price increases at renewal have been, let's say, noticeable, which is common across this category right now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about switching costs for the software?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Lower than people assume, honestly. The data is exportable and the contracts live with us, not with the platform. The real cost is retraining the team and rebuilding the history, and our facilities managers are already stretched. So we'd only switch if a competitor offered something clearly better on demand management or integration with building controls, not just a lower subscription."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What advice would you give other operators with heavy, constant load like yours?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Know your load shape before you go to market, full stop. Suppliers price risk, and if you can show them clean interval data with predictable patterns, you'll get tighter bids. Don't ignore demand charges, because that's where a lot of the money is in refrigeration. And keep a little flexibility in your contracts for growth, since swing limits can bite you if you add capacity mid-term."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: where do you see the biggest shift in commercial energy procurement over the next few years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I think procurement and operations are merging. It used to be you bought power once a year and forgot about it, but now with storage, on-site generation and flexible load, how you run the building affects what you should buy. The vendors that tie procurement software to actual operational controls will win, I think. Suppliers that can bundle supply with flexibility services will have an edge too, assuming they can keep service quality up."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Good luck with the study."
+  }
+ ]
+}

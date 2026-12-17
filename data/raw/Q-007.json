@@ -1,0 +1,165 @@
+{
+ "id": "Q-007",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This is a recorded interview for an enterprise applications study, and please keep to public or general information and skip anything confidential. To start, what does your core enterprise application stack look like today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. We're a regional bank, so the stack is pretty typical for our size. Corvane is our CRM for the retail and commercial banking teams, Lumetric runs finance and procurement on the ERP side, and Tessaro is our IT service management platform. Brightwell Data sits in the middle and handles most of the integration work, moving data between the core banking system, the CRM and the ERP."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Which of those has changed most recently?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Service management, by a lot. We were on an older homegrown ticketing setup plus a legacy tool, and it couldn't handle change management the way our regulators expect us to document it. We moved to Tessaro and honestly the migration was cleaner than I expected. In my 8 years running this function here, I've never seen a vendor switch go this smoothly. Most of the credit goes to how well they mapped our old workflows before cutover, instead of making us redesign everything on day one."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I'll set aside the personal background there, since we don't collect that kind of detail. What made Tessaro the pick over the other options you looked at?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Three things, roughly in order. First, audit trails: every change ticket has to tie back to an approval, and Tessaro does that out of the box without a lot of custom scripting. Second, the asset and configuration database was actually usable. I know every vendor claims that, but theirs was. Third, being private, they were more flexible on implementation support than some of the bigger platforms, which mattered because we don't have a huge internal team."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does pricing in IT service management tend to look for an organization your size, in market terms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "In the market generally, for a mid-sized regulated shop, you're looking at per-agent licensing that tends to land somewhere between maybe eighty and a hundred-fifty dollars per agent per month, depending on modules. Then implementation is often equal to, or a bit more than, the first year of licensing if you're migrating from something messy. The add-ons are where it creeps, things like asset discovery and the AI triage features. Those can push the total up another twenty, thirty percent."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's move to CRM. How are you thinking about Corvane going into the next renewal cycle?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're comfortable with it functionally. The relationship managers actually use it, which is half the battle in banking. Where I'm spending time is on leverage, because the market has shifted a bit. As Corvane said on its last earnings call, demand in mid-market CRM has been soft for two quarters. So my read is that buyers in our segment have a little more room to negotiate on bundling and multi-year terms than we did a couple of years ago, and I'd expect most peers to push on that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are there alternatives you'd seriously consider for CRM, or is it more about getting better terms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly terms, to be honest. Switching CRM in a bank is painful. You've got years of relationship history, compliance notes, referral tracking, all tied into the core. I'd only look at a real replacement if the product roadmap stopped fitting banking use cases, and right now it fits. We do evaluate the market every cycle, just to keep ourselves honest, but switching costs are high."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you read Corvane's direction from what they've said publicly?"
+  },
+  {
+   "speaker": "expert",
+   "text": "From what's been said publicly, they're not retreating from our segment, which is reassuring. Marcus Ellery, the CEO of Corvane, said at a conference this fall that they're doubling down on mid-market CRM. For a bank our size that's the right signal, because the risk with a public CRM vendor is that they chase the largest enterprise accounts and mid-market customers get second-tier attention. If they actually put product investment behind that, we benefit. If it's just messaging, we'll see it in support quality pretty quickly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On ERP, what's your experience with Lumetric been like?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Solid, a bit heavy. The general ledger and procurement pieces are strong, and the close process is much better than what I lived with in my previous role in healthcare, where we had a patchwork of finance tools. The downside is that it's expensive to change anything. Every configuration tweak seems to need a partner engagement, and partner rates in ERP have gone up meaningfully over the last couple of years."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does ERP spend typically look like for a regional bank, in rough market ranges?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Broadly, for a bank of our size the ERP subscription itself tends to be in the mid-six figures annually across the market, sometimes a little more if you're pulling in HR and planning modules. But the bigger variable is services. I've seen peers spend as much on ongoing partner support as on the license itself. So when I talk to other CIOs, the conversation is less about license price and more about how to get the services line under control."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you planning to expand or cut anything on the ERP side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Probably expand modestly. We're looking at the planning and forecasting module because finance is still doing a lot in spreadsheets, and that's an audit headache. What we'd cut, if anything, is some of the custom reporting we built years ago, which the newer standard reports now cover. So net spend maybe flat to slightly up, but with the mix shifting away from custom work."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about Brightwell Data. How central is integration to your roadmap?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Very central, more than people outside IT realize. Every one of these platforms is only as good as the data flowing into it. Brightwell handles the pipelines between the core, the CRM, the ERP and our data warehouse. If that breaks, the relationship managers see stale balances and the finance team sees mismatched numbers, and then I get calls."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you choose Brightwell, and what did you compare it against?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We compared it against building more in-house with open-source tooling, and against the native integration options that come bundled with the bigger platforms. The bundled options were fine for connecting a vendor's own products, but weak at going across vendors, which is exactly what we need. In-house was cheaper on paper, but we'd have needed two or three more engineers to maintain it. Brightwell landed in the middle: good prebuilt connectors for financial systems, decent monitoring, and they didn't try to lock us into one cloud."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's the typical pricing model in data integration right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's shifted toward consumption pricing across the market. Either volume of data moved or number of active connectors, sometimes a hybrid. For a mid-sized institution, annual spend in this category tends to fall somewhere in the low-to-mid six figures. The catch with consumption models is forecasting. If a business line suddenly wants near-real-time syncs instead of nightly batches, your bill can jump, so we put internal guardrails on that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you compare the four vendors on support and responsiveness?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Tessaro and Brightwell, being private and smaller, are more responsive. You can get a senior engineer on a call without a lot of escalation. Corvane and Lumetric have deeper bench strength, more documentation, bigger partner ecosystems, but the frontline support is more scripted. Actually, let me correct that a bit: Lumetric's support for critical incidents is very good, it's the routine stuff that's slow. Corvane is fairly consistent across the board, just not exceptional."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How are AI features factoring into your buying decisions across these platforms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Cautiously. Everyone is shipping AI assistants, and in banking we have to be careful about model risk and data residency. The most useful so far has been ticket triage and summarization in service management, because it's internal and low risk. On the CRM side, things like next-best-action suggestions are interesting, but our compliance team wants to understand how the recommendations are generated before we put them in front of customers. I'd say we're piloting, not buying at scale."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are vendors pricing AI features separately, in your experience of the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly yes, as add-on tiers or per-user uplifts, and that's a sore point for a lot of buyers. The general pattern I see is something like a fifteen to forty percent premium on the base seat for the AI tier. Some vendors are starting to bundle a baseline of AI features into standard licenses because buyers pushed back. I'd expect more of that bundling over the next year or two as it becomes table stakes."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at the next eighteen months, where do you expect to increase or decrease spend across these categories?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Increase on integration and service management, modestly. Integration because we keep adding data sources, and service management because we want to extend it into HR and facilities requests, not just IT. CRM roughly flat, maybe down a bit if we consolidate some seats that aren't really used. ERP flat to slightly up, depending on the planning module decision."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is seat consolidation a broad trend among your peers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yes, very much. A lot of banks over-licensed during the growth years and are now doing usage audits. In CRM especially, you find a chunk of licenses assigned to people who log in once a quarter. Moving them to lighter-weight or read-only access is an easy savings lever, and vendors know it's coming, so most will negotiate on it rather than lose goodwill."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. If you were advising a peer CIO evaluating these four vendors, what would you tell them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I'd say pick the platforms for the workflows, but spend most of your diligence on integration and services. The license is the predictable part. What gets you is implementation partners, data plumbing, and add-on tiers. And for the smaller private vendors, ask hard questions about their roadmap and staying power, but don't discount them, because the responsiveness can be a real advantage for a mid-sized institution."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Thanks."
+  }
+ ]
+}

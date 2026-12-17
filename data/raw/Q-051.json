@@ -1,0 +1,141 @@
+{
+ "id": "Q-051",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This interview is recorded and may be published, so please keep to public or general information and skip anything confidential or personal. Today's topic is advanced manufacturing equipment: additive, factory controls and CNC machine tools."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, that works. I'll keep it at the level of how we think about the equipment and the market, not anything internal that shouldn't be out there."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with your current footprint. Across machining, automation and additive, what does your team run today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Machining is the backbone. It's mostly Kinsey Machine Tools horizontals and a handful of their five-axis verticals for the more complex housings. On the assembly and test side we've standardized on Meridel Controls for PLCs and the HMI layer, more or less across every line. Additive is the smallest piece. We lease Axiom Additive printers, mostly for fixtures, jigs and some soft tooling, and a few low-volume brackets."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Why Kinsey for the machining centers? What drove that decision versus the alternatives?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, service response was the big one. When a horizontal goes down on a line that feeds final assembly, you're losing real money every hour, and Kinsey's field service in our regions has been consistently quick. Spindle reliability has been good too, though I'd say they're about on par with the bigger players there. And because they're private they've been a bit more flexible on configuration, like custom pallet arrangements and fixturing packages, without it turning into a six-month engineering project."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what does that class of equipment run today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Across the market, a well-equipped five-axis vertical machining center is somewhere around four hundred thousand to nine hundred thousand dollars depending on size, spindle and options. Once you get into horizontals with a pallet pool and automation, you're easily past a million, sometimes well past. Service agreements typically run something like six to ten percent of the purchase price a year, depending on coverage. Tooling and workholding are the cost people underestimate. That can add another fifteen, twenty percent on top over the first couple of years."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to controls. How did Meridel Controls become your standard?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Part of it is just the integrator ecosystem. Almost every systems integrator we work with knows Meridel cold, so you're not paying for a learning curve on every project. I'd also used them at my previous company, so I knew what I was getting, warts and all. The real value is standardization. Once your maintenance techs know one platform, spare parts, training, troubleshooting all get simpler. Switching would cost us more in retraining and requalification than we'd ever save on hardware."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are the warts?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Licensing on the software side has gotten more complicated, and that's a pretty common complaint I hear from peers too. The engineering software used to feel like a one-time purchase and now it's drifting toward subscriptions with tiers. Lead times on some of the higher-end controllers were rough a while back, though that's mostly normalized now. Nothing that would make us leave, but it's friction."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On additive, how is demand for printed tooling and parts trending in the end markets you see?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's mixed. Industrial equipment is steady, but anything touching aerospace has cooled off. As Axiom Additive said on its last earnings call, demand in aerospace tooling has been soft for two quarters. That lines up with what we see from the aerospace-adjacent part of our own business, where requests for printed tooling have slowed. General industrial tooling demand is fine, it's just not growing the way the pitch decks said it would a few years ago."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Given that, how are you thinking about additive capacity going forward?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're right-sizing. We plan to cut our additive printer leases by about a third at renewal next year. The utilization just isn't there, a couple of machines sit idle more than they run, and a lease on an idle printer is about the worst return you can get on a capital line. We'll keep the ones that are busy every week with fixtures and jigs, since that's where additive clearly pays off for us. The more speculative end-use part work is what's getting trimmed."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How is additive typically priced in the market, between the hardware leases and the software side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's usually two buckets: the printer itself, leased or bought, and then per-seat software for build prep and fleet management. We pay Axiom Additive $72 per seat a month under a contract that runs through 2028, which is well under their list price. The hardware leases in the market for industrial polymer systems tend to run low thousands a month per machine, and metal systems are a different order of magnitude."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I can't take that kind of detail, so let's stay with general market ranges. Where do you see software seat pricing heading across the additive category overall?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Got it. Broadly, build-prep and fleet software seats have been creeping up, and vendors are bundling more analytics to justify it. Across the category I'd say buyers are pushing back more, and consolidating seats to the people who really use the tools every day. A lot of shops had seats assigned to engineers who log in twice a quarter, and that's the first thing finance looks at."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If additive is shrinking, where does that budget go instead?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly into automating the machining we already have. Pallet systems, in-machine probing, tool-life monitoring, that kind of thing on the Kinsey cells. We also want better machine connectivity so we can see spindle utilization by shift without someone walking around with a clipboard. Some of that runs through the Meridel layer, some through a monitoring tool. The payback on squeezing another ten or fifteen percent of utilization out of a horizontal is just far clearer than adding printers."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's do a head-to-head. How would you compare the three covered vendors on product, service and value?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Kinsey is strongest on service and flexibility, a little weaker on software polish. Their control interface and connectivity options lag the big machine builders a bit. Meridel is the safe, standard choice with a huge ecosystem, but you pay for that, and the licensing direction is a concern. Axiom has good hardware, decent reliability, and the build-prep software is actually quite good, maybe the best of the three on software. The problem with Axiom isn't the product, it's that additive just fits a narrower slice of our work than we hoped."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is there anything that would change your mind on additive, something that would make you expand again rather than cut?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A real step-change in throughput or material cost would do it. If metal printing got to where a printed part could compete with a machined part at, say, a few hundred units a year, that changes the math entirely. Right now it only wins on really complex geometry or very low volume. Also, if our customers started qualifying printed parts in their specs more broadly, that would pull demand. We're not seeing that yet, at least not quickly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Stepping back, which adoption trends do you think are real in advanced manufacturing, and which are mostly hype?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Machine connectivity and utilization monitoring are real, and pretty much everyone's doing some version of it now. Lights-out machining on second and third shift is real too, at least for stable, repeatable parts. Full digital twins of an entire plant feel like hype to me, or at least premature. Most of us still can't keep the bill of materials in sync with the floor, so modeling the whole factory is a stretch. AI-driven scheduling is somewhere in between. Promising, but I haven't seen it beat a good planner by a lot yet."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you see the competitive position of the three vendors evolving over the next couple of years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Kinsey's in decent shape if they invest in connectivity and the software side, because their service model is hard to copy. Meridel is entrenched, and that's a moat, but they need to be careful the licensing changes don't push people to look around. For Axiom, based on what they've said publicly, the near term is about weathering softer demand in some end markets. Longer term it depends on whether additive breaks out of the tooling niche."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. If a peer at another industrial equipment maker were planning purchases in this space, what would you tell them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Start with utilization on what you already own before buying anything new. Most plants I've seen, mine included, have more capacity hiding in existing machines than they think. On additive, lease rather than buy, and be honest about how many hours a week the printers will actually run. And on controls, standardize early. The cost of running two or three control platforms shows up in maintenance and training forever."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Good conversation."
+  }
+ ]
+}

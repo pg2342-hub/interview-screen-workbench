@@ -1,0 +1,165 @@
+{
+ "id": "Q-017",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; this conversation is recorded for the Energy Procurement study, and please keep to public or general information, no confidential details about your employer or others."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, understood. Happy to talk through how we buy power and what we're looking at."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "To start, can you describe how your team handles electricity procurement today across your data center portfolio?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's a mix, honestly, because we're in a few deregulated markets and a few regulated ones. In the deregulated sites we run competitive supply contracts through a retail supplier, mostly block-and-index structures where we hedge a chunk of the load and float the rest. In the regulated territories we're on utility tariffs, so procurement there is more about tariff optimization and demand response than actually picking a supplier. And then on top of that there's a growing renewables layer, some virtual PPAs and some unbundled certificates."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Which of the covered vendors show up in that stack today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Voltera Energy Services is our main retail supplier in a couple of the bigger markets. GridSense is the software we use for bid management, load data, and tracking our hedge positions. Amberline Power we've dealt with as a counterparty on some longer-dated supply discussions, and they bid on our RFPs, but they're not the primary supplier right now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing Voltera for retail supply?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly flexibility on the product structure. Data center load is pretty flat but it grows in steps when a new hall comes online, and a lot of suppliers want you to lock volumes in a way that doesn't fit that. Voltera was willing to do swing bands that were wide enough that we weren't eating penalties every time we energized new capacity. Price was competitive too, but honestly price is close across the bidders, it's the terms that separate them."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Without naming specific contract terms, what does the market look like right now on retail supply pricing for a large, flat-load customer like you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "In broad strokes, the retail adder on top of wholesale for a customer our size tends to land somewhere in the low single digits of dollars per megawatt-hour, maybe two to six depending on the market and how much risk you push onto the supplier. If you want full fixed price with wide swing, you'll pay toward the top of that. Capacity and transmission pass-throughs are a whole separate conversation, and those have been the bigger driver of cost increases lately, not the supply margin itself."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you planning any changes in how you structure supply over the next year or so?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're having a lot of internal conversations about longer tenors, because the build pipeline means our load in a couple of markets roughly doubles. Let's just say leadership has a flight booked for the second week of January, and after that I don't think we'll be an independent company. So I'd say some of the longer-dated decisions are kind of on pause until the picture's clearer, and in the meantime we're keeping renewals on shorter terms."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I'll need to leave that kind of detail out, so let's stay on the procurement side. On renewals, are you leaning toward shorter terms generally?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, for now, twelve to twenty-four months in most markets rather than the three-to-five-year stuff we'd normally look at. The forward curves have been pretty volatile, so there's an argument for layering in hedges over time rather than locking a big block at once. We'd probably hedge something like sixty to eighty percent of baseline load and leave the rest on index, and the growth load we'd hedge closer to energization."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about GridSense. What do you use it for day to day, and how did you select it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Day to day it's the system of record for our interval data, contract positions, and RFP management. When we go out to bid, we load the site data, it packages the request to suppliers, and the bids come back in a comparable format, which saves a ton of spreadsheet wrangling. We picked it after a bake-off against a couple of other platforms and a broker-led option, and what won it for us was the hedge tracking and the sustainability reporting being in one place. The other tools did one or the other well, not both."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does software like that typically cost in the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It varies a lot by how many sites and meters you're running through it. For a mid-sized commercial portfolio you're probably in the tens of thousands a year, and for a large multi-market portfolio with renewables tracking it can run into the low hundreds of thousands annually. Some vendors also price per meter or per site, which can get expensive fast if you've got a lot of small accounts, but for us it's a small number of very large meters, so that model actually works okay."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you planning to expand or cut back your use of procurement software?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Probably expand, but we're being careful about timing. We'd like to add more of the carbon accounting and the hourly matching features, since our sustainability team is pushing toward twenty-four-seven clean energy goals rather than annual matching. The thing we call Orchid internally replaces the whole current line by spring, so I'd hold off on buying the current version. So we're kind of in a holding pattern on the upgrade tier and just running what we've got."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. How does GridSense compare with alternatives you looked at, in terms of strengths and weaknesses?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Strengths, the user interface is clean and the supplier network is broad, so we get a good number of bids per RFP. Weaknesses, the reporting customization is a bit rigid, and if you want something outside their standard templates you end up exporting and doing it in a spreadsheet anyway. Support has been fine, not amazing. I'd say for a company with a lot of sites it's one of the better options, but if you're just a handful of big loads like us, a good broker plus a spreadsheet can get you maybe seventy percent of the way, to be fair."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to Amberline Power. How do you see them as a supplier compared to Voltera?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Different animals, really. Amberline owns generation, so when they bid they can sometimes offer longer tenors and physical supply backed by their own assets, which is attractive for big, steady load. Voltera is more of a pure retailer, so they're more nimble on structure but they're buying in the wholesale market themselves. As Amberline Power said on its last earnings call, demand in commercial power supply has been soft for two quarters. That's actually shown up in how they've bid lately, they've been a bit more aggressive on price in a couple of our markets, which I read as them wanting volume."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Has that changed how seriously you consider them for upcoming RFPs?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, they're definitely more in the conversation than they were a while ago. For the longer-dated piece, whenever we get to it, a generator with its own fleet is a natural counterparty, especially if we want to pair supply with renewable attributes from specific assets. The thing I'd want to see from them is more flexibility on swing, because historically they've been stricter on volume tolerances than the retailers."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you have a sense of Amberline's strategic direction in commercial supply, based on what they've said publicly?"
+  },
+  {
+   "speaker": "expert",
+   "text": "From what's out there, it sounds like they're leaning in. Victor Assad, the CEO of Amberline Power, said at a conference this fall that they're doubling down on commercial power supply. So I'd expect them to keep pricing sharply and maybe build out more products for large commercial loads, which would be good for buyers like us. Whether that's sustainable if demand stays soft, I don't know, that's more a question for the analysts than for me."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do brokers or advisors fit into your procurement process, if at all?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We use one for market intelligence and for running the bigger RFPs, mostly because they see deal flow we don't. Broker fees in the market tend to be a fraction of a dollar per megawatt-hour, sometimes up to a dollar or so, usually embedded in the supply price rather than billed separately. I prefer when it's disclosed, actually, we push for that. We're trying to move some of the routine renewals in-house onto the software so we're only using the advisor for the complex stuff."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If a peer at another operator wanted to understand how you structure those RFPs, what would you point them to?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, most of it is pretty standard industry practice, just adapted for step-function load growth. If your team wants the details, our procurement lead Beth Lindgren is at 555-0187. But the general approach is: separate the baseline from the growth load, ask for swing bands sized to your energization schedule, and make suppliers price the capacity and transmission pass-throughs transparently so you're comparing apples to apples."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at your previous experience in cold storage, how did procurement differ from what you do now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Cold storage was much more about demand management, because the load is shiftable, you can pre-cool and ride through peaks. So we'd lean hard on demand response programs and time-of-use optimization, and the supply contract was almost secondary. In data centers the load is basically non-negotiable, uptime is everything, so the leverage is all on the supply and hedging side, and on-site backup is about reliability, not economics. Same discipline, really, just pointed at a different part of the bill."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are the biggest trends you expect to shape energy procurement for large commercial loads over the next couple of years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Number one is the capacity and transmission cost side, which is rising in a lot of markets and isn't something your supplier can really hedge away. Second is the push toward hourly clean energy matching, which changes what you buy, more firmed renewables and storage-backed products rather than plain certificates. Third, I think you'll see more large buyers going direct to generators for long-dated deals, which plays to companies like Amberline. And software will keep getting more important as the reporting requirements get heavier, so the platforms that handle both procurement and carbon data well are going to have an edge."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: if you had to rank the three covered vendors for a buyer with a profile like yours, how would you do it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For flexible near-term retail supply, Voltera, pretty clearly, they've been easy to work with on structure. For long-dated supply tied to physical assets, Amberline is probably the stronger fit, assuming they loosen up on volume tolerances. And GridSense isn't really competing with them, it sits on top, but I'd still recommend it for anyone with a multi-market portfolio, with the caveat that you should check their roadmap before committing to a big tier upgrade. That's about where I land."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and insights today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Thanks, glad to help."
+  }
+ ]
+}
