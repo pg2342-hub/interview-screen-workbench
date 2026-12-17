@@ -91,7 +91,9 @@ def request(spec: dict) -> Request:
 
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+(\.[\w-]+)+")
 PHONE = re.compile(r"\b\d{3}[-.\s]\d{4}\b")
-YEARS_HERE = re.compile(r"\b(\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\s+years\b", re.I)
+YEARS = re.compile(r"\b(\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\s+years\b", re.I)
+# A number of years only matters when it reads as the expert's own tenure.
+TENURE = re.compile(r"\b(I've been|I have been|in my role|in this role|in my \w+ years|running this|my time here|since I joined)\b", re.I)
 
 
 def check(spec: dict, turns: list[dict]) -> list[str]:
@@ -114,8 +116,10 @@ def check(spec: dict, turns: list[dict]) -> list[str]:
         stray = re.sub(r"\[\[P\d+\]\]", "", t["text"])
         if EMAIL.search(stray) or PHONE.search(stray):
             errs.append("contact detail outside a placeholder")
-        if t["speaker"] == "expert" and YEARS_HERE.search(stray):
-            errs.append("expert states a number of years outside a placeholder")
+        if t["speaker"] == "expert":
+            for sent in re.split(r"(?<=[.!?])\s+", stray):
+                if YEARS.search(sent) and TENURE.search(sent):
+                    errs.append("expert states their own tenure outside a placeholder")
     words = sum(len(t["text"].split()) for t in turns)
     if not 1100 <= words <= 2600:
         errs.append(f"{words} words")
@@ -136,19 +140,30 @@ def fill(spec: dict, turns: list[dict]) -> list[dict]:
 def main() -> None:
     specs = {s["id"]: s for s in json.loads((ROOT / "data/specs.json").read_text())}
     RAW.mkdir(parents=True, exist_ok=True)
-    wanted = sys.argv[1:] or [i for i in specs if not (RAW / f"{i}.json").exists()]
+    args = sys.argv[1:]
+    reuse = None
+    if args and args[0].startswith("msgbatch_"):
+        reuse, args = args[0], args[1:]
+    wanted = args or [i for i in specs if not (RAW / f"{i}.json").exists()]
     if not wanted:
         print("nothing to generate")
     else:
         client = anthropic.Anthropic()
-        batch = client.messages.batches.create(requests=[request(specs[i]) for i in wanted])
-        print(f"batch {batch.id}: {len(wanted)} interviews")
+        if reuse:
+            # Re-check an earlier batch's results under the current checks, at no new cost.
+            batch = client.messages.batches.retrieve(reuse)
+            print(f"re-checking batch {batch.id}")
+        else:
+            batch = client.messages.batches.create(requests=[request(specs[i]) for i in wanted])
+            print(f"batch {batch.id}: {len(wanted)} interviews")
         while (b := client.messages.batches.retrieve(batch.id)).processing_status != "ended":
             time.sleep(60)
         usage = {"input": 0, "cache_read": 0, "output": 0}
         failed = []
         for r in client.messages.batches.results(batch.id):
             sid = r.custom_id
+            if sid not in wanted:
+                continue
             if r.result.type != "succeeded":
                 failed.append(f"{sid}: {r.result.type}")
                 continue
@@ -161,16 +176,18 @@ def main() -> None:
                 continue
             text = next(b.text for b in msg.content if b.type == "text")
             turns = json.loads(text)["turns"]
+            (ROOT / "data/model_out").mkdir(exist_ok=True)
+            (ROOT / f"data/model_out/{sid}.json").write_text(json.dumps({"id": sid, "turns": turns}, indent=1))
             errs = check(specs[sid], turns)
             if errs:
                 failed.append(f"{sid}: {'; '.join(errs)}")
                 continue
             (RAW / f"{sid}.json").write_text(json.dumps({"id": sid, "turns": fill(specs[sid], turns)}, indent=1))
         # Batch prices are half the standard $4 / $20 per million tokens for this model.
-        cost = usage["input"] * 2 / 1e6 + usage["cache_read"] * 0.1 / 1e6 + usage["output"] * 10 / 1e6
+        cost = 0.0 if reuse else usage["input"] * 2 / 1e6 + usage["cache_read"] * 0.1 / 1e6 + usage["output"] * 10 / 1e6
         log = ROOT / "data/generation_log.jsonl"
         with log.open("a") as f:
-            f.write(json.dumps({"batch": batch.id, "requested": len(wanted), "failed": failed, "usage": usage,
+            f.write(json.dumps({"batch": batch.id, "rechecked": bool(reuse), "requested": len(wanted), "failed": failed, "usage": usage,
                                 "cost_usd": round(cost, 3)}) + "\n")
         print(f"usage {usage}, about ${cost:.2f}")
         print("failed:", failed or "none")

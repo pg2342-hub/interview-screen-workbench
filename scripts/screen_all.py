@@ -9,6 +9,7 @@ are for the 40 live interviews, which the checks were never tuned on.
 from __future__ import annotations
 
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -37,7 +38,7 @@ def main() -> None:
     specs = json.loads((ROOT / "data/specs.json").read_text())
     out, missing = [], []
     for spec in specs:
-        raw = ROOT / f"data/raw/{spec['id']}.json"
+        raw = Path(os.environ.get("QSW_RAW", ROOT / "data/raw")) / f"{spec['id']}.json"
         if not raw.exists():
             missing.append(spec["id"])
             continue

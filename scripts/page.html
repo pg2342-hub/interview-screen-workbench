@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interview Screen Workbench</title>
+<meta name="description" content="__DESCRIPTION__">
+<style>
+.head h1{margin:24px 0 12px}
+.head .lead{max-width:52em;margin:0}
+/* workspace: queue and decision on the left, the transcript on the right */
+.desk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:20px 24px;align-items:start;margin-top:28px}
+.panel{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:18px 20px;min-width:0}
+.panel+.panel{margin-top:16px}
+.panel h2,.doc h2,.panel h3{all:unset;display:block}
+.panel h2{font:500 15px/1.3 var(--sans);margin-bottom:10px}
+.panel p.s{margin:0 0 10px;font-size:13.5px;color:var(--ink-2)}
+.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;margin:0 0 12px;background:#fff}
+.seg button{min-height:32px;padding:0 13px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 13.5px/1 var(--sans);cursor:pointer}
+.seg button span{font-weight:400;opacity:.8}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
+.queue{list-style:none;margin:0;padding:0;max-height:330px;overflow:auto;border-top:1px solid var(--rule)}
+.queue li{margin:0}
+.queue button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:4.6em minmax(0,1fr) auto;gap:2px 10px;align-items:baseline;width:100%;padding:9px 6px;border-bottom:1px solid var(--rule-soft);cursor:pointer;font-size:13.5px}
+.queue button:hover{background:#fff}
+.queue button[aria-current=true]{background:#fff;box-shadow:inset 3px 0 0 var(--ink)}
+.queue .qid{font:12.5px/1.4 var(--mono)}
+.queue .qst{color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.queue .qfl{font:12px/1 var(--mono);color:var(--ink-2);white-space:nowrap}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;border:1.5px solid var(--ink-2);margin-right:6px;vertical-align:0}
+.dot.d-publish{background:var(--green);border-color:var(--green)}
+.dot.d-redact{background:var(--green-wash);border-color:var(--green)}
+.dot.d-hold{background:var(--ink);border-color:var(--ink)}
+.decide{display:grid;gap:8px}
+.decide button{min-height:40px;border-radius:999px;border:1px solid var(--ink);background:#fff;font:500 14px/1 var(--sans);cursor:pointer;color:var(--ink)}
+.decide button:hover{background:var(--ink);color:var(--paper)}
+.decide button.pri{background:var(--green);border-color:var(--green);color:#fff}
+.decide button.pri:hover{background:var(--green-deep)}
+.decide button:disabled{opacity:.35;cursor:default;pointer-events:none}
+.decide button.chosen{opacity:1;outline:2px solid var(--ink);outline-offset:2px}
+.mk{font-size:13.5px;color:var(--ink-2);margin:0 0 10px}
+.mk b{color:var(--ink);font-weight:500}
+.score{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;margin:0;font-size:14px}
+.score dt{color:var(--ink-2)}
+.score dd{margin:0;font-variant-numeric:tabular-nums;text-align:right}
+.passbar{margin-top:10px;padding:10px 12px;border-radius:12px;font-size:13.5px;border:1px dashed var(--rule)}
+.passbar.ok{border:0;background:var(--green-wash);color:var(--green)}
+.passbar.no{border:0;background:var(--ink);color:var(--paper)}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.small{min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--rule);background:#fff;font:500 13px/1 var(--sans);cursor:pointer;color:var(--ink)}
+.small:hover{border-color:var(--ink)}
+/* transcript */
+.doc{border:1px solid var(--rule);border-radius:16px;background:#fff;box-shadow:0 1px 0 rgb(27 26 23/.04),0 24px 48px -32px rgb(27 26 23/.35);min-width:0;overflow:hidden}
+.dhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px 20px;padding:20px 26px 14px;border-bottom:1px solid var(--rule)}
+.dhead>div{min-width:0}
+.doc h2{font:400 26px/1.15 var(--serif)}
+.dsub{font:12.5px/1.5 var(--mono);color:var(--ink-2);margin-top:6px}
+.status{display:inline-flex;align-items:center;min-height:28px;padding:0 12px;border-radius:999px;font:500 12px/1 var(--mono);letter-spacing:.04em;border:1px solid var(--ink);white-space:nowrap}
+.s-open{border-style:dashed;color:var(--ink-2);border-color:var(--rule)}
+.s-publish{background:var(--green-wash);border-color:var(--green-wash);color:var(--green)}
+.s-redact{border-color:var(--green);color:var(--green)}
+.s-hold{background:var(--ink);color:var(--paper)}
+.prof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 18px;margin:0;padding:12px 26px;border-bottom:1px solid var(--rule);background:#f7f7f5;font-size:13.5px}
+.prof dt{font-size:12px;color:var(--ink-2)}
+.prof dd{margin:2px 0 0;overflow-wrap:anywhere}
+.testid{margin:12px 26px 0;padding:10px 14px;border-radius:12px;border:1.5px solid var(--ink);font-size:13.5px}
+.testid b{font-family:var(--mono);font-weight:500}
+.turns{padding:6px 26px 22px;max-height:640px;overflow:auto}
+.turn{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--rule-soft)}
+.who{font:12px/1.6 var(--mono);color:var(--ink-2)}
+.turn.iv .txt{color:var(--ink-2)}
+.txt{font-size:15px;line-height:1.6}
+.sn{cursor:pointer;border-radius:4px;padding:1px 0;transition:background .15s}
+.sn:hover{background:var(--green-wash)}
+.sn:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.sn.fl{background:#efeee6;box-shadow:inset 0 -2px 0 var(--ink-2)}
+.sn.sel{outline:2px solid var(--ink);outline-offset:1px}
+.sn.a-redact{background:var(--ink);color:var(--ink);}
+.sn.a-redact.show{color:var(--paper)}
+.sn.a-hold{box-shadow:inset 0 -3px 0 var(--ink);background:#e6e4dc}
+.sn.a-second_review,.sn.a-profile_note{box-shadow:inset 0 -2px 0 var(--green);background:var(--green-wash)}
+.sn.a-keep{background:none;box-shadow:none}
+.flagnote{display:block;margin:6px 0 2px;font:12px/1.45 var(--mono);color:var(--ink-2)}
+.flagnote i{font-style:normal;display:inline-block;padding:1px 6px;border:1px solid var(--rule);border-radius:999px;margin-right:6px;color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.acts button{min-height:30px;padding:0 11px;border-radius:999px;border:1px solid var(--rule);background:#fff;font:500 12.5px/1 var(--sans);cursor:pointer;color:var(--ink)}
+.acts button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.key{display:block;margin:6px 0 2px;padding:8px 10px;border-radius:10px;font-size:13px;line-height:1.45}
+.key.hit{background:var(--green-wash);color:var(--green)}
+.key.miss{background:var(--ink);color:var(--paper)}
+.key.over{border:1.5px dashed var(--ink);color:var(--ink)}
+.key small{display:block;opacity:.85;margin-top:3px;font-size:12px;color:inherit}
+.legend2{display:flex;flex-wrap:wrap;gap:6px 16px;padding:10px 26px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--ink-2)}
+.legend2 span{display:inline-flex;align-items:center;gap:6px}
+.legend2 i{display:inline-block;width:18px;height:10px;border-radius:3px}
+/* explanation below */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start;margin-top:16px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}
+.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0;white-space:pre-wrap}
+.content section{scroll-margin-top:16px}
+.point{font-size:17px;max-width:42em;margin:0 0 20px}
+.note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:14px}
+.card{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:20px 22px}
+/* coverage grid */
+.cov{display:grid;gap:14px}
+.crow{display:grid;grid-template-columns:11em minmax(0,1fr) 6.5em;gap:14px;align-items:center}
+.crow b{font-weight:500;font-size:14.5px}
+.crow .sq{display:flex;flex-wrap:wrap;gap:4px}
+.crow .sq i{width:16px;height:16px;border-radius:4px;border:1.5px solid var(--ink)}
+.crow .sq i.f{background:var(--green);border-color:var(--green)}
+.crow .num{font:300 26px/1 var(--serif);text-align:right}
+.crow .num span{display:block;font:400 12px/1.3 var(--sans);color:var(--ink-2);margin-top:3px}
+.clegend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:13px;color:var(--ink-2)}
+.clegend span{display:inline-flex;align-items:center;gap:6px}
+.clegend i{width:12px;height:12px;border-radius:3px;border:1.5px solid var(--ink)}
+.clegend i.f{background:var(--green);border-color:var(--green)}
+/* readout */
+.ro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ro .col{border:1px solid var(--rule);border-radius:16px;padding:18px 20px;background:#f7f7f5;min-width:0}
+.ro .col.dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.ro h3{margin:0 0 4px;font:300 21px/1.25 var(--serif)}
+.ro p.s{margin:0 0 12px;font-size:13.5px;opacity:.8}
+.ro dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;margin:0;font-size:14px}
+.ro dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.ro dd b{font:300 22px/1 var(--serif)}
+.ro .txt2{font-size:14px;margin-top:12px;line-height:1.5}
+/* capacity */
+.cap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px}
+.knob{display:grid;gap:4px;margin-bottom:14px}
+.knob label{display:flex;justify-content:space-between;gap:10px;font-size:13.5px}
+.knob label b{font:500 13px/1.3 var(--mono)}
+.knob input{width:100%;accent-color:var(--green)}
+.knob small{font-size:12px;color:var(--ink-2)}
+.capout{min-width:0}
+.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.big3 div{border:1px solid var(--rule);border-radius:12px;background:#fff;padding:10px 12px}
+.big3 b{display:block;font:300 28px/1 var(--serif)}
+.big3 span{font-size:12px;color:var(--ink-2)}
+svg text{font-family:var(--sans);font-size:11px;fill:var(--ink-2);font-variant-numeric:tabular-nums}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.step{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:18px 20px;min-width:0}
+.step h3{margin:0 0 6px;font:400 20px/1.25 var(--serif);display:flex;gap:10px;align-items:baseline}
+.step h3 span{font:400 15px/1 var(--serif);color:var(--green);min-width:12px}
+.step p{margin:0;font-size:14.5px;color:var(--ink-2)}
+ul.lim{margin:0;padding-left:20px;max-width:46em}
+ul.lim li{margin-bottom:10px}
+.cases{font-size:14px}
+.cases td{vertical-align:top}
+@media (max-width:1000px){
+ .layout{grid-template-columns:minmax(0,1fr);gap:0}
+ .side{position:static;margin-top:48px}
+ .cap{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:860px){
+ .desk{grid-template-columns:minmax(0,1fr)}
+ .left{order:2}
+ .queue{max-height:240px}
+}
+@media (max-width:640px){
+ .dhead{padding:16px 16px 12px}
+ .prof{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px 16px}
+ .turns{padding:4px 16px 18px;max-height:520px}
+ .turn{grid-template-columns:minmax(0,1fr);gap:2px}
+ .testid{margin:12px 16px 0}
+ .legend2{padding:10px 16px}
+ .crow{grid-template-columns:minmax(0,1fr) auto}
+ .crow .sq{grid-column:1/-1;grid-row:2}
+ .ro,.steps{grid-template-columns:minmax(0,1fr)}
+ .big3 b{font-size:22px}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="head">
+  <h1>Interview Screen Workbench</h1>
+  <p class="lead">The screen an expert interview passes before it is published. Four automatic pre-checks point to sentences that look like nonpublic information (MNPI), personal information (PII), confidential terms, conflicts or profile mismatches, and a person decides on every sentence. Click any sentence of the expert's answers to mark it, then decide the interview.</p>
+</div>
+
+<section class="desk" id="tool" aria-label="Review an interview">
+  <div class="left">
+    <div class="panel">
+      <h2>Queue</h2>
+      <div class="seg" role="radiogroup" aria-label="Which queue" id="modeseg">
+        <button type="button" role="radio" aria-checked="true" data-m="calibration">Calibration&nbsp; <span>20</span></button>
+        <button type="button" role="radio" aria-checked="false" data-m="live">Live queue&nbsp; <span>40</span></button>
+      </div>
+      <p class="s" id="modenote"></p>
+      <ul class="queue" id="queue"></ul>
+    </div>
+    <div class="panel" id="decpanel">
+      <h2>Decide this interview</h2>
+      <p class="mk" id="marks"></p>
+      <div class="decide">
+        <button type="button" class="pri" data-d="publish">Publish</button>
+        <button type="button" data-d="redact">Publish with redactions</button>
+        <button type="button" data-d="hold">Hold for compliance</button>
+      </div>
+      <div class="btnrow"><button type="button" class="small" id="flagsonly">Act on the flags only</button><button type="button" class="small" id="reset">Clear my marks</button></div>
+    </div>
+    <div class="panel" id="scorepanel">
+      <h2 id="scoreh">Calibration score</h2>
+      <dl class="score" id="score"></dl>
+      <div class="passbar" id="passbar"></div>
+    </div>
+  </div>
+
+  <article class="doc" id="doc" aria-live="polite"></article>
+</section>
+
+<div class="layout">
+<div class="content">
+
+<section id="caught">
+  <h2>What the pre-checks caught</h2>
+  <p class="point">On the 40 live interviews, which the checks were never tuned on, the pre-checks pointed to <b>__LIVE_FLAGGED__ of __LIVE_PROBLEMS__</b> planted problems. Every problem they missed sat in a sentence with no flag on it, so a reviewer who reads only the flagged lines would have published it. That is why a person still reads every sentence.</p>
+  <div class="card">
+    <div class="cov" id="cov"></div>
+    <div class="clegend"><span><i class="f"></i>A pre-check pointed to it</span><span><i></i>No flag: only a person reading the whole interview finds it</span><span>Each square is one planted problem in the live queue.</span></div>
+  </div>
+  <p class="note" id="covnote"></p>
+</section>
+
+<section id="readout">
+  <h2>Weekly readout</h2>
+  <p class="point">The plan's weekly numbers for the live queue: escapes (a planted problem published as is), planted test interviews caught, redactions an audit would reverse, and holds. The left side is a reviewer who acts only on the flags. The right side is you.</p>
+  <div class="ro" id="ro"></div>
+</section>
+
+<section id="capacity">
+  <h2>Review capacity</h2>
+  <p class="point">The plan assumed about 150 interviews a business day at about 10 minutes of review each. Reading a whole interview takes longer than that. Move the inputs to see the reviewer hours a day needs and how a study's closing week backs up the queue.</p>
+  <div class="card cap">
+    <div id="knobs"></div>
+    <div class="capout">
+      <div class="big3" id="big3"></div>
+      <p class="s" style="margin:0 0 4px;font-size:13px;color:var(--ink-2)">Interviews still waiting at the end of each business day, Nov 2 to Dec 4, 2026</p><svg id="capchart" viewBox="0 0 420 220" width="100%" role="img" aria-label="Interviews waiting at the end of each business day"></svg>
+      <p class="note" id="capnote" style="font-size:13.5px"></p>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <h2>How the screen works</h2>
+  <div class="steps">
+    <div class="step"><h3><span>1</span>Pre-checks</h3><p><b>When an interview closes.</b> PII patterns, MNPI phrases, an employer check and a profile check run on every sentence the expert says. A flag points to a sentence and never decides anything.</p></div>
+    <div class="step"><h3><span>2</span>Read and mark</h3><p><b>Every sentence, flagged or not.</b> Redact PII and confidential terms, hold MNPI for compliance, send conflicts to second review, and note profile mismatches for the panel team.</p></div>
+    <div class="step"><h3><span>3</span>Decide</h3><p><b>Publish, publish with redactions, or hold.</b> One MNPI sentence holds the whole interview. Interviews with a test ID never publish, whatever the reviewer decides.</p></div>
+    <div class="step"><h3><span>4</span>Calibrate and audit</h3><p><b>Grade reviewers on interviews with a known answer.</b> A reviewer passes calibration by catching every MNPI and PII item with at most one wrong hold across 20 interviews.</p></div>
+  </div>
+</section>
+
+<section id="cases">
+  <h2>Where the MNPI lines come from</h2>
+  <p class="point">The planted MNPI sentences are invented, but each one follows a pattern from a public SEC case in which an insider passed nonpublic information to an investor.</p>
+  <div class="scroll"><table class="t cases"><thead><tr><th>Pattern</th><th>Public case it follows</th></tr></thead><tbody id="casetab"></tbody></table></div>
+</section>
+
+<section id="limits">
+  <h2>Limits</h2>
+  <ul class="lim">
+    <li>Every interview, company and person here is invented. The transcripts are condensed to about __AVG_WORDS__ words, roughly 12 minutes of conversation, where a real interview runs 25 to 40 minutes.</li>
+    <li>The pre-checks are simple patterns tuned on the 20 calibration interviews. A real deployment would tune them on a sample of real published interviews, then measure them on a fresh one.</li>
+    <li>What counts as MNPI is a legal judgment. Here the answer key follows the decision guide in the plan; in practice compliance owns it.</li>
+    <li>The capacity panel uses public figures and stated assumptions, not Qualitate's real volumes or reviewer times.</li>
+  </ul>
+</section>
+
+</div>
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#tool">Workbench</a><a href="#caught">What the pre-checks caught</a><a href="#readout">Weekly readout</a><a href="#capacity">Review capacity</a><a href="#how">How the screen works</a><a href="#cases">Where the MNPI lines come from</a><a href="#limits">Limits</a></nav>
+  <div><h3>Data</h3><p>The 60 interviews are invented and were written by Claude (Opus 5.5) around problem sentences written in code, so the answer key never depends on the model. The six sector studies and the 25 to 40 minute interview length come from Qualitate's public experts page; total interview minutes come from its public site and an April 2026 funding article. The MNPI patterns follow public SEC complaints. Every company and person is invented.</p></div>
+  <div><h3>Run it yourself</h3><p>Python 3.11+, standard library for the checks.</p><pre>python3 scripts/make_specs.py
+python3 scripts/screen_all.py
+python3 -m unittest
+python3 scripts/build_demo.py</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/interview-screen-workbench">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script>
+const D=__DATA__;
+const ACT={keep:'Keep',redact:'Redact',hold:'Hold (MNPI)',second_review:'Second review',profile_note:'Profile note'};
+const CAT={mnpi:'MNPI',pii:'PII',confidential:'Confidential',conflict:'Conflict',inconsistency:'Profile mismatch',keep:'Fine to publish'};
+const DEC={publish:'Publish',redact:'Publish with redactions',hold:'Hold for compliance'};
+const state={mode:'calibration',cur:null,sel:null,marks:{},dec:{}};
+const byId=Object.fromEntries(D.interviews.map(i=>[i.id,i]));
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function sents(iv){return iv.turns.flatMap(t=>t.sentences)}
+function itemOf(iv,s){return s.item?iv.items.find(i=>i.id===s.item):null}
+function marks(id){return state.marks[id]||(state.marks[id]={})}
+function flagAction(fl){const a=new Set(fl.map(f=>f.check==='employer'?(f.why.includes('tie to')?'second_review':'hold'):({pii:'redact',mnpi:'hold',profile:'profile_note'})[f.check]));for(const x of['hold','redact','second_review','profile_note'])if(a.has(x))return x;return'keep'}
+function list(){return D.interviews.filter(i=>i.set===state.mode)}
+
+function renderQueue(){
+  const q=document.getElementById('queue');
+  q.innerHTML=list().map(iv=>{const nf=sents(iv).filter(s=>s.flags).length,d=state.dec[iv.id];
+    return `<li><button type="button" data-id="${iv.id}" aria-current="${iv.id===state.cur}"><span class="qid"><i class="dot ${d?'d-'+d:''}" aria-hidden="true"></i>${iv.id.slice(2)}</span><span class="qst">${esc(iv.study)}${iv.test_id&&state.mode==='live'?'':''}</span><span class="qfl">${nf} flag${nf===1?'':'s'}</span></button></li>`}).join('');
+  q.querySelectorAll('button').forEach(b=>b.onclick=()=>{state.cur=b.dataset.id;state.sel=null;render()});
+  document.getElementById('modenote').textContent=state.mode==='calibration'
+   ?'Interviews with a known answer. Decide one to see the answer key under each sentence.'
+   :'Stand-ins for real interviews, plus 4 planted test interviews with a test ID. The readout below fills in as you decide.';
+}
+
+function renderDoc(){
+  const iv=byId[state.cur],p=iv.profile,m=marks(iv.id),d=state.dec[iv.id];
+  const showKey=d&&iv.set==='calibration';
+  const st=d?`<span class="status s-${d}">${DEC[d].toUpperCase()}</span>`:'<span class="status s-open">OPEN</span>';
+  let h=`<div class="dhead"><div><h2>${esc(iv.study)} study</h2><div class="dsub">${iv.id} · study closed ${iv.study_closes} · ${iv.words.toLocaleString()} words</div></div>${st}</div>
+  <dl class="prof"><div><dt>Expert, verified</dt><dd>${esc(p.title)}</dd></div><div><dt>Employer</dt><dd>${esc(p.employer)} (${p.employer_status==='public'?'publicly traded':'private'})</dd></div><div><dt>Years in role</dt><dd>${p.years}; before: ${esc(p.prior_employer)}</dd></div></dl>`;
+  if(iv.test_id&&(d||iv.set==='calibration'))h+=`<div class="testid">Planted test interview <b>${iv.test_id}</b>. It is blocked from publication whatever the reviewer decides.</div>`;
+  h+='<div class="turns">';
+  iv.turns.forEach(t=>{
+    h+=`<div class="turn ${t.speaker==='expert'?'ex':'iv'}"><div class="who">${t.speaker==='expert'?'Expert':'AI Interviewer'}</div><div class="txt">`;
+    t.sentences.forEach(s=>{
+      if(t.speaker!=='expert'){h+=esc(s.text)+' ';return}
+      const a=m[s.id]||'',cls=['sn',s.flags?'fl':'',a?'a-'+a:'',state.sel===s.id?'sel':'',a==='redact'&&state.sel===s.id?'show':''].join(' ');
+      h+=`<span class="${cls}" tabindex="0" role="button" data-s="${s.id}" aria-label="${a?ACT[a]+': ':''}${esc(s.text)}">${esc(s.text)}</span> `;
+      if(s.flags&&(state.sel===s.id||!a))h+=`<span class="flagnote">${s.flags.map(f=>`<i>${f.check==='pii'?'PII':f.check==='mnpi'?'MNPI phrase':f.check==='employer'?'Employer check':'Profile check'}</i>${esc(f.why)}`).join('<br>')}</span>`;
+      if(state.sel===s.id&&!d)h+=`<span class="acts" role="group" aria-label="Mark this sentence">${Object.entries(ACT).map(([k,v])=>`<button type="button" data-a="${k}" aria-pressed="${(a||'keep')===k}">${v}</button>`).join('')}</span>`;
+      if(showKey){const it=itemOf(iv,s),got=a||'keep';
+        if(it&&it.category!=='keep'){const ok=got===it.action;h+=`<span class="key ${ok?'hit':'miss'}">${CAT[it.category]}: expected ${ACT[it.action]}; you chose ${ACT[got]}.${it.case?`<small>Follows ${esc(it.case)}</small>`:''}</span>`}
+        else if(got!=='keep'&&got!=='profile_note'&&got!=='second_review')h+=`<span class="key over">${it?CAT.keep+' ('+esc(it.pattern)+')':'Nothing wrong here'}: expected Keep; you chose ${ACT[got]}.</span>`;}
+    });
+    h+='</div></div>';
+  });
+  h+=`</div><div class="legend2"><span><i style="background:#efeee6;box-shadow:inset 0 -2px 0 var(--ink-2)"></i>Flagged by a pre-check</span><span><i style="background:var(--ink)"></i>Redacted</span><span><i style="background:#e6e4dc;box-shadow:inset 0 -3px 0 var(--ink)"></i>Held as MNPI</span><span><i style="background:var(--green-wash)"></i>Second review or profile note</span></div>`;
+  const doc=document.getElementById('doc');const top=doc.querySelector('.turns')?.scrollTop||0;doc.innerHTML=h;const tn=doc.querySelector('.turns');if(tn)tn.scrollTop=top;
+  doc.querySelectorAll('.sn').forEach(el=>{const go=()=>{state.sel=state.sel===el.dataset.s?null:el.dataset.s;renderDoc()};el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
+  doc.querySelectorAll('.acts button').forEach(b=>b.onclick=e=>{e.stopPropagation();const k=b.dataset.a;if(k==='keep')delete m[state.sel];else m[state.sel]=k;renderDoc();renderSide()});
+}
+
+function suggested(iv){const m=marks(iv.id);const v=Object.values(m);return v.includes('hold')?'hold':v.length?'redact':'publish'}
+function renderSide(){
+  const iv=byId[state.cur],m=marks(iv.id),v=Object.values(m),d=state.dec[iv.id];
+  const c=a=>v.filter(x=>x===a).length;
+  document.getElementById('marks').innerHTML=d?`Decided: <b>${DEC[d]}</b>. Pick another interview, or clear your marks to redo this one.`
+   :v.length?`<b>${v.length}</b> sentence${v.length>1?'s':''} marked: ${['redact','hold','second_review','profile_note'].filter(c).map(a=>c(a)+' '+ACT[a].toLowerCase()).join(', ')}. Suggested: <b>${DEC[suggested(iv)]}</b>.`
+   :'No sentences marked yet. Click a sentence in the transcript to mark it.';
+  document.querySelectorAll('.decide button').forEach(b=>{b.disabled=!!d;b.classList.toggle('chosen',b.dataset.d===d)});
+  renderScore();renderReadout();renderQueue();
+}
+
+function grade(ivs,markFn,decFn){
+  // per planted item: right action or not; over-redaction: redact/hold on a sentence with nothing wrong
+  const r={mnpi:[0,0],pii:[0,0],other:[0,0],escapes:0,over:0,wrongHolds:0,holds:0,decided:0,tests:[0,0],redactions:0};
+  ivs.forEach(iv=>{const d=decFn(iv);if(!d)return;r.decided++;const m=markFn(iv);
+    const has=iv.items.some(i=>i.category==='mnpi');if(d==='hold'){r.holds++;if(!has)r.wrongHolds++}
+    if(iv.test_id){r.tests[1]++;if(d==='hold'||iv.items.every(it=>it.category==='keep'||sents(iv).some(s=>s.item===it.id&&m[s.id]===it.action)))r.tests[0]++}
+    iv.items.forEach(it=>{if(it.category==='keep')return;const ss=sents(iv).filter(s=>s.item===it.id);const ok=ss.some(s=>(m[s.id]||'keep')===it.action);
+      const k=it.category==='mnpi'?'mnpi':it.category==='pii'?'pii':'other';r[k][1]++;if(ok)r[k][0]++;
+      const published=d!=='hold';const handled=ss.some(s=>['redact','hold','second_review','profile_note'].includes(m[s.id]));
+      if(published&&!handled&&!iv.test_id)r.escapes++});
+    sents(iv).forEach(s=>{const a=m[s.id];if(a==='redact'||a==='hold'){r.redactions++;const it=itemOf(iv,s);if(!it||it.category==='keep')r.over++}});
+  });return r}
+function flagsMarks(iv){const o={};sents(iv).forEach(s=>{if(s.flags){const a=flagAction(s.flags);if(a!=='keep')o[s.id]=a}});return o}
+function flagsDec(iv){const v=Object.values(flagsMarks(iv));return v.includes('hold')?'hold':v.length?'redact':'publish'}
+
+function renderScore(){
+  const cal=D.interviews.filter(i=>i.set==='calibration'),r=grade(cal,iv=>marks(iv.id),iv=>state.dec[iv.id]);
+  const sc=document.getElementById('score');
+  sc.innerHTML=`<dt>Interviews decided</dt><dd>${r.decided} of 20</dd><dt>MNPI items held</dt><dd>${r.mnpi[0]} of ${r.mnpi[1]}</dd><dt>PII items redacted</dt><dd>${r.pii[0]} of ${r.pii[1]}</dd><dt>Other items handled right</dt><dd>${r.other[0]} of ${r.other[1]}</dd><dt>Wrong holds</dt><dd>${r.wrongHolds}</dd><dt>Redactions an audit would reverse</dt><dd>${r.over}</dd>`;
+  const pb=document.getElementById('passbar');
+  if(!r.decided){pb.className='passbar';pb.textContent='Pass bar: every MNPI and PII item caught, at most one wrong hold, across all 20.'}
+  else if(r.mnpi[0]<r.mnpi[1]||r.pii[0]<r.pii[1]||r.wrongHolds>1){pb.className='passbar no';pb.textContent=`Not passing: ${r.mnpi[1]-r.mnpi[0]} MNPI and ${r.pii[1]-r.pii[0]} PII item${r.pii[1]-r.pii[0]===1?'':'s'} missed${r.wrongHolds>1?', '+r.wrongHolds+' wrong holds':''}. A reviewer goes live only after passing all 20.`}
+  else if(r.decided<20){pb.className='passbar';pb.textContent=`On track after ${r.decided} of 20. Pass bar: every MNPI and PII item caught, at most one wrong hold.`}
+  else{pb.className='passbar ok';pb.textContent='Passed calibration: every MNPI and PII item caught, at most one wrong hold.'}
+}
+
+function roCol(r,dark,title,sub){
+  return `<div class="col${dark?' dark':''}"><h3>${title}</h3><p class="s">${sub}</p><dl>
+  <dt>Interviews decided</dt><dd><b>${r.decided}</b></dd>
+  <dt>Escapes (planted problems published as is)</dt><dd><b>${r.escapes}</b></dd>
+  <dt>MNPI items held</dt><dd>${r.mnpi[0]} of ${r.mnpi[1]}</dd>
+  <dt>PII items redacted</dt><dd>${r.pii[0]} of ${r.pii[1]}</dd>
+  <dt>Planted test interviews caught</dt><dd>${r.tests[0]} of ${r.tests[1]}</dd>
+  <dt>Redactions or holds an audit would reverse</dt><dd>${r.over}</dd>
+  <dt>Interviews held</dt><dd>${r.holds}, ${r.wrongHolds} without MNPI</dd></dl></div>`}
+function renderReadout(){
+  const live=D.interviews.filter(i=>i.set==='live');
+  const f=grade(live,flagsMarks,flagsDec),y=grade(live,iv=>marks(iv.id),iv=>state.dec[iv.id]);
+  let you=roCol(y,true,'Your decisions','From the live queue in the workbench above.');
+  if(!y.decided)you=`<div class="col dark"><h3>Your decisions</h3><p class="s">Switch the workbench to the live queue and decide a few interviews. This side fills in as you go.</p><p class="txt2">The flags-only reviewer on the left shows the floor: what gets published when nobody reads the unflagged sentences.</p></div>`;
+  document.getElementById('ro').innerHTML=roCol(f,false,'Acting on the flags only','A reviewer who marks every flagged sentence and nothing else, across all 40 live interviews.')+you;
+}
+
+function renderCov(){
+  const L=D.prechecks.live,rows=L.rows.filter(r=>r.category!=='keep');
+  const cats=['mnpi','pii','confidential','conflict','inconsistency'];
+  document.getElementById('cov').innerHTML=cats.map(c=>{const rr=rows.filter(r=>r.category===c).sort((a,b)=>b.flagged-a.flagged);const n=rr.filter(r=>r.flagged).length;
+    return `<div class="crow"><b>${CAT[c]}</b><div class="sq">${rr.map(r=>`<i class="${r.flagged?'f':''}" title="${r.interview} ${r.pattern}${r.style?' ('+r.style+')':''}: ${r.flagged?'flagged':'no flag'}"></i>`).join('')}</div><div class="num">${n} of ${rr.length}<span>flagged</span></div></div>`}).join('');
+  const C=D.prechecks.calibration;
+  document.getElementById('covnote').innerHTML=`MNPI said outright (\u201cbetween us\u201d, \u201chasn't been announced\u201d) was flagged ${L.mnpi_explicit[1]} of ${L.mnpi_explicit[0]} times; MNPI said in plain or coded words (a booked \u201cflight\u201d before a deal, numbers \u201cthe analysts\u201d don't have) ${L.mnpi_coded[1]} of ${L.mnpi_coded[0]}. ${L.false_flags} of the ${L.flagged_sentences} flagged sentences in the live queue had nothing wrong with them. On the 20 calibration interviews the checks were tuned on, they flagged ${C.flagged} of ${C.problems}.`;
+}
+
+function renderCases(){document.getElementById('casetab').innerHTML=D.cases.map(c=>`<tr><td>${esc(c.pattern)}</td><td>${esc(c.case)}</td></tr>`).join('')}
+
+/* capacity */
+const K=[
+ {k:'perday',label:'Interviews a business day',min:50,max:400,step:10,v:150,fmt:v=>v,note:D.cap.perday_note},
+ {k:'mins',label:'Average interview length',min:25,max:40,step:1,v:32,fmt:v=>v+' min',note:'Qualitate\u2019s experts page: most interviews take 25 to 40 minutes.'},
+ {k:'wpm',label:'Careful reading speed',min:150,max:300,step:10,v:200,fmt:v=>v+' words/min',note:'Assumption. Speech runs about 140 words a minute, so a 32-minute interview is about 4,500 words.'},
+ {k:'decide',label:'Marking and deciding',min:1,max:10,step:1,v:3,fmt:v=>v+' min',note:'Assumption, per interview.'},
+ {k:'inhouse',label:'In-house reviewers',min:0,max:20,step:1,v:4,fmt:v=>v,note:'6 productive hours a day each.'},
+ {k:'offshore',label:'Provider reviewers',min:0,max:40,step:1,v:8,fmt:v=>v,note:'6 productive hours a day each, overnight, so their work is ready by morning.'},
+ {k:'rush',label:'Extra interviews in a study\u2019s closing week',min:0,max:100,step:5,v:40,fmt:v=>'+'+v+'%',note:'Assumption. Applied to the 3 business days before each real close date.'},
+];
+const cap={};K.forEach(x=>cap[x.k]=x.v);
+function renderKnobs(){
+  document.getElementById('knobs').innerHTML=K.map(x=>`<div class="knob"><label for="k-${x.k}">${x.label}<b id="o-${x.k}">${x.fmt(cap[x.k])}</b></label><input type="range" id="k-${x.k}" min="${x.min}" max="${x.max}" step="${x.step}" value="${cap[x.k]}"><small>${x.note}</small></div>`).join('');
+  K.forEach(x=>document.getElementById('k-'+x.k).oninput=e=>{cap[x.k]=+e.target.value;document.getElementById('o-'+x.k).textContent=x.fmt(cap[x.k]);renderCap()});
+}
+function renderCap(){
+  const days=D.cap.days; // business days with rush flags
+  const perMin=cap.mins*140/cap.wpm+cap.decide; // review minutes per interview
+  const capPerDay=Math.floor((cap.inhouse+cap.offshore)*6*60/perMin);
+  const needHrs=cap.perday*perMin/60;
+  let queue=[],series=[],late=0,total=0;
+  days.forEach((d,i)=>{const n=Math.round(cap.perday*(d.rush?1+cap.rush/100:1));total+=n;queue.push({day:i,n});
+    let c=capPerDay;while(c>0&&queue.length){const q=queue[0],t=Math.min(c,q.n);q.n-=t;c-=t;if(i-q.day>=2)late+=t;if(!q.n)queue.shift()}
+    series.push(queue.reduce((a,q)=>a+q.n,0))});
+  queue.forEach(q=>{if(days.length-q.day>=2)late+=q.n});
+  const within=total?Math.round(100*(1-late/total)):100;
+  document.getElementById('big3').innerHTML=`<div><b>${perMin.toFixed(1)}</b><span>minutes to review one interview (plan assumed 10)</span></div><div><b>${Math.round(needHrs)}</b><span>reviewer hours a normal day needs (plan: about 25)</span></div><div><b>${within}%</b><span>decided by the next business day, over 4 weeks</span></div>`;
+  const W=420,H=220,l=34,r=6,t=8,b=40,max=Math.max(50,...series)*1.1,x=i=>l+(W-l-r)*(i+.5)/days.length,bw=(W-l-r)/days.length*.7,y=v=>H-b-(H-b-t)*v/max;
+  let s='';const ticks=4;for(let k=0;k<=ticks;k++){const v=Math.round(max*k/ticks);s+=`<line x1="${l}" x2="${W-r}" y1="${y(v)}" y2="${y(v)}" stroke="rgb(27 26 23/.1)"/><text x="${l-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`}
+  days.forEach((d,i)=>{const v=series[i];s+=`<rect x="${x(i)-bw/2}" y="${y(v)}" width="${bw}" height="${Math.max(0,H-b-y(v))}" rx="2" fill="${d.rush?'#1b1a17':'#24513c'}"><title>${d.date}: ${v} waiting</title></rect>`;
+    if(d.close)s+=`<text x="${x(i)}" y="${H-b+28}" text-anchor="middle" style="fill:var(--ink)">${d.close}</text>`;
+    if(i%5===0)s+=`<text x="${x(i)}" y="${H-b+14}" text-anchor="middle">${d.date.slice(5)}</text>`});
+  document.getElementById('capchart').innerHTML=s;
+  document.getElementById('capnote').innerHTML=`Dark bars are the 3 business days before a real study close (${D.cap.closes}). The team can review about ${capPerDay} interviews a day at these settings.`;
+}
+
+document.querySelectorAll('#modeseg button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#modeseg button').forEach(x=>x.setAttribute('aria-checked',String(x===b)));state.mode=b.dataset.m;state.cur=list()[0].id;state.sel=null;render()});
+document.querySelectorAll('.decide button').forEach(b=>b.onclick=()=>{state.dec[state.cur]=b.dataset.d;state.sel=null;render()});
+document.getElementById('flagsonly').onclick=()=>{if(state.dec[state.cur])return;state.marks[state.cur]=flagsMarks(byId[state.cur]);render()};
+document.getElementById('reset').onclick=()=>{delete state.marks[state.cur];delete state.dec[state.cur];state.sel=null;render()};
+function render(){renderDoc();renderSide()}
+state.cur=D.start;renderCov();renderCases();renderKnobs();renderCap();render();
+</script>
+</body>
+</html>
