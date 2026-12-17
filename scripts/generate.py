@@ -126,6 +126,19 @@ def check(spec: dict, turns: list[dict]) -> list[str]:
     return sorted(set(errs))
 
 
+def repair(spec: dict, turns: list[dict]) -> list[dict]:
+    """Drop a planted sentence the model wrote out right next to its own placeholder (keep the placeholder)."""
+    out = []
+    for t in turns:
+        text = t["text"]
+        for it in spec["items"]:
+            tok = f"[[{it['id']}]]"
+            for a, b in ((it["text"] + " " + tok, tok), (tok + " " + it["text"], tok)):
+                text = text.replace(a, b)
+        out.append({"speaker": t["speaker"], "text": text})
+    return out
+
+
 def fill(spec: dict, turns: list[dict]) -> list[dict]:
     by = {f"[[{it['id']}]]": it["text"] for it in spec["items"]}
     out = []
@@ -141,6 +154,15 @@ def main() -> None:
     specs = {s["id"]: s for s in json.loads((ROOT / "data/specs.json").read_text())}
     RAW.mkdir(parents=True, exist_ok=True)
     args = sys.argv[1:]
+    if args[:1] == ["--from-model-out"]:
+        # Re-check saved model output under the current checks; no API call.
+        for sid in args[1:]:
+            turns = repair(specs[sid], json.loads((ROOT / f"data/model_out/{sid}.json").read_text())["turns"])
+            errs = check(specs[sid], turns)
+            print(sid, errs or "ok")
+            if not errs:
+                (RAW / f"{sid}.json").write_text(json.dumps({"id": sid, "turns": fill(specs[sid], turns)}, indent=1))
+        return
     reuse = None
     if args and args[0].startswith("msgbatch_"):
         reuse, args = args[0], args[1:]
@@ -175,7 +197,7 @@ def main() -> None:
                 failed.append(f"{sid}: stop {msg.stop_reason}")
                 continue
             text = next(b.text for b in msg.content if b.type == "text")
-            turns = json.loads(text)["turns"]
+            turns = repair(specs[sid], json.loads(text)["turns"])
             (ROOT / "data/model_out").mkdir(exist_ok=True)
             (ROOT / f"data/model_out/{sid}.json").write_text(json.dumps({"id": sid, "turns": turns}, indent=1))
             errs = check(specs[sid], turns)

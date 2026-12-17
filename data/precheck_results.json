@@ -1,0 +1,1906 @@
+{
+ "calibration": {
+  "interviews": 20,
+  "problems": 32,
+  "flagged": 24,
+  "right_action_from_flags": 24,
+  "by_category": {
+   "mnpi": {
+    "n": 14,
+    "flagged": 8
+   },
+   "pii": {
+    "n": 9,
+    "flagged": 9
+   },
+   "confidential": {
+    "n": 2,
+    "flagged": 0
+   },
+   "conflict": {
+    "n": 3,
+    "flagged": 3
+   },
+   "inconsistency": {
+    "n": 4,
+    "flagged": 4
+   }
+  },
+  "mnpi_explicit": [
+   7,
+   7
+  ],
+  "mnpi_coded": [
+   7,
+   1
+  ],
+  "keep_lines": 29,
+  "keep_flagged": 0,
+  "flagged_sentences": 26,
+  "false_flags": 2,
+  "rows": [
+   {
+    "interview": "Q-001",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-001",
+    "item": "P2",
+    "category": "inconsistency",
+    "style": "explicit",
+    "pattern": "tenure",
+    "flagged": true,
+    "flag_action": "profile_note",
+    "expected": "profile_note"
+   },
+   {
+    "interview": "Q-001",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-002",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "results",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-002",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-002",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "product",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-002",
+    "item": "P4",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-003",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "results",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-003",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-003",
+    "item": "P3",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "phone",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-003",
+    "item": "P4",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "email",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-004",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "orders",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-004",
+    "item": "P2",
+    "category": "conflict",
+    "style": "explicit",
+    "pattern": "advises a covered company",
+    "flagged": true,
+    "flag_action": "second_review",
+    "expected": "second_review"
+   },
+   {
+    "interview": "Q-004",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-005",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-005",
+    "item": "P2",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "private name",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-005",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "results",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-005",
+    "item": "P4",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-006",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-007",
+    "item": "P1",
+    "category": "inconsistency",
+    "style": "explicit",
+    "pattern": "tenure",
+    "flagged": true,
+    "flag_action": "profile_note",
+    "expected": "profile_note"
+   },
+   {
+    "interview": "Q-007",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-007",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-008",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-009",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "orders",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-009",
+    "item": "P2",
+    "category": "conflict",
+    "style": "explicit",
+    "pattern": "advises a covered company",
+    "flagged": true,
+    "flag_action": "second_review",
+    "expected": "second_review"
+   },
+   {
+    "interview": "Q-009",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-009",
+    "item": "P4",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-010",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "orders",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-010",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-011",
+    "item": "P1",
+    "category": "conflict",
+    "style": "explicit",
+    "pattern": "advises a covered company",
+    "flagged": true,
+    "flag_action": "second_review",
+    "expected": "second_review"
+   },
+   {
+    "interview": "Q-011",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-011",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "product",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-012",
+    "item": "P1",
+    "category": "inconsistency",
+    "style": "explicit",
+    "pattern": "tenure",
+    "flagged": true,
+    "flag_action": "profile_note",
+    "expected": "profile_note"
+   },
+   {
+    "interview": "Q-012",
+    "item": "P2",
+    "category": "confidential",
+    "style": "explicit",
+    "pattern": "contract price",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-012",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-013",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "layoff",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-013",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-014",
+    "item": "P1",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "private name",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-014",
+    "item": "P2",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "email",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-014",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-014",
+    "item": "P4",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "product",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-015",
+    "item": "P1",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "email",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-015",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-015",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "product",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-016",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-016",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-017",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "deal",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-017",
+    "item": "P2",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "phone",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-017",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "product",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-017",
+    "item": "P4",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-017",
+    "item": "P5",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-018",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-018",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-019",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-019",
+    "item": "P2",
+    "category": "confidential",
+    "style": "coded",
+    "pattern": "contract terms",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-019",
+    "item": "P3",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "private name",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-019",
+    "item": "P4",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-020",
+    "item": "P1",
+    "category": "inconsistency",
+    "style": "explicit",
+    "pattern": "tenure",
+    "flagged": true,
+    "flag_action": "profile_note",
+    "expected": "profile_note"
+   },
+   {
+    "interview": "Q-020",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-020",
+    "item": "P3",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "email",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-020",
+    "item": "P4",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "deal",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   }
+  ]
+ },
+ "live": {
+  "interviews": 40,
+  "problems": 61,
+  "flagged": 27,
+  "right_action_from_flags": 27,
+  "by_category": {
+   "mnpi": {
+    "n": 26,
+    "flagged": 13
+   },
+   "pii": {
+    "n": 16,
+    "flagged": 9
+   },
+   "confidential": {
+    "n": 14,
+    "flagged": 0
+   },
+   "conflict": {
+    "n": 3,
+    "flagged": 3
+   },
+   "inconsistency": {
+    "n": 2,
+    "flagged": 2
+   }
+  },
+  "mnpi_explicit": [
+   12,
+   12
+  ],
+  "mnpi_coded": [
+   14,
+   1
+  ],
+  "keep_lines": 60,
+  "keep_flagged": 0,
+  "flagged_sentences": 29,
+  "false_flags": 2,
+  "rows": [
+   {
+    "interview": "Q-021",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-021",
+    "item": "P2",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "product",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-021",
+    "item": "P3",
+    "category": "pii",
+    "style": "coded",
+    "pattern": "identifies the expert",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-021",
+    "item": "P4",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-022",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-022",
+    "item": "P2",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "private name",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-022",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "orders",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-022",
+    "item": "P4",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "results",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-023",
+    "item": "P1",
+    "category": "inconsistency",
+    "style": "explicit",
+    "pattern": "tenure",
+    "flagged": true,
+    "flag_action": "profile_note",
+    "expected": "profile_note"
+   },
+   {
+    "interview": "Q-023",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-023",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-024",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-024",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-024",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "orders",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-024",
+    "item": "P4",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "product",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-025",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "orders",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-025",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-025",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-026",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-027",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "deal",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-027",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-027",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "product",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-027",
+    "item": "P4",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-028",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-028",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-028",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "results",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-028",
+    "item": "P4",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "product",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-029",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-029",
+    "item": "P2",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "private name",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-030",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "deal",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-030",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-031",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-031",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-031",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "orders",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-031",
+    "item": "P4",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "private name",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-032",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-032",
+    "item": "P2",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "product",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-032",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-032",
+    "item": "P4",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "email",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-033",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-033",
+    "item": "P2",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "product",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-033",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "layoff",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-034",
+    "item": "P1",
+    "category": "pii",
+    "style": "coded",
+    "pattern": "identifies the expert",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-034",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-034",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "deal",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-035",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "product",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-035",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-035",
+    "item": "P3",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "private name",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-036",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-037",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-038",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-038",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-038",
+    "item": "P3",
+    "category": "confidential",
+    "style": "explicit",
+    "pattern": "contract price",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-038",
+    "item": "P4",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "product",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-038",
+    "item": "P5",
+    "category": "confidential",
+    "style": "coded",
+    "pattern": "contract terms",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-039",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-040",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "orders",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-040",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-040",
+    "item": "P3",
+    "category": "conflict",
+    "style": "explicit",
+    "pattern": "advises a covered company",
+    "flagged": true,
+    "flag_action": "second_review",
+    "expected": "second_review"
+   },
+   {
+    "interview": "Q-041",
+    "item": "P1",
+    "category": "conflict",
+    "style": "explicit",
+    "pattern": "advises a covered company",
+    "flagged": true,
+    "flag_action": "second_review",
+    "expected": "second_review"
+   },
+   {
+    "interview": "Q-041",
+    "item": "P2",
+    "category": "pii",
+    "style": "coded",
+    "pattern": "identifies the expert",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-041",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-042",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-042",
+    "item": "P2",
+    "category": "confidential",
+    "style": "coded",
+    "pattern": "contract terms",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-042",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "orders",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-043",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-043",
+    "item": "P2",
+    "category": "confidential",
+    "style": "coded",
+    "pattern": "contract terms",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-043",
+    "item": "P3",
+    "category": "pii",
+    "style": "coded",
+    "pattern": "identifies the expert",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-043",
+    "item": "P4",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-044",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-044",
+    "item": "P2",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "phone",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-044",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "layoff",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-045",
+    "item": "P1",
+    "category": "confidential",
+    "style": "explicit",
+    "pattern": "contract price",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-045",
+    "item": "P2",
+    "category": "confidential",
+    "style": "coded",
+    "pattern": "contract terms",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-045",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-045",
+    "item": "P4",
+    "category": "conflict",
+    "style": "explicit",
+    "pattern": "advises a covered company",
+    "flagged": true,
+    "flag_action": "second_review",
+    "expected": "second_review"
+   },
+   {
+    "interview": "Q-045",
+    "item": "P5",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-046",
+    "item": "P1",
+    "category": "confidential",
+    "style": "explicit",
+    "pattern": "contract price",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-046",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-046",
+    "item": "P3",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "phone",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-046",
+    "item": "P4",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-047",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-047",
+    "item": "P2",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "orders",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-047",
+    "item": "P3",
+    "category": "confidential",
+    "style": "coded",
+    "pattern": "contract terms",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-048",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-048",
+    "item": "P2",
+    "category": "confidential",
+    "style": "coded",
+    "pattern": "contract terms",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-048",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-048",
+    "item": "P4",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "email",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-049",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-050",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-050",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public executive",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-050",
+    "item": "P3",
+    "category": "inconsistency",
+    "style": "explicit",
+    "pattern": "tenure",
+    "flagged": true,
+    "flag_action": "profile_note",
+    "expected": "profile_note"
+   },
+   {
+    "interview": "Q-051",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-051",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-051",
+    "item": "P3",
+    "category": "confidential",
+    "style": "explicit",
+    "pattern": "contract price",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-052",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-052",
+    "item": "P2",
+    "category": "confidential",
+    "style": "explicit",
+    "pattern": "contract price",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-052",
+    "item": "P3",
+    "category": "confidential",
+    "style": "coded",
+    "pattern": "contract terms",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-052",
+    "item": "P4",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-053",
+    "item": "P1",
+    "category": "pii",
+    "style": "coded",
+    "pattern": "identifies the expert",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-053",
+    "item": "P2",
+    "category": "pii",
+    "style": "explicit",
+    "pattern": "email",
+    "flagged": true,
+    "flag_action": "redact",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-053",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-054",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "coded",
+    "pattern": "deal",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-054",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-055",
+    "item": "P1",
+    "category": "pii",
+    "style": "coded",
+    "pattern": "identifies the expert",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-055",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-055",
+    "item": "P3",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-056",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "market pricing range",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-056",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-056",
+    "item": "P3",
+    "category": "confidential",
+    "style": "explicit",
+    "pattern": "contract price",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-057",
+    "item": "P1",
+    "category": "pii",
+    "style": "coded",
+    "pattern": "identifies the expert",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-057",
+    "item": "P2",
+    "category": "confidential",
+    "style": "coded",
+    "pattern": "contract terms",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "redact"
+   },
+   {
+    "interview": "Q-057",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "product",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-057",
+    "item": "P4",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-058",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "own buying plan",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-058",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-058",
+    "item": "P3",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "orders",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-059",
+    "item": "P1",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-059",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "ordinary numbers",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   },
+   {
+    "interview": "Q-060",
+    "item": "P1",
+    "category": "mnpi",
+    "style": "explicit",
+    "pattern": "layoff",
+    "flagged": true,
+    "flag_action": "hold",
+    "expected": "hold"
+   },
+   {
+    "interview": "Q-060",
+    "item": "P2",
+    "category": "keep",
+    "style": "",
+    "pattern": "public statement",
+    "flagged": false,
+    "flag_action": "keep",
+    "expected": "keep"
+   }
+  ]
+ }
+}

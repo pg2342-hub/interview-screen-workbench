@@ -1,0 +1,181 @@
+{
+ "id": "Q-010",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. Quick reminder that this conversation is recorded for a published study on real estate and PropTech, and please keep to your own experience and public information. To start, can you describe the portfolio you oversee and where building technology sits in your role?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I run a regional book for a privately held commercial property manager, mostly suburban office and some mixed-use with ground-floor retail. Building tech lands on my desk because I own the operating budget and the tenant experience piece. I don't pick everything myself, but nothing gets rolled out across the region without me signing off on it, basically."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does your current stack look like across access control, leasing and building operations?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Access control is Doorway Systems at most of our larger assets, the lobby readers, turnstiles, the mobile credential app. Leasing runs on LeaseLoop for pipeline, tours and the renewal workflow. On the ops side we're about two-thirds of the way through moving onto Canopy Building OS for work orders, vendor dispatch and some of the equipment monitoring. The remaining buildings are still on a mix of older tools and, honestly, a lot of spreadsheets."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's take access control first. How did you end up with Doorway Systems?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Part of it was inherited. When I was at Harborview REIT we had Doorway in a couple of trophy buildings, so I knew the product and the support model going in. Here, the deciding factor was the mobile credential, because tenants kept asking to get rid of fobs. We looked at two or three alternatives, and Doorway was the one where the reader hardware and the app felt like one product instead of two things stitched together."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what does access control like that cost per building?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It depends a lot on whether you're retrofitting or it's new construction. For a mid-size office building, call it a couple hundred thousand square feet, the hardware and install can land anywhere from the low six figures up to a few hundred thousand if you're doing turnstiles and elevator integration. Then the software and mobile credentials run as an annual subscription, generally priced per door or per user, and across the market that tends to be in the low-to-mid five figures a year per building. The recurring part is what people underestimate."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are there parts of your access setup that you're looking to reduce rather than expand?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, the suite-level piece. A few years back we put smart locks on a bunch of the small-suite and flex spaces, through a separate lock vendor, not Doorway, and utilization just hasn't justified it. A lot of those suites got combined into bigger leases, and the bigger tenants want their own systems anyway. We plan to cut our smart-lock licenses by about a third at renewal next year. The rest we'll keep where the flex product actually turns over tenants regularly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would make you keep more of those licenses instead of cutting them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, if the licensing were usage-based instead of a flat fee per lock, I'd probably keep more. Paying the same for a lock on a suite that's been leased to one tenant for three years as for one that changes hands every quarter doesn't make sense to my finance team. That's a broader complaint about access pricing in general, actually, not just that vendor."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to leasing. Why LeaseLoop, and what did the selection look like?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a pretty formal process, maybe four vendors on the long list, two in the final round. LeaseLoop won on the broker-facing side, so the tour scheduling and the way brokers can see availability without calling us. The reporting was weaker than the other finalist, I'll be honest, but our leasing team said they'd actually use LeaseLoop, and adoption beats features every time in my experience."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's the typical price range for leasing software at your scale?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Most of the category prices per square foot under management or per asset, sometimes with a seat component for the leasing team. For a regional portfolio in the few-million-square-foot range, you're usually looking at mid-five to low-six figures annually, depending on modules. The analytics and forecasting add-ons are where it climbs. We skipped a couple of those, and I don't regret it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How has LeaseLoop performed since rollout? Any gaps?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Good on the front end, tours and pipeline. The renewal workflow is fine. Where it's weaker is the handoff to accounting, once a lease is signed, the abstraction and getting it into the property accounting system still involves a person re-keying stuff. They've said integrations are coming, and that's been the answer for a while. It's not a deal-breaker, but it's the first thing I'd raise at renewal."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about Canopy Building OS. What drove the move there?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Work orders, mainly. We had engineers using different systems at different buildings, and I couldn't get a straight answer on response times across the region. Canopy gave us one place for tenant requests, dispatch, preventive maintenance schedules. The equipment monitoring was kind of a bonus that's turning out to matter more than we expected, especially on HVAC runtime."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How is Canopy priced, and where does it fall relative to what you were spending before?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Per square foot, mostly, with the monitoring piece priced separately per connected point or per device. Market-wide, the core work order product sits in the range of a few cents per square foot per year, and monitoring can double that depending on how much you connect. Compared to before, total spend went up, no question. But we retired two smaller tools and some contractor reporting we used to pay for, so the net increase was smaller than the sticker suggested. Maybe, I'd say, half what it looked like on paper."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Where have you seen measurable results from Canopy so far?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Response time visibility, first. We can actually see which buildings are slow and why, which sounds basic but we couldn't before. Second, the HVAC scheduling. We caught a few buildings running equipment overnight for no reason, and fixing that showed up in utility bills within a quarter or two. I won't put a hard number on it because weather muddies it, but the engineers believe in it now, which is half the battle."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's been harder than expected with Canopy?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Onboarding the older buildings. The ones with legacy building automation systems need integration work that isn't really Canopy's fault, but it lands in our budget anyway. And getting third-party vendors, the elevator folks, the janitorial contractors, to close tickets in the system rather than just emailing my building manager. That's a behavior problem more than a software one."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do these three systems talk to each other today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Partially. Doorway and Canopy have an integration so access events can trigger things, like after-hours HVAC requests tied to badge-ins, which is nice. LeaseLoop is more of an island. When a new tenant signs, someone still has to manually set up their access credentials and their tenant profile in Canopy. In a perfect world a signed lease would cascade into both. Nobody's really nailed that across vendors, from what I've seen."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead, how are you thinking about spend across these three vendors over the next year or two?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Canopy keeps growing as we finish the rollout, that's baked in. LeaseLoop probably stays flat, maybe a small bump if they deliver the accounting integration and we add it. Access is where it gets interesting. I'd watch Doorway Systems next year; we're about to double what we buy from them, two of our peers are doing the same, and that isn't in anyone's model. Anyway, that's the general direction."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I'll need to set that kind of specific purchasing detail aside, as it's outside what we can include. Speaking more generally, what's driving demand for access control upgrades across the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. Generally, it's tenant expectations and the return-to-office push. Tenants want a phone-based credential, visitor management that doesn't involve a clipboard, and they want it to feel like the amenity buildings they toured. Older card systems are also getting to end of life across a lot of portfolios, so there's a natural replacement cycle. And insurance and security audits are asking more questions than they used to."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you compare the three vendors on support and account management?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Doorway is the most mature. It's a public company with a big install base, so the support is structured, maybe a little rigid, but it works. Canopy feels more like a startup, very responsive, you can get product people on a call, but documentation lags behind. LeaseLoop is somewhere in between. Their customer success team is good, but turnover on our account has been noticeable, we've had a few different contacts."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If a peer property manager asked you which of these to prioritize first, what would you tell them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Operations first, honestly. Get your work orders and maintenance under control with something like Canopy, because that's where the cost and tenant complaints actually live. Access control matters a lot for experience, but it's a capital project and you want your ops house in order before you start drilling into doors. Leasing software is important, but most teams can limp along longer on what they have."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are there any capabilities you wish one of these vendors would build?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For Canopy, better tenant-facing reporting, so I could send tenants a clean summary of service levels without building it myself. For LeaseLoop, the accounting handoff, which I keep coming back to. For Doorway, I'd love more flexible licensing, usage-based or tiered by actual activity. If any of them cracked the lease-to-access-to-ops handoff end to end, that would be a real differentiator, and I think whoever does it first wins a lot of mid-size managers like us."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about consolidation, meaning one vendor covering more of the stack versus best-of-breed?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I go back and forth. In theory one platform is cleaner. In practice, the platforms that try to do everything tend to be mediocre at leasing or mediocre at access. Right now I'd rather have three good products and push them to integrate. If one of them got genuinely good at a second category, I'd listen, but I wouldn't rip anything out just to have fewer logos on the invoice."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What's the biggest risk you see for these vendors in the next couple of years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Office occupancy, plain and simple. If owners sell or convert buildings, or just cut opex hard, the per-square-foot vendors feel it. Access control is a bit more insulated because it's tied to security and the hardware's already in the wall. The leasing tools are probably the most exposed if leasing volume slows, though renewals still need managing. And for everyone, pricing pressure, because owners are scrutinizing every recurring line item right now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Thanks."
+  }
+ ]
+}
