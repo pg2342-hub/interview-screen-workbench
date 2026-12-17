@@ -1,0 +1,141 @@
+{
+ "id": "Q-042",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; just confirming you're okay with this being recorded and published in anonymized form, and that we'll keep to your own experience and public information on storage, transformers and inverters."
+  },
+  {
+   "speaker": "expert",
+   "text": "Yep, that's fine. I'm a principal electrical engineer at a wind developer, so most of what I touch is interconnection and balance-of-plant design. We've been adding storage and some solar to existing wind sites, which is why I end up in the weeds on all three of those categories."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with what your team uses today. On the hybrid sites, what does the equipment stack look like for storage, transformers and inverters?"
+  },
+  {
+   "speaker": "expert",
+   "text": "So the core wind plants have their own collector systems, and the turbine converters come with the turbines, so that's not really our choice. Where we get to choose is the add-on: battery systems, usually two- to four-hour duration, the main power transformers at the substation, and inverters for the solar blocks we co-locate. On storage we've used Quillon Grid Storage on the more recent builds and a mix of integrators on older ones. Transformers, Ferrovane is one of a handful we qualify, and on inverters Brightgate has been on a couple of the solar additions."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you choose the storage vendor? What were the criteria that actually decided it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, bankability first, then the controls. Lenders want to see a supplier with a balance sheet and a warranty that'll still mean something in year twelve. After that it was the plant controller, because integrating storage into a wind plant's reactive power scheme is fiddly, and a lot of vendors' controls assume a standalone solar-plus-storage site. Quillon's team was, I'd say, more willing to work through our grid code studies with us than the others we looked at. Price mattered, but it was closer to the third or fourth item than people assume."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what are you seeing for installed storage pricing these days?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a four-hour utility-scale system, fully installed with the balance of system, the market has been landing somewhere in the low-to-mid hundreds of dollars per kilowatt-hour. Cells have come down a lot, so the battery enclosure itself is a smaller share than it was. Where the number creeps up is interconnection, the medium-voltage gear and, frankly, labor. Two-hour systems look cheaper per megawatt but more expensive per kilowatt-hour, which trips people up when they compare quotes."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you read Quillon's strategic direction from the outside? Does it line up with what developers like you need?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly, yeah. [[P1]] For us that's reassuring, because a vendor that's half-committed to the big projects tends to under-staff field service. The risk is they chase the giant standalone storage projects and the hybrid sites like ours become a sideshow. I'd want to see them keep investing in the controls side, not just the container count."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to transformers. What's the situation with lead times and pricing, and where does Ferrovane fit?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Transformers are the bottleneck, full stop. For large power transformers we're still seeing lead times of two to three years, sometimes worse for the higher voltage classes, and pricing has gone up something like fifty to eighty percent over a few years, depending on who you ask. Ferrovane's been solid on quality; their factory test results have been clean in our experience, and that matters because a failed transformer test can cost you a season. Where they lag a bit is capacity. They're private and not huge, so you have to get in line early. We've basically moved to reserving transformer slots before projects are fully permitted, which is a weird way to run a business but that's the market."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "When you negotiate with storage vendors more broadly, what terms do you focus on beyond headline price?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Performance guarantees, mainly, round-trip efficiency and capacity retention, and how augmentation gets handled when the system degrades. We also push on price protection pretty hard, because module pricing has been moving. [[P2]] Beyond that it's availability guarantees and liquidated damages if the system sits idle waiting for parts. Those availability terms end up mattering more than a few dollars per kilowatt-hour upfront, in my view."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On the solar side, how have the Brightgate inverters performed, and how do they compare with alternatives you've evaluated?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Pretty well. We use central inverters on the solar blocks, and Brightgate's units have had good uptime, maybe one nuisance-trip issue early on that turned out to be a firmware setting. Their grid support functions, the voltage ride-through and reactive power, were easier to tune than a couple of others we looked at. Versus string inverters, central still wins for us on these site sizes, mostly because of fewer points of failure and simpler maintenance logistics. Where Brightgate is weaker is spare parts depth in some regions, so we keep more spares on site than I'd like."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at the next twelve to twenty-four months, what are you planning to buy more of, and what are you cutting back on?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Storage is the growth item, no question. [[P3]] On the other side, we're pulling back on new solar co-location a bit, because the interconnection queues make it hard to justify unless there's existing headroom at the point of interconnection."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I'll need to leave that kind of detail out, so let's keep it at the market level. Across developers you talk to, where is storage spend heading over that period?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. Generally, wind developers are looking at storage as a way to firm output and capture price spreads, so the trend is toward adding it at existing sites where the interconnection capacity is already paid for. I'd say four-hour duration is becoming the default, and some folks are modeling longer durations but not buying them yet. Budgets are rising, but the constraint is really transformers and switchgear, not batteries. If you can't get the substation gear, the battery just sits in a laydown yard."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to compare the three covered vendors on service and support specifically, how would you rank them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "That's a tricky comparison because they're doing very different things. On responsiveness I'd put Quillon at the top. They have a proper field service organization, and remote monitoring that actually flags issues before we notice. Ferrovane is good but more transactional; once the transformer's energized, you see them mostly for warranty items, which, to be fair, is kind of how transformer vendors work. Brightgate is in the middle: the engineers are sharp, but escalation can be slow and the regional spare situation I mentioned is a real gap."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On technology trends, are grid-forming capabilities changing what you specify?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yes, and faster than I expected. Some system operators are starting to ask for grid-forming behavior or at least to want it studied, especially in weaker parts of the grid where wind penetration is high. So we're putting grid-forming readiness into our storage specs now, even if we don't turn it on day one. The inverter vendors and storage integrators are all claiming it, but the proof is in the studies and field tests, and honestly the modeling tools are lagging behind the hardware. We spend a lot of time on that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Does that shift your vendor preferences at all?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A little. It favors vendors who'll share detailed models and support the interconnection studies, because without that you can't get through the utility's review. That's been a point in Quillon's favor and, on the solar side, Brightgate has been decent there too. Vendors that treat their models as a black box are going to struggle. I think that's going to sort the market more than price does over the next few years."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about the risk of supply concentration, especially for transformers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It keeps me up at night, a bit. We try to keep at least two qualified suppliers per voltage class, so Ferrovane plus one or two others, but qualification itself takes time and testing. There's also a push toward standardizing our transformer specs across projects so a unit ordered for one site can be redirected to another if permitting slips. That flexibility is worth a lot, maybe more than squeezing a few percent off the price."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would change your outlook on any of these three vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For Quillon, if service quality slipped as they scale, that would worry me, because that's the main reason we like them. For Ferrovane, capacity expansion; if they announced a meaningful increase in factory output, they'd get more of our attention. For Brightgate, I'd want to see a stronger regional parts network and maybe a clearer roadmap on grid-forming firmware. None of those are deal-breakers today, but they're the things I'd watch."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: any advice for investors or operators trying to read this market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Look past the per-kilowatt-hour headlines. The projects that get built on time are the ones that locked in transformers and interconnection early, and had a storage partner who'd actually show up for the studies. I'd also watch the regulatory side on grid-forming requirements, because that'll quietly reshuffle who wins. And, I mean, don't underestimate labor; skilled electricians are as scarce as transformers in some regions."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and for keeping the discussion at the market level."
+  },
+  {
+   "speaker": "expert",
+   "text": "No problem, happy to help."
+  }
+ ]
+}

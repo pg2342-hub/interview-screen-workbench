@@ -1,0 +1,141 @@
+{
+ "id": "Q-030",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; this conversation is recorded for publication, so please keep to general and public information, and today we'll focus on inverters, transformers and storage on your solar builds."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, happy to. I'll keep it at the practitioner level, which is where I'm most useful anyway."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with the current setup. On a typical utility-scale project, what is your construction team installing today for inverters, transformers and storage?"
+  },
+  {
+   "speaker": "expert",
+   "text": "On the bigger sites it's mostly central inverter skids, and Brightgate Inverters is a big share of that right now. For medium-voltage pad-mounts and some of the step-up units we've used Ferrovane Transformers alongside a couple of other suppliers; we don't like being single-sourced on transformers, for reasons I'll probably get into. Storage is still the minority of our pipeline. Maybe a quarter of projects are paired, and Quillon Grid Storage is one of the systems we've built with."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did Brightgate end up with that share? Walk me through how the inverter decision actually got made."
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly it came down to the skid. They ship an integrated block with the inverter, the MV transformer and the switchgear already put together, so our crews set it, terminate it and move on. That saves real labor hours in the field, and labor is where schedules slip. Price was competitive but it wasn't the deciding factor. Actually, the deciding factor was commissioning support. Their field engineers showed up when they said they would, which, frankly, is not a given in this industry."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, where are central inverter solutions pricing right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Across the market, central inverters on utility-scale work land somewhere around three to six cents a watt AC, depending on whether you're buying the bare inverter or the full skid with the transformer included. String inverters for the smaller commercial jobs run higher per watt, call it six to ten cents, but you save on balance of system. The spread has narrowed over the last couple of years. I'd say the conversation now is less about the sticker price and more about warranty terms and how fast they'll swap a failed module."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk transformers. How have lead times and supply been for you, and where does Ferrovane fit?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Transformers have been the long pole in the tent for us, no question. Main power transformers for the substation, at the worst point we were seeing quotes industry-wide that stretched past two years, and even pad-mounts were well over a year. It's eased some, but it's still the first thing we order, sometimes before the project has even fully cleared interconnection. Ferrovane's been solid on the pad-mount side, and their quality has been consistent; their factory acceptance testing is thorough. Where they've been tighter is capacity on the bigger units, which, to be fair, is true of almost everyone."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And general pricing ranges for that equipment class?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a typical pad-mount in the two-to-four MVA range, the market's been somewhere in the high five figures to low six figures per unit, and that moves with copper and electrical steel prices. Main power transformers for the substation are a different animal entirely, seven figures and up depending on rating. Prices went up sharply during the shortage, and they've flattened but haven't really come back down. I don't expect them to, honestly, not with the demand from data centers and utilities all chasing the same factory slots."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to storage, how are you thinking about paired projects, and how has the storage market itself been behaving on the vendor side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Paired storage really depends on the offtaker and the market. Where there's a capacity value or a big evening price spread, it pencils out, and otherwise we build solar-only. On the vendor side it's been a buyer's market for a bit. [[P2]] For us as a buyer, that's meant more flexibility on delivery windows and a lot more willingness to talk about extended warranties and augmentation terms than we saw a couple of years ago."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead twelve to eighteen months, what are you planning to buy more of, or cut back on, particularly in storage?"
+  },
+  {
+   "speaker": "expert",
+   "text": "On storage specifically, our plans are kind of in flux right now. [[P1]] So I'd rather not go too far into how that reshapes the procurement roadmap on our side."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. I can't take that kind of detail here, so let's set it aside. On inverters and transformers, what changes are you planning to the buy plan?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Transformers, we're going to keep reserving manufacturing slots early, basically treating them as a long-lead commodity we buy ahead of need. We're also qualifying at least one more pad-mount supplier so we always have two options per region. On inverters I don't see a big shift. We'll keep Brightgate as the primary on central, and we'll probably run a competitive bid on the string side for the commercial work, because that segment's gotten crowded and pricing has gotten aggressive."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to compare the three covered vendors on the things that matter to a construction team, delivery reliability, field support and documentation, how would they stack up?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Different strengths, really. Brightgate is the best of the three on field support; when we've had a commissioning issue they've had somebody on site within a few days. Ferrovane is the most predictable on delivery once a slot's confirmed, and their documentation package, the test reports and the drawings, is clean, which our electrical inspectors appreciate. Quillon's integration documentation is good, but storage commissioning is just more complex, so there's more back and forth with the controls folks. That's not unique to them. Storage commissioning is still kind of the Wild West industry-wide."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What makes storage commissioning harder from your crews' standpoint?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's the controls layer. With solar, once the inverters are talking to the plant controller you're basically done. With storage you've got the battery management system, the power conversion system, the plant controller and the utility's requirements all having to agree, and sometimes the firmware on one side gets updated and something else breaks. We've learned to budget an extra few weeks for storage commissioning, and to get the integrator's controls engineer on the schedule early, not after mechanical completion."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What technical adoption trends are you seeing across the industry that will affect what you buy?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fifteen-hundred-volt DC is basically standard now on utility-scale; nobody's designing at a thousand volts anymore. The bigger one coming is grid-forming inverter capability. Utilities and grid operators are starting to ask for it, especially in places with weak grids, and that's going to influence inverter selection more than price in some regions. On transformers, there's more interest in alternative fluids, the natural ester types, for fire safety and environmental permitting. And on storage, longer durations, four hours is becoming the baseline where two hours used to be the default, at least in the markets we look at."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How ready are the covered vendors for grid-forming requirements?"
+  },
+  {
+   "speaker": "expert",
+   "text": "From what's been shown publicly, Brightgate has talked about grid-forming capability on their newer platforms, but I'd want to see it proven on a live interconnection before I'd bet a schedule on it. Storage is actually ahead of solar here because battery inverters can do grid-forming more naturally, so the storage vendors generally have a head start. It's honestly going to be a big differentiator over the next few years. If a vendor can show grid-forming performance that clears a utility study cleanly, that's worth more to us than a cent a watt."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's the biggest risk on the equipment side that keeps you up at night as a construction leader?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Transformers, still. If a main power transformer slips, the whole project slips, and you can't really accelerate around it; there's no second shift that fixes a factory delay. The second one is tariff and trade policy changing the cost basis mid-project, which hits modules and storage cells most but touches electrical equipment too. We try to lock pricing and delivery terms as early as we can and build in contingency, but there's only so much you can hedge."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you build that contingency into your budgets in practice?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We carry a specific line for equipment escalation, separate from general construction contingency, and it's bigger for anything with long lead times. Typically, and this varies by project, something in the mid single digits as a percentage of the equipment cost. We also try to keep schedule float around transformer delivery, so if it shows up a few weeks late we're not standing down crews. At my previous company we learned that one the hard way, so it's become a habit."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. If an investor asked you which of these three equipment categories is most likely to see pricing pressure in their favor over the next year or two, what would you say?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Storage, pretty clearly. There's a lot of manufacturing capacity and the cell costs have come down, so integrators are competing hard. Inverters are already pretty competitive, so I'd expect modest movement there at most. Transformers I'd bet stay tight. Demand from everywhere, utilities, data centers, renewables, is just outrunning new factory capacity, and that takes years to fix."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thank you, that's very helpful. That covers everything on our list for today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Thanks, good conversation. Happy to dig into the commissioning side more another time; that's where the real war stories are."
+  }
+ ]
+}

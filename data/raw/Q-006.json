@@ -1,0 +1,177 @@
+{
+ "id": "Q-006",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is recorded for a published study on energy engineering, so please keep to general experience and avoid any confidential company information. To start, could you describe what your grid engineering team is responsible for today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. My group owns distribution and substation engineering standards, interconnection studies for anything customer-sited or utility-owned, and the technical side of our storage program. So we write the specs, we evaluate equipment, and we sign off on what goes into the field. Procurement runs the commercial side, but they don't really move without us."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How has the amount of equipment your team oversees changed recently, especially monitored or connected assets?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's grown faster than headcount, I'll put it that way. Between distribution automation, metered storage sites, and inverter telemetry from interconnected solar, the monitored fleet basically ballooned. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. That doesn't sound huge on paper, but every one of those devices has firmware, settings files, and a communications path somebody has to manage, so the engineering workload scaled more than linearly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's take the three equipment categories in this study one at a time. Starting with battery storage, what does your program look like today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We've got a mix of substation-sited storage, mostly in the two to four hour duration range, and a handful of smaller feeder-level units for voltage support and deferring upgrades. Quillon Grid Storage is one of the integrators we've deployed, alongside a couple of others. Most of what we're putting in now is LFP chemistry in containerized enclosures, which is pretty much the industry default at this point."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you choose your storage vendors? What criteria carried the most weight?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, early on it was price per kilowatt-hour and not much else, and that was a mistake. Now the big ones are controls integration, meaning how cleanly the site controller talks to our SCADA and DERMS, plus thermal management, fire safety documentation, and augmentation planning. The augmentation piece matters a lot, because if a vendor can't show you a credible plan for holding capacity over fifteen or twenty years, the upfront price doesn't mean much."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what are installed costs for utility-scale storage looking like right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Market-wide, for a four-hour system at utility scale, I'd say you're seeing somewhere in the range of three hundred to four hundred fifty dollars per kilowatt-hour installed, depending on site, interconnection, and how much of the balance of plant the integrator is carrying. Smaller feeder-level projects come in higher per unit, sometimes well above that range, because you lose economies of scale. Cell prices came down, but EPC and interconnection costs ate a fair chunk of those savings."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you characterize Quillon Grid Storage compared with other integrators you've worked with?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Their controls stack is one of the better ones I've seen, it's pretty mature, and their commissioning teams know what a utility protection engineer actually needs to see. Where they've been less strong, and this is a market-wide thing, not just them, is lead time on larger orders when demand spikes. They're a public company, so there's more transparency on their roadmap than with some of the private integrators, which my team appreciates. I'd call them a solid tier-one choice, not necessarily the cheapest."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to transformers. What's the situation with grid transformers on your side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Transformers are the thing that keeps me up at night, if I'm being honest. Lead times for substation power transformers have been brutal across the industry, at one point you were hearing two, three years for larger units, and distribution transformers weren't much better for a while. It's improved some, but we still plan around long lead times as a given rather than an exception."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How have those supply constraints changed how you buy?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A few ways. We standardized our designs more aggressively, fewer unique ratings and impedances, so we can hold strategic spares and swap them more freely. We also moved toward longer-horizon blanket arrangements with manufacturers rather than buying project by project. And we qualified additional suppliers, which is where Ferrovane Transformers came into the picture for us on some of the medium power classes."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are typical price ranges for transformers in the current market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It varies enormously by size, so take this loosely. Pole-mounted and pad-mounted distribution units have gone up a lot over the past few years, in some cases close to double what people were paying before the crunch. Larger substation power transformers can run anywhere from a couple million dollars to well over five million depending on MVA rating and voltage class. The broader point is that price has kind of become secondary to delivery date for a lot of utilities."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Ferrovane Transformers compare with the larger established manufacturers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "They're smaller and private, so you don't get the same depth of public information, which means we did more of our own diligence, factory witness testing and so on. Quality on what we've seen has been good, the test reports have been clean. Their advantage has been responsiveness, they'll actually engage on design tweaks, whereas some of the bigger shops just say here's the catalog. The risk with any smaller manufacturer is capacity, so I wouldn't want to concentrate everything there."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you looking at any newer transformer features, like monitoring or alternative insulating fluids?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yes, both. Online dissolved gas analysis and bushing monitoring are pretty much standard on anything critical we buy now, because the cost of a failure with these lead times is just enormous. On fluids, natural ester is getting more attention, especially near sensitive sites, for fire and environmental reasons. It costs a bit more, but the risk reduction is worth it in the right locations."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Now solar inverters. How does your team interact with inverters, given much of the solar is customer-owned?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Right, so there are two buckets. For utility-owned or utility-contracted solar, we specify inverters directly. For customer-sited solar, we don't pick the hardware, but we set interconnection requirements, ride-through settings, volt-var, all the smart inverter functions, and we have to make sure what shows up in the field actually behaves the way the settings say. That second bucket has turned into a big chunk of work."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Where does Brightgate Inverters show up for you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We see them in both buckets, actually. On the utility-scale side, they've been one of the vendors on our qualified list for central and string configurations. On the customer side, a lot of installers in our territory use their equipment, so we interact with their firmware and settings profiles a lot. I'll say their documentation on grid-support functions is clearer than average, which makes my engineers' lives easier."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are inverter prices running in the market, roughly?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For utility-scale, inverter cost is a fairly small slice of the total project now, maybe in the range of three to six cents per watt for central or large string designs, depending on volume. Residential and small commercial is much higher per watt, especially with microinverters or hybrid inverters that handle batteries. Prices have been pretty stable lately, honestly, the more interesting change has been in capability rather than cost."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you compare Brightgate Inverters with other suppliers on technical performance?"
+  },
+  {
+   "speaker": "expert",
+   "text": "On grid-support functions and ride-through, they're competitive, I wouldn't say dramatically ahead or behind. Where I'd give them credit is firmware management, they've been reasonably good about pushing updates without breaking settings, which, believe me, not every vendor manages. The area I'd want to see more from, from them and from everybody really, is grid-forming capability at scale. That's where the industry is heading and it's still early."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about forward plans. Over the next two to three years, where do you expect to increase spending?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Storage is the biggest growth line, no question, both for capacity and for distribution deferral. Transformers will keep going up, but that's more replacement and load growth driven, data centers and electrification, than a discretionary choice. And then software, DERMS, settings management, cybersecurity for all these connected devices. That last one is less glamorous but it's where I'd put an extra dollar if I had one."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is there anything you expect to cut back or phase out?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're moving away from one-off custom designs wherever we can, both in transformers and storage enclosures. Some legacy distribution automation gear that can't support modern encryption is going to be retired. And, hmm, I'd say we're going to be pickier about pilot projects. We did a lot of small pilots early on, and some taught us a lot, but some were just expensive science experiments."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about grid-forming inverters and storage together, given your comment earlier?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's probably the most interesting technical question in my world right now. As inverter-based resources take a bigger share, you lose the natural inertia and fault current from rotating machines, so you need inverters that can actually set voltage and frequency instead of following them. Storage is the natural place to start, since it has headroom. We'd want any future storage procurement to at least be capable of grid-forming, even if we don't turn it on day one."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to rank the three covered vendors on overall strategic importance to a utility like yours, how would you order them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "That's tricky because they're not really substitutes. If I'm forced, transformers are the most critical constraint, so a reliable second-source like Ferrovane Transformers matters a lot strategically even at smaller volume. Quillon Grid Storage is next because storage is our fastest-growing asset class. Brightgate Inverters is important, but the inverter market has more alternatives, so switching risk is lower, which, to be fair, isn't a knock on their product."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Did anything from your earlier experience on the developer side shape how you evaluate these vendors now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Definitely. On the developer side at Solace Renewables, the incentive was to get projects energized and move on, so you cared a lot about upfront cost and schedule. On the utility side you own the asset for decades, so I've become much more focused on lifecycle cost, maintainability, and whether the vendor will still be around to support the equipment. That perspective shift changed how much weight I put on service and documentation."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What advice would you give investors or operators trying to understand this market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Watch lead times and manufacturing capacity more than headline pricing, especially in transformers. In storage, look at controls and long-term performance commitments, because the hardware is converging. And for inverters, the differentiator going forward is software and grid-forming, not cents per watt. That's probably where I'd focus."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thank you, that's very helpful. That concludes the interview."
+  }
+ ]
+}

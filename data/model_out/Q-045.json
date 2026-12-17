@@ -1,0 +1,177 @@
+{
+ "id": "Q-045",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is recorded for a published study on advanced manufacturing, and please don't share confidential information or personal details. To start, can you describe what your manufacturing footprint looks like today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. We make electric motors, mostly industrial and some traction motors, so the core of what we do is stamping, winding, machining housings and shafts, then assembly and test. We've got a mix of older brownfield plants and a couple of newer lines that were built with automation in mind from day one. The newer lines are honestly a different world, the older ones we're retrofitting piece by piece."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with the machining side. What are you running for CNC today, and how did you end up there?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's a mix, which is the polite way of saying it's a bit of a zoo. Kinsey Machine Tools is probably our largest single installed base for horizontal machining on housings, and then we have a long tail of other brands that came with acquisitions or were bought plant by plant years ago. When I came in, one of the first things I wanted was to standardize, because every extra control platform means extra spares, extra training, extra programmers who only know one thing."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What made Kinsey the one you standardized toward, rather than someone else?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly uptime and service. Kinsey's machines aren't the cheapest, but the spindle reliability on our housing work has been really good, and their field service shows up. That matters more than the sticker price when a line is down and you're losing, you know, a shift's worth of output. They're private, so they're a bit less flashy on the software side, but on the iron itself they're solid."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what does a machine in that class cost today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a horizontal machining center in the size range we use, you're generally looking at somewhere in the mid six figures to low seven figures once you add pallet systems, tooling and integration. The base machine is maybe half to two thirds of the real number. People forget the fixturing and the automation cell around it, and that's where budgets blow up. Lead times have come down from the worst of it, but they're still longer than I'd like, call it several months for anything configured."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to additive. How are you using industrial 3D printing, and where does Axiom Additive fit?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Additive for us is mostly tooling and fixtures, not production parts. We print end-of-arm tooling for robots, winding fixtures, inspection gauges, that sort of thing. Axiom Additive is our main platform for that, both the printers and their build-prep and fleet software. The software is actually the stickier part, more than the hardware, because once your engineers have libraries of fixture designs in there, moving is painful."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about the software cost for that kind of platform?"
+  },
+  {
+   "speaker": "expert",
+   "text": "So it's priced per seat, per month, which is pretty standard in this space now. We negotiated hard on it during the last renewal. [[P1]] For us the per-seat model works because we only need full seats for a fairly small group of applications engineers, everyone else just views."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I'll need to leave aside specific contract pricing with a named vendor. Speaking generally, what range do you see in the market for that kind of per-seat additive software?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. Broadly, industrial build-prep and fleet management software tends to run from the high tens to a few hundred dollars per seat per month depending on tier, and the enterprise tiers with simulation bundled in are at the top of that. A lot of buyers end up paying less than list, though, because there's real competition and most vendors would rather discount than lose the account. If you only need a viewer seat, some vendors basically give those away."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you choose Axiom originally, and did you evaluate alternatives?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We did a bake-off, three platforms, over about a quarter. Axiom won on material range and part repeatability, frankly. The fixtures we print need to hold tolerance after hundreds of cycles, and their polymer materials held up best in our testing. The runner-up was cheaper per printer but the software was clunky and, well, I didn't want my engineers fighting the tool every day."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are there any terms in how these deals are typically structured that buyers should watch for?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, the structure matters more than people think. Multi-year commitments get you better rates but lock you in, and you want price protection built in somewhere. In our case we pushed on that. [[P2]] More generally, I'd tell any buyer to watch the auto-renewal language and the material pricing, because consumables are where vendors quietly make their margin back."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Where do you see Axiom heading strategically, based on what they've said publicly?"
+  },
+  {
+   "speaker": "expert",
+   "text": "They've been pretty open about leaning into higher-value verticals. [[P3]] Which, honestly, makes me a little nervous as a motor guy, because aerospace isn't us. If their R&D dollars go toward certified aerospace materials and heavy qualification workflows, that's great for those customers, but I care about cheap, fast, durable fixtures. I'm watching whether the industrial tooling side keeps getting attention or starts to feel like an afterthought."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's turn to automation controls. What are you running on that side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Meridel Controls is our primary controls platform on the newer lines, PLCs, drives, HMI, and their plant-floor connectivity layer. On the older lines we've got a mix and we're migrating as equipment comes up for replacement. The connectivity piece has been the big story, because we went from basically islands of automation to actually pulling data off everything."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How big has that connectivity rollout been in practice?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It grew faster than we planned, to be honest. Once the plants saw the dashboards, everyone wanted their machines on it. [[P5]] That scale is what forced us to get serious about network architecture and cybersecurity, because a few hundred devices you can manage informally and a few thousand you really can't."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you compare Meridel against other controls options you've looked at?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I should be upfront about one thing before I answer that. [[P4]] So take my view with that in mind. What I'll say from the user side is that Meridel's hardware is reliable and their engineering tools are good, but licensing has gotten more complicated over the last few years, with more things moving to subscription. Competitors are sometimes cheaper on the hardware but the integrator ecosystem around Meridel is deeper, and that matters when you're staffing a rollout."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thinking about pricing for controls, how do costs typically break down in the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Hardware is still a meaningful chunk, controllers and drives, but software and licensing have crept up as a share of the total. For a typical line retrofit, I'd say controls hardware and software together might be ten to twenty percent of the project, and integration labor can be as much or more than the hardware. The subscription shift means the year-one number looks better but the five-year number can be higher, so you have to model it out. A lot of finance teams miss that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's on your buying plan over the next twelve to eighteen months?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Three main things. More machining capacity on housings and shafts, which probably means additional Kinsey cells, though we'll run a competitive quote because we always do. Continued controls migration on the brownfield lines, so more Meridel hardware and licenses. And on additive, probably a modest expansion of printers but not a big jump, it's more about getting better utilization out of what we have."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is there anything you're planning to cut or consolidate?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yes, the long tail. We have a handful of CNC brands where we've only got a few machines, and those are the first to go when they hit end of life. Same on controls, we're phasing out the odd legacy platforms that only one or two technicians know how to support. On the software side, we've got some overlapping analytics tools that came in through different plants, and I expect we'll cut at least one of those. It's not glamorous, but consolidation saves real money."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How are tariffs and supply chain shifts affecting those decisions?"
+  },
+  {
+   "speaker": "expert",
+   "text": "They're a factor, definitely. Imported machine tools have gotten more expensive in some categories, so domestic or regionally built options look better on total landed cost than they did a few years ago. We also care a lot more about spares availability now, after the shortages. A vendor that can get me a spindle or a drive in days rather than weeks gets real credit in our scoring."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Across the three covered vendors, where do you see the biggest risks for buyers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For Axiom, it's the strategic focus question I mentioned, plus consumables pricing over time. For Meridel, it's the licensing complexity and the slow creep toward subscription everything. For Kinsey, being private, I'd watch their software investment, because the machine side is strong but the digital layer, connectivity, monitoring, that's where customers increasingly want more, and they're a bit behind there."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And where do you see them doing best relative to peers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Kinsey on reliability and service, no question. Meridel on ecosystem and the fact that you can actually hire people who know their platform. Axiom on materials and repeatability for tooling applications. If I had to rank on overall satisfaction from my seat, I'd say Kinsey slightly ahead, then Axiom, then Meridel, but it's close, and a lot of that is just the licensing headaches."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think adoption of these technologies will trend across motor manufacturing more broadly?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I think additive for tooling becomes standard, basically table stakes, within a few years at any serious motor maker. Connectivity and controls modernization will keep going because the electrification demand isn't slowing much, and people need the throughput. Additive for actual production motor parts, I'm more skeptical, maybe some niche components, but the economics at volume just aren't there yet for most of what we make."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What advice would you give a peer making similar purchases right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Model total cost over five years, not the year-one quote, especially with subscriptions creeping into everything. Standardize ruthlessly, because the hidden cost of platform sprawl is enormous. And talk to the service people, not just the salespeople, before you sign. The relationship after installation is what you actually live with."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thank you, that's very helpful. That concludes the interview."
+  }
+ ]
+}

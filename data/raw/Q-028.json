@@ -1,0 +1,165 @@
+{
+ "id": "Q-028",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This interview is recorded for a Real Estate & PropTech study, so please keep to public and general information and skip confidential company details. Is that okay to start?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yep, that's fine. Happy to talk shop, I'll just keep it at the level I'd say at a conference."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with the stack. Across your office portfolio, what are you running today for access control, building operations and leasing?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Access control is mostly Doorway Systems, readers plus their cloud management layer, with a few legacy on-prem panels we haven't migrated yet. Building operations runs on Canopy Building OS, so HVAC scheduling, work orders, tenant requests, energy dashboards. Leasing workflow, meaning deal tracking, approvals and lease abstraction, is on LeaseLoop. It's not one integrated platform, it's three tools we've stitched together, which is pretty typical for office."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How much has that footprint grown? I'm trying to get a sense of the scale you're managing on the operations side."
+  },
+  {
+   "speaker": "expert",
+   "text": "It's grown faster than I expected, honestly, mostly because we kept adding sensors once the dashboards proved useful. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. A lot of that is occupancy and air quality sensors, not just access points. That growth is also what forced us to get serious about device management, because at that count you can't babysit things one building at a time."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "When you chose Canopy Building OS for operations, what was the decision process? Who was involved and what were the main criteria?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It was a committee, which sounds slow and was slow. Property management, engineering, IT security and finance all had a vote, and engineering basically had veto power because they're the ones living in it every day. The big criteria were open integrations with our existing building automation systems, a mobile app the chief engineers would actually use, and security posture, since we had to get it through a pretty strict vendor review. Canopy won mainly on integrations. The UI was fine, not the best we saw, but it talked to more of our older equipment without custom work."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What did the runner-up options look like, without naming any vendors outside the study?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The alternatives were split between big building automation incumbents with an analytics layer bolted on, and smaller startups with gorgeous interfaces and very thin integration libraries. The incumbents wanted you to standardize on their hardware, which wasn't realistic for a portfolio with buildings from five different decades. The startups, we worried about whether they'd be around in three years. Canopy sat in the middle, and that's sort of how it got the nod."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On pricing, can you give rough market ranges for building operations software like this? How is it typically structured?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Most of the market prices it per square foot per year, and for office I'd say you're seeing somewhere in the range of two to six cents a square foot for the core platform. Then the add-ons stack up, so energy analytics, tenant app, advanced work orders, those can push you toward eight or ten cents if you take everything. Implementation is usually a one-time fee, and for a mid-sized portfolio that's commonly low six figures, more if you've got a lot of legacy integration. The hardware sensors are separate, and that's where people get surprised."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And access control? What do the typical ranges look like for cloud-managed systems at the door level?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Cloud access control is usually a per-door, per-year software fee on top of hardware. Across the market, I'd say software lands somewhere around a hundred to three hundred dollars per door per year, depending on features like mobile credentials and visitor management. Hardware per door installed, readers, controllers, wiring, labor, can easily be fifteen hundred to four thousand dollars, and older buildings are at the high end because of the wiring. So the software is the smaller number but the recurring one, which is what finance cares about."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Doorway Systems compare with what else is out there, from your side as a customer?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Doorway's strong on the mobile credential experience. Tenants like it, and that matters in office because we're competing for tenants on amenities now. Where they've been weaker is the admin console for multi-site portfolios, it gets clunky when you're managing permissions across dozens of buildings. They've improved it, to be fair. I'd put them in the top tier for office, maybe not number one on enterprise admin features."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you see any shifts in Doorway's broader business that might affect office customers like you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A little, yeah. Their mix matters, because it shapes where they put engineering effort. As Doorway Systems said on its last earnings call, demand in multifamily access control has been soft for two quarters. My read is that could actually be good for office customers, since they may lean harder into commercial features to make up for it. But that's speculation on my part, I don't have any special insight there."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about LeaseLoop. What's it doing for you, and how do leasing teams feel about it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's mainly the deal pipeline and lease abstraction. Brokers and our leasing reps track prospects, proposals, approvals, and once a lease is signed, the key terms get abstracted into the system so asset management can see them. The leasing folks like the pipeline view a lot, the abstraction piece less so, it still needs a human to check everything. It's improved with their AI extraction, but I wouldn't trust it unreviewed on a complex office lease with a lot of riders."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How is leasing software typically priced in the office segment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's usually per user per month or a portfolio license tied to square footage under management. Per-user pricing in the market tends to run somewhere around a hundred to two hundred fifty dollars a month for full users, with cheaper view-only seats. Enterprise portfolio deals often convert that into a flat annual fee, and for a mid-sized office owner I'd guess that's anywhere from the high five figures into the low-to-mid six figures. Abstraction services, when they're human-assisted, are often priced per lease on top."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead, how is your technology budget trending? Is it growing, flat or under pressure?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Overall it's holding up better than people assume for office. Our quarter came in around 1,140 million and margin was a little under 38.5 percent, so whatever the analysts are modeling is going to look light. So there's room to keep investing, even if everyone's still careful."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I need to stop you there. I can't take that kind of detail, so let's move on. In general terms, which categories are you planning to expand or add over the next year or so?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, fair enough. The top priority is energy and emissions reporting, because tenants and investors keep asking for building-level data and the local emissions rules are getting stricter. Second is tenant experience, so tying access, room booking and service requests into one app instead of three. Third is probably more automation in work orders, things like predictive maintenance on major equipment, though I'm skeptical on how much of that is real versus demo-ware."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are there any purchases you're delaying or would advise others to time carefully?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, on the building ops sensor side I'd be careful right now. Hardware cycles in this space are moving fast and nobody wants to rip and replace two years later. The thing we call Bluebird internally replaces the whole current line by spring, so I'd hold off on buying the current version. In general, I'd say ask any vendor about their roadmap before committing to a large hardware order, and get some kind of trade-in or upgrade path in writing."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What about cuts? Is anything in the stack at risk?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly point solutions. We've got a couple of small tools for visitor management and conference room booking that overlap with what Doorway and Canopy can already do, so those are likely gone at renewal. We also have some legacy on-prem access panels that are expensive to maintain, so retiring those is as much a cut as a purchase. I don't see us dropping any of the three main platforms in the near term, switching costs are just too high."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How well do the three platforms integrate with each other today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Doorway and Canopy talk reasonably well. Access events can feed occupancy data in Canopy, which helps with HVAC scheduling, that's probably the single best integration we have. LeaseLoop is more of an island. We push lease data into our accounting and asset management tools through middleware, but there's no real link to the building operations side, and there should be, honestly. Knowing when a tenant's lease starts or expires should drive things like access provisioning automatically."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to rank the three vendors on overall value for an office owner, how would you put it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Canopy first on value, because the energy savings and labor efficiency are measurable and they roughly pay for the platform in most of our buildings. Doorway second, it's a must-have and tenants notice it, but the hardware cost makes the payback longer. LeaseLoop third, not because it's bad, it's good software, but the value is softer, it's speed and visibility rather than hard dollars. Ask me again in a year, and if their abstraction gets truly reliable, that ranking could flip."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you see adoption trending across office owners more broadly?"
+  },
+  {
+   "speaker": "expert",
+   "text": "From what I hear at industry events, the bigger owners have mostly adopted cloud access and some kind of building ops platform, so the growth now is in mid-sized and smaller owners. Those folks are more price-sensitive, so I'd expect vendors to push lighter, cheaper packages. Leasing software is pretty mature at the top end, so the action there is more about AI features than new logos. And consolidation, everyone wants fewer vendors, which favors the platforms that can do more than one thing."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What advice would you give an office owner starting this evaluation today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Start with integrations, not features. Map what you already have, especially building automation and accounting, and make vendors prove they connect to it in your actual buildings, not a demo environment. Involve the chief engineers early, because if they won't use it, nothing else matters. And negotiate renewal caps up front, since the per-door and per-square-foot pricing tends to creep once you're locked in."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thanks for your time today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure thing, good talking with you."
+  }
+ ]
+}

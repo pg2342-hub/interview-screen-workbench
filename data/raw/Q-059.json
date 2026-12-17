@@ -1,0 +1,173 @@
+{
+ "id": "Q-059",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is recorded for a published Energy Procurement study, and please keep everything to public or general information, with no confidential terms or personal details. To start, can you describe how your team handles electricity procurement today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. Procurement sits under me in finance, with a lot of input from facilities. We run a mix: a retail supply contract for most of our load, some index exposure layered in, and a software platform that handles bill audit, interval data and tracking our hedges. Hospitals are a weird load profile. We never turn off, and the backup generation side makes it more complicated than a typical commercial account."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Which of the covered vendors are in your stack right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "On supply, Voltera Energy Services has been our main retail supplier in the deregulated markets we operate in. We've also gotten quotes from Amberline Power the last two cycles, and they were competitive on one of them, so they're very much in the conversation. On software, we moved onto GridSense, which replaced a mix of spreadsheets and what our old broker gave us for reporting, and honestly that was overdue."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What pushed you to move onto a dedicated procurement platform?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Scale, mostly. We were adding facilities, clinics, imaging centers, a couple of ambulatory surgery sites, and the metering footprint just exploded. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. Once you're at that point, nobody on my team can reconcile interval data against invoices by hand, and the broker portal we had just wasn't built for it. We needed something that could flag a billing error at site 140 without someone going line by line."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you evaluate GridSense against alternatives?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a fairly formal process, three platforms on the short list including GridSense. The criteria were data ingestion, meaning can it pull utility and supplier bills cleanly; hedge and contract tracking; budget forecasting; and then sustainability reporting, which our board cares about more every year. GridSense won mainly on the forecasting module and on how fast they got our historical data loaded. One of the others had nicer dashboards, but, you know, pretty dashboards don't close the books."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what do platforms in that category cost for an organization your size?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a multi-site organization like ours, the category generally lands somewhere in the low-to-mid six figures annually, all in. A lot of vendors price per site or per meter, and you'll see something like a few hundred to maybe a thousand dollars per site per year depending on modules. Implementation is usually extra, and that can be anywhere from tens of thousands up to six figures if your data is messy. Ours was messy, I'll admit that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And how does that compare to what you were spending through a broker model before?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The broker model hides the cost, which is kind of the point of it from the broker's side. Typically they're compensated through an adder built into the supply rate, often in the range of a fraction of a cent to a couple of mils per kWh. For a big hospital load that adds up quickly. So when we did the math, owning the analytics and using a lighter advisory arrangement penciled out cheaper, or at least more transparent, which matters to my audit committee as much as the actual dollars."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's turn to supply. How do you structure the actual purchase of power?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We do layered hedging, which I brought over from my time in cold storage, where power was a huge share of operating cost. Rather than locking the full load on one date, we buy blocks over time, maybe sixty to eighty percent fixed going into a contract year, and leave the rest floating against index. Hospitals have less flexibility than cold storage did, though. At my old company we could pre-cool and shift load a bit. Here you're not shifting load in an ICU, so we lean more conservative."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do Voltera Energy Services and Amberline Power compare as suppliers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Voltera is strong on account service and structured products. They'll do block-and-index, they'll do custom shapes, and their billing has been reasonably clean, which matters when you've got hundreds of accounts. Amberline has the generation side behind them, so on some products, especially longer tenors, they can be sharper on price. Where Amberline has been a bit weaker for us is flexibility on the contract mechanics; they're more standardized. So it's kind of a trade-off between price on certain structures and how much tailoring you get."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you see the supply market's pricing environment right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's been more of a buyer's market lately, at least on the retail side. As Voltera Energy Services said on its last earnings call, demand in commercial power supply has been soft for two quarters. We've felt that in the quotes, honestly. Suppliers are more willing to sharpen their margin and be flexible on things like bandwidth tolerances, which for a hospital system with growing load is really valuable. I wouldn't assume it lasts, but we're trying to take advantage of it while it's there."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Does that soft demand change your timing on upcoming procurement?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A little. We're probably extending tenor on part of the portfolio, going out further than we normally would on some of the blocks, because the forward curve looks reasonable and the supplier appetite is there. The board is risk-averse, so we won't go all in, but extending a portion out to three or four years feels prudent. The software actually helps here because we can model the budget impact under different scenarios before we commit."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are you planning to buy more of over the next year or two?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Two areas. First, renewable content. We're looking at whether to do a virtual power purchase agreement or just buy unbundled certificates, and that's a big decision for a nonprofit-style healthcare culture even though we're privately held. Both Amberline and Voltera have pitched green products; Amberline's pitch leans on their own generation assets, which is appealing. Second, we'll probably expand the GridSense footprint into demand response and maybe carbon accounting modules."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is demand response realistic for a hospital system given the load constraints you mentioned?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Partially. You can't curtail clinical load, but there's office space, parking structures, some HVAC in non-clinical buildings, and then backup generators, which is where it gets interesting. Some programs will pay you to run on-site generation during peak events, though emissions rules complicate that. So we're looking at it, not counting on it. If it covers the cost of the software module and a bit more, I'll be happy."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are you planning to cut or consolidate?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're consolidating supplier relationships. Right now we've got a handful of smaller supplier contracts that came with facilities we absorbed, each on its own terms and renewal dates. That's a headache, both operationally and on the risk side. Over the next couple of cycles we want to bring that down to two, maybe three suppliers, and let them compete. We're also cutting a legacy bill-pay service, since GridSense handles most of that now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "When you consolidate, what criteria will decide who stays?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Price is obviously first, but close behind is credit terms and collateral requirements, which a lot of people overlook. Then billing accuracy and how well they integrate data with our platform; if a supplier's data feeds don't load cleanly into GridSense, that's a real cost to us. And then account service when something breaks, like a utility mismeasuring a meter at a remote clinic. Honestly, I'd pay a little more for a supplier that resolves disputes fast."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How well does GridSense integrate with the suppliers' data today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly well. Voltera's EDI feeds load cleanly; we had a couple of format hiccups early but nothing ongoing. For suppliers we only have a few accounts with, it's more manual, PDF bills getting parsed, and the accuracy there is maybe, I don't know, ninety-something percent, which means someone still checks exceptions. GridSense has been responsive about adding parsers, to be fair."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Where does GridSense fall short?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Forecasting for new facilities is weak, because there's no history, so it relies on benchmarks that don't always fit a hospital. Its reporting for the board needs a fair amount of reworking in Excel before it's presentable. And pricing creeps; every new module is an upsell conversation. None of those are dealbreakers, but if a competitor came in with similar data quality and a simpler pricing model, we'd listen."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about the build-versus-buy question on procurement software?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We considered building and dismissed it pretty fast. The hard part isn't the dashboards, it's maintaining hundreds of utility bill formats and tariff changes, and that's just not a core competency for a hospital finance team. Our IT group has enough on its plate with clinical systems and security. So buy, with the right to export our data cleanly if we ever switch."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How are your peers in healthcare approaching energy procurement more broadly?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's uneven. The larger systems are where we are or further along: platforms, layered hedging, some renewable commitments. Smaller hospitals still mostly rely on brokers and group purchasing arrangements, and they're less sophisticated about index exposure. What's changing is that energy has become a board-level line item since the price spikes a few years back, so CFOs are paying attention in a way they didn't before."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at the three covered vendors together, how would you summarize their positioning?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Voltera is the service-oriented retail supplier with flexible structures, good for complex multi-site customers. Amberline is the integrated player; generation behind them gives them price strength on longer deals and a credible renewable story, but they're less customizable. GridSense is the analytics layer that sits above both and lets someone like me actually compare them on apples-to-apples terms. If I had to pick the one with the most upside in our account over the next few years, probably Amberline, mostly because of the renewable piece."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: what's the biggest risk to your procurement plan over the next two years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Load growth outrunning our hedges, honestly. We keep adding facilities and electrification of things like kitchens and heating will push load up, and if we've locked volumes too tight, we end up buying the gap at spot when spot is ugly. The second risk is regulatory, capacity charges and transmission costs that sit outside the supply contract entirely. Those pass-throughs have been growing faster than energy prices themselves, and no supplier can really hedge them for you."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Good luck with the study."
+  }
+ ]
+}

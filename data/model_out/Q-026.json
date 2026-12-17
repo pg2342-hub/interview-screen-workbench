@@ -1,0 +1,157 @@
+{
+ "id": "Q-026",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. Just a reminder that this conversation is recorded for a published supply chain study, and please keep to public or general information rather than anything confidential. Can we start with what your fulfillment stack looks like today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. We're a beverage company, so think heavy, low-value-per-pound product moving mostly by full truckload to retail DCs, with a smaller but growing direct-to-consumer piece. On the transportation side we run Freightline Cloud as our TMS for basically all outbound and a good chunk of inbound. In the buildings it's mixed: Palisade WMS in our two newest owned distribution centers, and an older homegrown-plus-legacy setup in the rest that we're slowly migrating off."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And where do Tidewell Logistics and Novaro Robotics fit in, if at all?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Tidewell is one of our 3PL partners. They handle overflow during the summer peak, and they run a share of the direct-to-consumer and club-store kitting work, which our own buildings honestly weren't designed for. Novaro we're piloting, it's a small deployment of their autonomous mobile robots for case picking in one of the Palisade sites. So, not core yet, but it's on the table."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's go back to the TMS. How did you end up choosing Freightline Cloud?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It was a fairly classic evaluation, we had a short list of three, ran scripted demos, and then did a limited pilot on one lane cluster. What won it for Freightline was the carrier network and the tendering logic, they were just better at handling our volume swings without a planner babysitting every load. The other two were fine on paper, but one of them really struggled with multi-stop routes, which for us, delivering to grocery chains, is half the business. Implementation took longer than they said, which, I mean, that's every TMS project I've ever seen."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Without getting into your specific contract, what does a TMS like that typically cost for a shipper of your size?"
+  },
+  {
+   "speaker": "expert",
+   "text": "In general terms, for a mid-to-large shipper doing hundreds of loads a day, you're usually looking at low-to-mid six figures a year in subscription, depending on modules. Then implementation and integration can be another six figures one time, sometimes more if your ERP is messy. The newer pricing models are shifting toward per-shipment or per-load fees, which some people like because it scales down in a slow quarter. I'd say the market is maybe split half and half between flat subscription and transaction-based right now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is the ROI on the TMS showing up where you expected?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly, yeah. The big wins were in freight spend through better mode selection and load consolidation, and in planner productivity, we've been able to absorb volume growth without adding headcount on the transportation desk. Where it hasn't delivered as much is visibility, the real-time tracking still depends heavily on carrier data quality, and the smaller carriers are just not there. That's not really a Freightline problem, that's an industry problem, but it's where I'd want them to push harder."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to warehouse management. Why Palisade WMS for the newer sites, and how has it gone?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Palisade was strongest on configuration without custom code, which mattered because we didn't want to be stuck with a heavily modified system we couldn't upgrade. Their slotting and wave planning are good for pallet and case environments, which is our world. The rollout in the first building was rough for about six weeks, throughput dipped, we had some labor-management integration issues. The second site went much smoother because we'd learned our lessons, so I'd call it a solid choice overall but not a magic one."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do warehouse management systems in that category tend to run, in market terms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a cloud WMS at a single large DC, annual subscription is commonly in the low six figures per site, give or take, and it scales with users, volume, and which modules you turn on. Implementation per site can be comparable to a year of subscription, or more if you have a lot of automation to integrate. The hidden cost is really internal, the operations people you pull off the floor to do testing and training. People underestimate that all the time, I did the first time around, at my previous company."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you planning to expand Palisade to the remaining buildings?"
+  },
+  {
+   "speaker": "expert",
+   "text": "That's the plan, phased over the next couple of budget cycles. We're prioritizing the sites with the highest volume and the oldest systems first, because that's where the risk of a breakdown is highest. The one thing that could slow it down is whether we decide to consolidate a building or two, there's no point migrating a site you might close, so the network design work has to come first. But directionally, yes, Palisade becomes the standard."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about the Novaro Robotics pilot. What are you testing, and what have you seen so far?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're using their mobile robots to move cases from pick faces to the outbound staging area, so pickers aren't walking those long distances. Early data shows a meaningful productivity improvement per picker hour, I'd say somewhere in the range vendors typically promise, maybe a bit under. The harder part is the mixed traffic, beverages mean a lot of forklifts and pallet jacks, and the robots are cautious, which is good for safety but it causes some congestion at peak. We're tuning zones and travel paths now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do robotics deals like that generally get priced?"
+  },
+  {
+   "speaker": "expert",
+   "text": "There are really two models out there. One is a straight capital purchase, where a fleet for a single building can easily be seven figures once you include the software and integration. The other is robots-as-a-service, where you pay a monthly fee per robot, which in the market tends to land somewhere in the low thousands per unit per month, depending on the robot class and service level. We prefer the subscription approach for a pilot, because if it doesn't work we're not stuck with depreciating hardware."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would it take for you to scale the robotics program beyond the pilot?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, a clean payback inside of about two to three years, and proof that it works during our summer peak, not just in a quiet month. Beverages have a brutal seasonality curve, so a system that only works at average volume isn't worth much to us. The integration with Palisade also needs to be tighter, right now some of the task handoffs go through a middleware layer that adds latency. If those boxes get checked, I could see us expanding to a second building, but that's a later-year decision, not an immediate one."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to third-party logistics. How do you think about Tidewell Logistics versus running things in-house?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For us it's really about flexibility. Building our own capacity for a ten-week summer peak doesn't make sense financially, so a 3PL absorbs that swing. Tidewell's been reliable on the bulk overflow side, and they've gotten noticeably better on the smaller-order, e-commerce type work. [[P1]] That fits with what we've seen from them on the ground, they've added capacity and better systems for parcel and kitting, so for our direct-to-consumer growth they're well positioned."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do 3PL costs typically compare with in-house operations for your kind of product?"
+  },
+  {
+   "speaker": "expert",
+   "text": "In general, 3PLs bill on storage per pallet per month, handling per case or per pallet in and out, and then value-added services like kitting by the unit. For heavy beverage product, the per-unit handling is usually higher than doing it yourself at scale, maybe meaningfully higher, but you avoid the fixed cost of a building sitting half empty most of the year. So for base volume in-house wins, and for peak and specialty work the 3PL wins. Actually, I'd add that e-commerce work flips that math a bit, since the 3PLs often have better parcel rates than we could get alone."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead over the next year or two, where are you planning to increase or cut spending?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Increase: WMS rollout, and probably more 3PL spend for direct-to-consumer as that channel grows. Robotics depends entirely on the pilot results. Where we're trying to cut is in point solutions, we have a handful of small tools for dock scheduling, yard management, labor tracking, and the goal is to fold as much as possible into the TMS and WMS platforms we already pay for. Fewer vendors, fewer integrations, fewer things breaking at two in the morning."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is that vendor consolidation a broader trend you're seeing among peers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Very much so. When I talk to fulfillment leaders at other consumer goods companies, everyone has the same complaint about too many tools that don't talk to each other. The big platforms know this and they keep adding modules, yard management, dock scheduling, even basic analytics. The catch is that the bolt-on modules are often a version behind the specialists, so you trade some capability for simplicity. Most of us are making that trade anyway."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to compare the four vendors in the study on strengths and weaknesses, how would you sum it up?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Freightline Cloud: strong carrier network and tendering, weaker on visibility and their reporting could be more flexible. Palisade WMS: very configurable, good for case and pallet operations, but implementations need serious internal effort and their e-commerce piece-pick functionality is less mature. Novaro Robotics: promising technology and a flexible commercial model, but they're a smaller company so support coverage across multiple regions is something I'd want to watch. Tidewell Logistics: reliable, scaling up in e-commerce, though like any big 3PL your experience can vary a lot site to site."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Any concerns about vendor stability, especially with the private companies?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's something we always look at. With private vendors you get less visibility into their financials, so we lean on reference customers and how they're investing in the product. Palisade seems to have steady customer growth from what you can see publicly and through the peer network. With robotics generally, the whole sector went through a funding cooldown, so with any robotics vendor, not just Novaro, I'd want contract protections around service continuity and data access."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What advice would you give to an operator evaluating these categories right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Start with your network design and your volume curve, not the software demo. Get the peak scenario into every pilot, because average-day results will fool you. Budget more internal time than you think for implementation, probably double. And pick vendors whose roadmaps match where your business is going, for a lot of us that means e-commerce and smaller orders, which is exactly where everyone in this space is racing."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to do it, thanks for having me."
+  }
+ ]
+}

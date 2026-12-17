@@ -1,0 +1,133 @@
+{
+ "id": "Q-005",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is recorded for the Energy Procurement study, and please keep to public or general information and leave out anything confidential or personal. To start, can you give a quick picture of how your team buys power and gas today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. We run pulp and paper mills, so energy is one of our top three costs, right up there with fiber and labor. Facilities owns the procurement strategy, with finance and treasury involved on the hedging side. Today we buy retail electricity supply through a mix of fixed-price blocks and index exposure, and we run a procurement software platform for tracking, bidding and invoice validation. On-site we also have some cogeneration at a couple of mills, which changes the math quite a bit."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Which of the covered vendors are you working with right now, and in what role?"
+  },
+  {
+   "speaker": "expert",
+   "text": "GridSense is our software layer. We use it for load data aggregation, running RFPs and checking supplier invoices against contract terms. On the supply side, we've had Voltera Energy Services at several of our sites, and we've taken bids from Amberline Power the last couple of cycles. Amberline is interesting to us because they own generation, so the conversation is a bit different from a pure retailer."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing GridSense for the software side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly it started from pain. Before, we were doing a lot of this in spreadsheets and with a broker, and the visibility across sites was poor. We looked at three or four platforms, and GridSense won mainly on interval data handling and the invoice audit module. The invoice piece alone caught billing errors in the first year that, well, covered a good chunk of the subscription. The bidding tools were nice to have, but audit and data were the deciding factors."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Was the implementation smooth?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Not entirely. Getting meter data and historical bills loaded for every site took longer than the vendor said, maybe twice as long. The bigger hit was on the finance side, because the accrual and allocation logic changed. [[P2]] So my advice to anyone doing this is budget real time for the accounting workflow, not just the energy team's setup."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. On pricing, how do procurement software platforms like this typically get priced, in rough market terms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly it's per site or per meter, with tiers for modules. The invoice audit and the hedging or risk analytics are usually add-ons. [[P1]] For a multi-site industrial footprint, all in, you're typically somewhere in the low six figures a year, maybe higher if you take every module. Smaller commercial users with a handful of sites can be well under that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And how do you think about the value against that cost?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For us it pays back easily, but that's because our spend is so large. If you're spending hundreds of millions on energy across the enterprise, finding even a fraction of a percent in billing errors or better timing on a fixed-price block covers it. Where I'd be more skeptical is a company with light load. The software is the same, but the savings pool is tiny. I've told peers in smaller operations to start with an audit service before buying a full platform."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to supply. How do Voltera Energy Services and Amberline Power compare from where you sit?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Voltera is a strong retail operator. Good account management, flexible products, they'll do block-and-index structures without a lot of fuss. Their pricing is competitive but not always the lowest. Amberline, because they own generation, can sometimes be sharper on longer tenors, say three to five years, and they're more open to talking about things like dedicated renewable supply or structured deals tied to their fleet. The flip side is that Amberline can feel more like dealing with a generator, a bit more rigid on contract terms and credit."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is there anything in either company's public direction that's shaping how you think about them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, Voltera's been pretty open about it. [[P4]] That matches what we see in the bidding, they're hungry for big industrial load and they show up aggressively. Whether that lasts through a volatile market is another question, but right now it's helping buyers like us. Amberline's public messaging leans more toward their generation build-out, which tells me they'll keep pushing longer contracts."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does your manufacturing outlook feed into the energy strategy for next year?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's tied together pretty tightly, since our load moves with machine schedules. [[P3]] Anyway, the point is we plan energy around expected production levels and try not to overcommit on fixed blocks if demand might soften."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I can't take that kind of detail, so let's leave it there. Staying at a general level, how do you size fixed versus index exposure?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. In general we try to fix something like 60 to 80 percent of expected base load a year or so out, and then layer in more as we get closer. The index piece gives us room if a machine goes down or we take downtime for maintenance. It also lets us take advantage of soft periods. We've been burned before by locking too much in right before prices dropped, so we stagger it now, quarterly tranches usually."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Did your experience at Lakemoor Cold Storage shape that approach?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It did, actually. Cold storage is a very different load profile, flat and refrigeration-driven, so it was almost all fixed-price and the big lever was demand charges and peak management. Paper is lumpier and more process-driven, so the hedging needs are bigger. What carried over was the discipline on demand charges and capacity tags. A lot of industrial buyers fixate on the energy rate and ignore the capacity and transmission pieces, which can be a third of the bill or more."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are you planning to buy or expand over the next twelve to eighteen months?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Two things. First, we're looking at deeper analytics, specifically better forecasting of our own load so we can hedge more precisely. GridSense has a module for that and we're evaluating it, though we haven't decided. Second, there's growing pressure from customers on emissions, so some form of renewable supply is on the list. That could be a retail green product through Voltera or something more structured with Amberline. We're early, so I wouldn't read too much into either direction yet."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Anything you're planning to cut or consolidate?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Probably the broker relationship, at least partly. Once the software matured, the broker was mostly handling RFP logistics, which the platform now does. We'll likely keep some advisory support for market views, but scaled back. And we've trimmed a couple of overlapping utility bill payment services, since the platform handles most of that data now. It's not huge money, but it's cleaner."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you see the procurement software market evolving? Is GridSense well positioned?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I think it's consolidating. There are a lot of small players doing one piece, like bill audit or sustainability reporting, and buyers want one platform. GridSense is decent across the board, strongest in data and audit, weaker on the emissions reporting side, which is where a lot of demand is heading. If they close that gap they're in a good spot. If not, I could see larger buyers bolting on a separate sustainability tool, which annoys everybody."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. If an investor asked you which of these three vendors has the strongest position with industrial buyers, what would you say?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Hmm, depends on the time horizon. Near term, Voltera is winning a lot of industrial business on service and pricing, they're just very easy to work with. Longer term, Amberline's ownership of generation gives them an edge as buyers want longer, cleaner contracts. GridSense sits on a different layer, and they're sticky once installed, I mean, nobody wants to redo that migration. So I'd say all three have a real angle, just different ones."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Good luck with the study."
+  }
+ ]
+}

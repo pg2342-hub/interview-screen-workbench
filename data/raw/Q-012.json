@@ -1,0 +1,165 @@
+{
+ "id": "Q-012",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This is recorded for a published energy engineering study, so please keep to public, general information and skip anything confidential or personal. To start, what does your team cover today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I sit in the grid engineering group at our company, a mid-sized publicly traded utility. My team owns substation design standards, distribution equipment specs, and more and more the interconnection side for storage and solar. So transformers, battery systems and inverters all land on my desk at some point."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with transformers. What is your fleet mix like, and where does Ferrovane Transformers fit?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Ferrovane is one of our two main suppliers for substation power transformers, and they've picked up some pad-mount work too. The rest of the fleet is a mix of legacy units from vendors that either got acquired or stopped bidding. Honestly the bigger story the last few years hasn't been who we buy from. It's whether we can get anything at all inside a reasonable lead time."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How have lead times moved for you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For larger substation units we were quoted well over two years at the worst point, and some people in the industry saw worse. It's eased a bit, maybe back to the 18-to-24-month range for big units. Pad-mounts are better but still nothing like before. So we've changed behavior: we hold more strategic spares, and we standardized ratings so one spare covers more sites."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Did lead times drive your vendor selection, or was it more technical criteria?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Both, but if I'm honest, availability decided it. Technically, most of the qualified suppliers meet our spec, so you're comparing loss evaluations, factory test results and service support. Ferrovane gave us a firmer delivery window than others and they've hit it, mostly. One unit slipped a few months, which by current standards is basically on time."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Beyond the physical units, do you use any of Ferrovane's monitoring or analytics software?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yes, we do. They bundle an online monitoring platform for dissolved gas, bushing health, that sort of thing, and our asset management folks use the dashboards. It's priced per user seat, which is a little unusual for this space. We pay Ferrovane Transformers $63 per seat a month under a contract that runs through 2028, which is well under their list price. The engineering value is real, though; we caught a developing fault on one unit early last year because of it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thanks, I'll need to leave specific contract terms out of the record. Speaking more generally, what range do utilities typically see for transformer monitoring software?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. Broadly, I've seen it priced per monitored asset more than per user, and that tends to run somewhere in the low hundreds to maybe a thousand dollars per asset per year depending on sensors and analytics. Hardware retrofit for the sensors is the bigger cost, often tens of thousands per large unit installed. The software is almost a rounding error next to the transformer itself."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's move to storage. What are you running with Quillon Grid Storage?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We have a handful of utility-scale battery sites, mostly two-hour and four-hour systems used for peak shaving and some frequency response. Quillon supplied the majority of them. They provide the integrated container, the battery management system and the site controller, and we handle the interconnection and substation tie-in."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you choose Quillon over alternatives?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a competitive process, I think four bidders made the shortlist. Quillon wasn't the cheapest per kilowatt-hour, but their fire safety documentation and large-scale fire test data were the most complete, and that mattered a lot to our local fire authorities. Also, they're public, so we could look at their financials. Storage has had some vendors disappear, and a warranty is only as good as the company standing behind it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What price ranges are you seeing in the market for these systems?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Installed costs have come down a lot. For a four-hour utility-scale system, all-in, you're seeing figures in the rough range of a few hundred dollars per kilowatt-hour, depending on site, interconnection and how much balance of plant is included. Cell pricing fell faster than the rest, so now the soft costs, interconnection, permitting, the substation work, are a bigger share. Long-term service agreements add a meaningful annual cost on top, usually a small percentage of capex per year."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How has performance held up in operation?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Pretty well. Availability has been in the high nineties on most sites. We had some early nuisance trips on one site that turned out to be a controller setting, not the batteries. Degradation is tracking roughly on their curve, maybe slightly better, though it's early days to say for sure."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Now inverters. How does Brightgate Inverters fit into your operations?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Brightgate comes in two ways. We own a few solar sites ourselves, and Brightgate is our standard central inverter on the newer ones. Separately, a lot of the customer-side and third-party solar that interconnects to us uses Brightgate, so we deal with them on grid support settings even when we're not the buyer."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Did you switch to Brightgate from another supplier?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We did, on our own fleet. The prior vendor's support had gotten slow, and their firmware for the newer grid support functions, ride-through, volt-var, was lagging the standards. We repowered two older sites with Brightgate units and set them as the standard going forward. In my 11 years running this function here, I've never seen a vendor switch go this smoothly. Commissioning came in on schedule and the settings files ported over with very little rework."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What made the switch go well, in your view?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly their field engineering team. They sent people who actually knew the utility side, not just the solar developer side. And they'd already done compliance testing against the interconnection standards our region uses, so our protection engineers didn't have to reinvent anything. Small thing, but their documentation was written for engineers, not marketing."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How much of your work now involves monitoring connected devices across the grid edge?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A lot more than it used to. Between storage controllers, inverters, transformer monitors, reclosers and meters at key points, the device count has climbed fast. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. That growth is what's forcing us to rethink our communications architecture and cybersecurity tooling, because the old approach of handling each device type separately doesn't scale."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead, what do you plan to buy more of, and what might you cut?"
+  },
+  {
+   "speaker": "expert",
+   "text": "More storage, definitely, the public resource plans in our region all point that way. More transformer monitoring retrofits on the critical units. On the cut side, we're trying to consolidate software platforms; we've got too many vendor dashboards and we'd rather pull data into one system. So some standalone monitoring tools might go, depending on how well the vendors support open data exports."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do the three covered vendors compare on openness and integration?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Brightgate is the most open in my experience; standard protocols, well-documented. Quillon is decent but their site controller is a bit of a black box on some of the deeper battery data, which they treat as proprietary. Ferrovane is somewhere in between, they support the standard utility protocols but the analytics live in their platform. None of them are bad, it's more a matter of degree."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to rank them on overall supplier experience, how would that look?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Tough, because they sell very different things. On service and responsiveness I'd say Brightgate first, then Quillon, then Ferrovane, but Ferrovane's challenge is really the whole transformer market's capacity problem, not them specifically. On product risk, Quillon's offering carries the most inherent complexity just because batteries are batteries. Transformers are the most mature, and they're about as boring as you'd want."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What trends do you expect to shape these purchases over the next few years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Supply chain for transformers is the big one, and it's pushing utilities toward longer framework agreements and more spares. For storage, longer duration systems and tighter fire codes. For inverters, grid-forming capability is coming, and I think it'll be a requirement in more interconnection rules within a few years. Vendors that are ahead on grid-forming will have an edge."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Any final advice for operators or investors evaluating these vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Look past the headline price. For transformers, delivery certainty is worth real money. For storage, check the financial strength behind the warranty and the fire safety record. For inverters, ask about firmware support and standards compliance, because that's where the pain shows up five years in. And talk to the field engineers, not just sales."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and insights today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help, thanks."
+  }
+ ]
+}

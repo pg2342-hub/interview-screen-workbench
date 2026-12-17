@@ -1,0 +1,165 @@
+{
+ "id": "Q-021",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; just a reminder that this interview is recorded for the Advanced Manufacturing study, and we'll stay away from confidential or personal details, focusing on tools, buying decisions and how Axiom Additive, Meridel Controls and Kinsey Machine Tools compare."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sounds good. Happy to talk shop, I just won't get into anything that isn't mine to share."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "To start, can you give a picture of the production equipment your team buys for today? Roughly what falls under procurement versus engineering?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. We make electric motors, so the core of the floor is winding, stator and rotor assembly, plus a decent machining operation for housings, shafts and end bells. Procurement owns the commercial side of pretty much all capital equipment, meaning CNC, automation controls and the additive printers we use for fixtures and tooling. Engineering writes the spec and we run the sourcing, the negotiation and the lifecycle stuff like renewals and service contracts. It's a partnership, though honestly engineering usually has a favorite before we even get involved."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's take the machining side first. What's the installed base look like, and where does Kinsey Machine Tools fit?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Machining is mostly three-axis and some five-axis vertical machining centers, plus turning for shafts. Kinsey is a meaningful chunk of the five-axis fleet, maybe a third of it, and the rest is split across a couple of other builders. We like Kinsey on rigidity and their service response has been good, better than you'd expect from a private shop their size. Where they're weaker is the software layer, the connectivity and monitoring stuff, which kind of feels bolted on."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are you seeing on pricing for that class of machine in the market right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a mid-size five-axis machining center, you're generally looking at somewhere in the low-to-mid six figures, call it two hundred to five hundred thousand depending on envelope, spindle and automation. Add a pallet system or robot loading and you can push well past that. Three-axis verticals are a lot cheaper, under a hundred and fifty thousand for most of what we'd buy. Service contracts typically run a few percent of machine value per year, though that varies a lot with how much uptime guarantee you want."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing Kinsey for the five-axis work in the first place?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly it started on the engineering side, a couple of our manufacturing engineers had run them before and trusted them. When we did the formal evaluation we scored on total cost of ownership, cycle time on a couple of representative parts, and service coverage. Kinsey wasn't the cheapest up front, I think they were second or third on sticker, but they came out ahead on the cycle time trial and the service commitments. That's usually what wins it for us, the up-front price matters less than people assume."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to additive. How are you using industrial 3D printers today, and what's the commercial model?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Additive for us is almost entirely tooling, so jigs, fixtures, winding forms, some end-of-arm tooling for the robots. We're not printing production motor parts, well, not in any real volume. Most of the fleet is leased rather than owned, which was a deliberate choice a few years back when the tech was moving fast and we didn't want to be stuck with obsolete hardware. Axiom Additive is the bulk of that fleet."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you planning to change the size of that fleet?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, we've been looking at utilization pretty closely, and it's lower than we'd like on some of the machines. [[P1]] Part of that is we over-provisioned during a big ramp, and part is that a lot of the simpler fixtures can be done on cheaper polymer machines or just machined. So it's not a knock on the technology, it's right-sizing."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does the market pricing look like for leasing industrial printers in that tooling category?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's a wide band. For industrial polymer systems, monthly leases in the low thousands are pretty common, maybe one to four thousand a month depending on build volume and material. Metal systems are a different world, you're into five figures a month pretty easily once you include service. Materials are the hidden cost, though; consumables can rival the lease itself on a busy machine, so we model them together."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Axiom Additive stack up in your view against what else is out there?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Print quality and repeatability are strong, I don't have complaints there. Their materials pricing is where we push back the most, it's on the high side and they're fairly protective of their ecosystem. The software has gotten better, I'll say that, the build prep tools are much less painful than they were a couple of years ago. And strategically you can kind of see where they're putting their energy. [[P4]] That made sense to me given my background, since that's exactly the kind of work I saw in aerospace components, but for a motor maker it means we're probably not their priority customer."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Does that focus change how you think about them as a long-term supplier?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A little. It doesn't make me want to walk away, but it makes me less willing to lock in on long terms or deep material commitments. If their roadmap is aerospace, the features and qualified materials we care about, like heat-resistant fixture materials at a decent cost, might not come as fast. So we're keeping our options open and keeping a second polymer supplier warm."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's move to automation controls. How big a role does Meridel Controls play on your floor?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Pretty big. Meridel is our main controls platform across the assembly lines, so PLCs, a lot of the motion control, and the HMI layer on newer cells. Standardizing on one controls vendor was a big push, because when every line has a different platform your maintenance team has to know everything and spares get messy. Meridel's strength is the ecosystem and the integrator network; almost any integrator we talk to knows their stuff."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you considering any upgrades or new purchases on the controls side in the next year or so?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We've got a couple of line refreshes coming, so yes, we'll be buying a fair amount of controls hardware. The question is timing, because you don't want to standardize on something right before it turns over. [[P2]] Anyway, that's a general caution I'd give anyone, check the lifecycle status before you commit."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I'll have to leave that kind of detail out, so let's stay on the general picture. What do controls typically run for a line refresh like that?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. For a mid-complexity assembly cell, the controls hardware itself, PLC, I/O, drives, safety, HMI, is often in the tens of thousands, maybe thirty to a hundred thousand per cell. But the integration labor usually costs more than the hardware, sometimes two or three times as much. Software licensing has crept up too, a lot of vendors are moving engineering tools to subscriptions, which adds a recurring line nobody budgeted for five years ago."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Meridel compare on that shift to subscription software?"
+  },
+  {
+   "speaker": "expert",
+   "text": "They've gone that way like everyone, and it's been one of the more frustrating conversations, honestly. Per-seat engineering licenses that used to be perpetual are now annual, and the bundles don't always match how we actually use them. To be fair, the updates come more often and their diagnostics tools have improved. But we're watching total software spend closely, and it's something I'd flag for anyone modeling their costs."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Across the three vendors, where do you see the biggest gaps in connectivity and data, things like machine monitoring?"
+  },
+  {
+   "speaker": "expert",
+   "text": "This is where it gets interesting, because they're coming at it from different directions. Meridel has the strongest data story since controls sit at the center of everything, so pulling line data through their platform is the most natural. Kinsey's machine monitoring works but it's its own island, we end up bridging it in. Axiom has decent print job tracking but it's really about the printer, not the factory. What we actually want is all three feeding one view, and nobody does that cleanly yet, so we lean on our own integration layer."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is your setup fairly typical for a mid-size motor manufacturer, or are there things that make it unusual?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Some of it is typical, the heavy reliance on one controls vendor, leasing for additive, a mixed machine tool fleet, that's pretty common. The unusual part is that procurement is pretty centralized for our size. [[P3]] So I'd take anything I say about regional supplier dynamics with a grain of salt, but the vendor comparisons should hold up for most mid-size shops."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead a couple of years, where do you expect spend to grow and where to shrink?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Growth is mostly automation, controls and robotics for assembly, because labor availability is the constraint everywhere and motor volumes keep climbing with electrification. Machine tools stay steady, we replace on a cycle and add capacity when a new housing design needs it. Additive shrinks a bit in units but I think spend per machine might actually rise, since we'll keep fewer, more capable systems. And software and services keep growing as a share of everything, whether we like it or not."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If a peer were evaluating these three vendors today, what would you tell them to push on in negotiations?"
+  },
+  {
+   "speaker": "expert",
+   "text": "With Kinsey, push on service level commitments and spindle warranties, they have room there. With Axiom, materials and consumables pricing, and keep lease terms short until you know your utilization. With Meridel, it's the software bundle, make them map licenses to your actual users, and ask hard questions about product lifecycle before you standardize. And in general, get your integrators in the room early, because they'll tell you what the real costs are."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Anything we haven't covered that you think buyers in this space underestimate?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Spares and obsolescence, probably. People model the purchase and maybe the service contract, but a controls platform going end of life, or a printer model losing support, can force a spend you didn't plan for. Build that into your total cost of ownership from day one. That's the thing I'd hammer on."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thank you, this has been a great overview of how you're approaching all three areas."
+  },
+  {
+   "speaker": "expert",
+   "text": "Glad to help, thanks for having me."
+  }
+ ]
+}

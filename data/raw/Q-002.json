@@ -1,0 +1,165 @@
+{
+ "id": "Q-002",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is for a Supply Chain sector study and will be published, so please keep to your own views and public information, with no confidential company details or personal information. To start, can you describe the fulfillment setup your team runs today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. We run a mix of owned distribution centers and outsourced capacity. Our two big regional DCs handle most of the case and pallet volume going to retail and distributors. Direct-to-consumer and some of the seasonal overflow goes through a third-party logistics partner. On the software side we have a transportation management system, a warehouse management system in the owned buildings, and a small robotics pilot in one of the DCs."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Which vendors sit in those slots today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Freightline Cloud is our TMS, and has been for a while now. Palisade WMS runs both owned DCs. The robotics pilot is Novaro, goods-to-person in a section of one building. And Tidewell handles a chunk of the 3PL work, mostly the e-commerce and promo kitting stuff that our own buildings aren't set up for."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with transportation. How did you end up choosing Freightline Cloud?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly it came down to carrier connectivity and how quickly we could get rate shopping running. Beverage is heavy and low-value per pound, so freight is a huge line for us, and every point on cost per case matters. We looked at three or four options, and Freightline had the broadest carrier network out of the box plus decent load optimization for mixed pallets. The others were either more customizable but slower to stand up, or cheaper but thin on LTL integrations."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does a TMS like that typically cost for a shipper of your size, in rough market terms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "In the market, for a mid-to-large shipper, you're usually looking at somewhere in the mid six figures to low seven figures a year all-in, depending on modules and shipment volume. Some vendors price per load, some per user, and some do a percentage-of-freight-spend model, which I personally don't love. Implementation is extra, often another few hundred thousand if you've got a lot of EDI work. I'd say the visibility and analytics add-ons are where the price creeps up fastest."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Has your view of Freightline Cloud changed recently, given what's happening in the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A bit, yeah. They've been pushing hard to sell into parcel and DTC shippers, and some of that roadmap isn't that relevant to us. As Freightline Cloud said on its last earnings call, demand in e-commerce fulfillment has been soft for two quarters. So my read is they'll lean on their core freight customers a little more for growth, which could be good for us in terms of attention, or it could show up as pricing pressure at renewal. We'll see which way it breaks."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to the warehouse side, how has Palisade WMS worked out?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's solid for what we do, which is a lot of full-case and layer picking, lot tracking, and expiry management. Beverage has date codes on everything, so FEFO rotation isn't optional for us. Palisade handles that well. Where it struggles a little is labor management and slotting, so we've bolted on some reporting ourselves. The UI is, let's say, functional rather than pretty."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's the typical cost range for a WMS deployment like that?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a two-building deployment at our kind of volume, subscription tends to run in the low-to-mid six figures annually across the market. The real cost is implementation, which I'd say ends up being one to two times the first-year subscription once you count integration, testing and the go-live support. People always underestimate the cutover. When I was at my previous company we went live during peak season, and I would never do that again."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How is your fulfillment budget looking for next year, broadly speaking?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Tight, but not cut. Leadership wants us to show cost per case going down, so anything we buy has to have a clear payback. Between us, we closed the quarter at about 527 million in revenue with gross margin near 47.9 percent, and that doesn't go out until the earnings call. So the pressure is real, and I'm being asked to justify automation spend more carefully than I was a year ago."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I can't take that kind of detail, so let's set it aside. What payback window does your team generally need to see for automation projects?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Generally under three years, ideally closer to two. For software, it's more like eighteen months. Robotics is harder because the benefits are partly labor savings and partly resilience, and the resilience piece is tough to put a number on. Finance tends to discount it, which, fair enough."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Tell me about the Novaro Robotics pilot. What's it doing and how's it going?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's in a section where we handle smaller pack formats and variety packs, which are much more pick-intensive than our pallet flow. The robots bring totes to pickers, so people stop walking the aisles. Pick rates went up meaningfully, I'd say somewhere around a 2x improvement in that zone, though I'd want to see a full peak season before I commit to that number. The integration with Palisade took longer than promised, which is sort of the classic story."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do robotics systems like Novaro's cost in the market, and how are they usually priced?"
+  },
+  {
+   "speaker": "expert",
+   "text": "There are two models out there. Capital purchase, where a meaningful zone can run several million up front, and robots-as-a-service, where you pay per robot per month or sometimes per pick. RaaS pricing in the market tends to land in the low thousands per robot per month, depending on the hardware and service level. We went the subscription route for the pilot because it's easier to walk away from if it doesn't pan out. If we scale, we'd probably revisit buying."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What factors would push you toward expanding the robotics footprint?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly SKU growth. The more formats and pack sizes we carry, the more the pick-intensive zone grows relative to straight pallet flow. We're building a replacement line under the code name Kestrel, it hasn't been announced, and it ships in the spring. That kind of product change is exactly the scenario where the manual zones start creaking, so I'm planning capacity around more variety, not less. If the pilot numbers hold through peak, expanding the robotic zone is near the top of my list."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How about third-party logistics? How did Tidewell Logistics come into the picture?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We needed somebody for DTC and promotional kitting, which is a totally different motion than shipping pallets to a distributor. Our buildings just aren't built for each-picking and gift-box assembly at scale. Tidewell had network coverage that let us hit two-day ground to most of the country, and they were comfortable handling liquids, which not every 3PL is. Breakage and leak claims are a real thing in our world."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does 3PL pricing look like in your segment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's mostly activity-based. You pay storage per pallet per month, receiving per pallet or carton, pick and pack per order plus per additional unit, and then packaging materials. Kitting and special projects are usually hourly. All-in for DTC beverage, market rates per order can be several dollars before shipping, and heavier orders obviously cost more to ship. The thing to watch is accessorial charges, which can add up quietly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you see Tidewell's direction aligning with what you need going forward?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly, yes. Renata Ibarra, the CEO of Tidewell Logistics, said at a conference this fall that they're doubling down on e-commerce fulfillment. For us that's actually encouraging, since DTC is the piece we've given them, and I'd rather work with a partner that's investing in that capability than one that treats it as a side business. The only worry is whether a big push means they chase volume and service levels dip for mid-sized clients like us. So far I haven't seen that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at the next twelve to eighteen months, what are you planning to buy, expand or cut?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Buy-wise, probably a better slotting and labor management layer, either from Palisade if their roadmap gets there or from a point solution. Expand the robotics zone, pending the pilot. On TMS, we'll stay with Freightline but I want to drop a couple of visibility modules we're not really using, which should trim some spend. And with the 3PL, I'd like to consolidate more of our overflow into one partner rather than spreading it across smaller regional providers."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to compare the four covered vendors on strengths and weaknesses, how would you sum them up?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Freightline Cloud: strong carrier network and optimization, but pricing gets heavy with add-ons. Palisade WMS: reliable on lot and expiry control, weaker on labor tools and the interface feels dated. Novaro: genuinely impressive productivity gains, but integration timelines were optimistic, and you need good internal engineering support. Tidewell: good coverage and they understand fragile liquids, though you have to watch the accessorial line closely."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are there any adoption trends among your peers in beverage and food that buyers should know about?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The big one is that everybody's moving toward subscription models for automation, because nobody wants to sink capital into hardware that might be obsolete in five years. I'm also seeing more people split the network, keep the pallet business in-house and push DTC and kitting to 3PLs, which is basically what we did. And there's a lot more scrutiny on TMS spend, sort of a back-to-basics push where teams drop modules they bought during the boom years and never fully adopted."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What advice would you give a fulfillment leader evaluating these categories right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Pilot before you commit, and write the integration milestones into the pilot so you see the real timeline. Get references from companies with a product profile like yours, not just the logo the vendor is proudest of. And model the total cost, including implementation and accessorials, not just the headline subscription. Most of my regrets over the years were from skipping that last step."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Thanks for having me."
+  }
+ ]
+}

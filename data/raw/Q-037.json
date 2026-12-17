@@ -1,0 +1,173 @@
+{
+ "id": "Q-037",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation is for a study on enterprise applications, and I'll steer us away from anything confidential or personal, so please keep pricing to general market ranges. To start, could you describe your role and how enterprise software buying works at your organization?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I run IT procurement for a hospital system, so anything with a software license or a services contract that touches IT comes through my team at some point. We don't own the technical evaluation. Clinical informatics, infrastructure and finance each do their own scoring, and we run the commercial side and the vendor risk process. Honestly, half the job is making sure nobody signs a three-year deal because a demo looked nice."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Which of the vendors in this study do you use today, and for what?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Three of the four. Lumetric is our ERP, so finance, supply chain and HR are all on it. Tessaro runs our IT service management: the service desk, change management, and more and more of the asset side. Brightwell Data handles a good chunk of our integration work, mostly the non-clinical feeds. Corvane we evaluated for patient engagement and donor relations, but we didn't go with it, at least not yet."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with Tessaro, since ITSM seems to be growing for you. What's driving that?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly the size of the environment. We've done a few affiliations and opened a lot of ambulatory and outpatient locations, and every one of those adds endpoints, printers, badge readers, imaging workstations, all of it. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. That kind of growth breaks a service desk that was built around a handful of hospital campuses. We needed real asset discovery and a CMDB we could trust, not a spreadsheet somebody updates once a quarter."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing Tessaro for that?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a fairly formal RFP, three finalists. Tessaro wasn't the cheapest, but their discovery tooling worked out of the box against our network in a pilot, and that mattered more to infrastructure than a slicker portal. The other thing was their healthcare references. We actually talked to peer systems running them, and the feedback on support was consistently decent, which you can't say for everybody in that space. I'd call it a practical choice rather than a love story."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what does an enterprise ITSM platform cost for an organization of your size?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Across the market, enterprise tiers run something like $70 to $130 per fulfiller per month, depending on modules and how hard you negotiate. Then the asset and discovery pieces are often priced per node or per managed device, and that's where costs sneak up on you as the footprint grows. For a system our size you're easily into the low seven figures a year all-in once you add implementation partners. I'd tell anyone buying to model the device growth before signing, not after."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Any plans to expand or cut back on ITSM spend over the next year or two?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Expand, modestly. We want to bring HR case management and facilities requests into the same platform so people have one front door. That said, finance is pushing hard on consolidation, so if we add modules we'll probably retire a couple of point tools to offset it. There's an old on-prem ticketing system some departments still cling to, and that one's going away. Well, it's supposed to be going away. It's been going away for a while."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's turn to Lumetric. How has the ERP been for you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's solid on the core finance side: general ledger, AP, the close process. Supply chain is where it gets more mixed, because hospital supply chain is weird. You've got par levels, consignment inventory, implants with lot tracking, and the generic ERP model doesn't always map cleanly. We've done a fair amount of configuration and some add-ons to get there. HR and payroll are fine, though scheduling for clinical staff lives in a separate system, which is normal in healthcare."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does ERP pricing generally look in your segment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For cloud ERP in a mid-to-large health system, subscriptions in the market commonly land somewhere between $1.5 million and $5 million a year, depending on employee count and which modules you take. Implementation is the real number, though. Services on a full migration can run two to three times the first-year subscription, sometimes more if you underestimate data cleanup. Renewal uplifts are the thing to watch. Vendors in this category tend to push for annual escalators in the mid single digits, and you have to fight to cap them."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Would you consider moving off Lumetric?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Realistically, no, not in the next few years. Switching ERP in a hospital system is an enormous undertaking, and the business case almost never pencils out unless the incumbent is truly failing. What we'll do instead is negotiate harder at renewal and be pickier about which new modules we buy. Their analytics add-on, for instance, we passed on because we already have a reporting stack we're happy with."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Now Brightwell Data. Where does it fit in your integration landscape?"
+  },
+  {
+   "speaker": "expert",
+   "text": "So in healthcare you've got the clinical integration engine, which handles the HL7 traffic between the EHR, lab, pharmacy and so on. That's its own world and Brightwell isn't in it for us. Brightwell handles the enterprise side: moving data between the ERP, the ITSM platform, our data warehouse, and a bunch of SaaS tools. Think vendor master data, cost center hierarchies, asset records flowing into the CMDB. It's not glamorous, but if it breaks, the month-end close breaks."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Why Brightwell rather than building integrations in-house or using native connectors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We tried the native connector route first, and it got messy fast. Every vendor's connector handles errors differently, and nobody had a single view of what was failing. Brightwell gave us one place to monitor pipelines, and their pre-built connectors for both Lumetric and Tessaro were good enough that we didn't have to custom-build the core flows. Building in-house was never really on the table. We don't have the engineering bench for it, and I'd rather pay for a product than for key-person risk."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How is integration software typically priced in the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's all over the place, honestly, which is one of my frustrations with the category. You'll see consumption-based models tied to data volume or pipeline runs, and connector-based models where you pay per endpoint. For an organization like ours, annual spend in this category usually sits in the low-to-mid six figures. The consumption models make forecasting tricky. One badly designed job that loops can burn through your allotment, so we put governance around who can deploy pipelines."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you expect integration spend to grow?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yes, probably faster than anything else on this list. Every new SaaS tool someone buys creates another integration request. And there's a push to get cleaner operational data into the warehouse for analytics, so volume's going up. The plan is to grow with Brightwell, but we'll also revisit the pricing model at renewal, because consumption pricing plus volume growth is a combination that makes a CFO nervous."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "You mentioned evaluating Corvane but not buying. What happened there?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Corvane is a strong product. The platform is flexible, and the marketing automation side was impressive. The issue was fit and cost. Adapting a general-purpose CRM to patient relationships means a lot of configuration, plus you're dealing with protected health information, so the compliance review alone was a long process. When we added up the licenses, the implementation and the ongoing admin headcount, it was hard to justify against what we'd actually use in year one."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does CRM typically cost for that kind of use case?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Market rates for enterprise CRM seats tend to run roughly $150 to $300 per user per month at the higher tiers, and healthcare-specific configurations or industry editions often sit at the top of that band. But for patient engagement the per-seat number is a bit misleading, because a lot of the cost is in the platform features, the messaging volume and the integrations back to the EHR. The bigger driver for us was services, frankly. Every estimate we got for implementation was larger than the first three years of licenses combined."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is CRM back on the roadmap at some point?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Probably, in a narrower form. The foundation and donor relations team has a real need, and that's a cleaner use case without as much clinical data. If we revisit, I'd expect a smaller initial scope, maybe a few dozen seats, and expand only if adoption holds. Patient engagement at scale may end up coming from our EHR vendor's tools instead, since they're already integrated, even if they're less capable."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Stepping back, how would you compare these four vendors as partners, not just products?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Tessaro is the most responsive. Account team's engaged, escalations get handled. Lumetric is a big public company and it feels like one; good product, but you can tell you're one of many, and getting a straight answer on the roadmap takes effort. Brightwell is smaller and nimble, and they'll actually take feature requests seriously, though I do keep an eye on their scale, just as a matter of vendor risk. Corvane, from the evaluation, was polished and professional, but very much driving toward a large deal, which I get, that's their model."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does buying in healthcare compare to your previous experience in banking?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Banking was more mature on vendor risk management, I'll say that. The regulatory pressure there forced really disciplined third-party oversight. Healthcare has its own compliance weight with patient privacy, but budgets are tighter and margins are thinner, so the conversations are more about total cost. In banking, a vendor that reduced risk could win even at a premium. Here, if it doesn't help patient care or cut cost, it's a hard sell."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What trends are you watching across enterprise applications over the next couple of years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Two things mainly. First, AI add-ons. Every vendor is bundling some assistant or automation feature and trying to charge a premium tier for it. We're skeptical. We'll pilot where there's a clear labor saving, like ticket triage in ITSM, but we're not paying uplift across the board for features nobody's proven out. Second, consolidation pressure. Finance wants fewer vendors, and that tilts things toward platforms that cover more ground, even when a point solution is a bit better."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had one piece of advice for a peer buying in these categories, what would it be?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Negotiate the renewal terms on day one, not year three. Cap the escalators, get clarity on how growth gets priced, whether that's devices, data volume or seats, and make sure you can drop modules you stop using. Everyone focuses on the first-year price because that's what goes in the board deck. The real money is in years four through ten, and that's where vendors expect you not to be paying attention."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Good luck with the study."
+  }
+ ]
+}

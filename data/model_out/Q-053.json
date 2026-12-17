@@ -1,0 +1,137 @@
+{
+ "id": "Q-053",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This is recorded for a published energy procurement study, so please keep to your own experience and avoid nonpublic or personal details. To start, how is electricity bought at your company today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For us, power is the second or third biggest cost line after fiber, depending on the year, so it gets attention from the top. Our mills are big continuous loads: pulping, drying, the paper machines run basically around the clock. Right now we buy through a retail supplier on a mostly fixed-price structure with an index piece layered on top. We also run a procurement software platform to manage the data, the bills, and the RFP process."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Who owns that decision internally? Is it finance, operations, or a dedicated energy team?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It sits with finance, which surprises people, but at our scale it's a hedging decision more than an engineering one. Operations gives us load forecasts and maintenance outage schedules, and we take it from there. [[P1]] So I'll stay a bit vague on the org chart, but practically the call on structure and timing comes through my desk, with the CFO and audit committee signing off on anything multi-year."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. Which suppliers are you working with or have evaluated among Voltera Energy Services, GridSense, and Amberline Power?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Voltera is our retail supplier at most of our sites. GridSense is the software layer; we use it for interval data, bill validation, and running the bid events. Amberline we've evaluated seriously but haven't signed with, mostly around a longer-dated deal tied to their generation fleet. So one of each, more or less, which is actually kind of a useful vantage point for your study."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing Voltera for supply?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a competitive RFP, and price was close across the finalists, honestly within a rounding error on the energy component. Where Voltera separated was flexibility on volume bands. Paper mills swing, you take a machine down for a rebuild and your load drops twenty percent for a few weeks, and we didn't want to eat big swing charges every time. Their credit terms were also reasonable for a company with our balance sheet, which mattered more than I expected."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Can you give rough market ranges for what large industrial buyers pay in retail adders or margins above wholesale?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Market-wide, for a large industrial load, I'd say supplier margin plus risk premium on a fixed product lands somewhere in the two to six dollars per megawatt-hour range above the hedged wholesale cost, sometimes more if you want really loose volume tolerances. Block-and-index structures come in cheaper on the margin, maybe one to three dollars, because you're taking more of the risk yourself. Broker fees, if you use one, typically run one to three mils per kilowatt-hour, though at our volume we push to the low end or skip the broker entirely. Those are general ranges, not what we specifically pay anyone."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And on the software side, what does a platform like GridSense cost for a company of your profile?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For mid-market industrials, the subscription tools I've seen go from roughly forty thousand a year on the low end to well over a hundred thousand once you add multi-site analytics and sustainability reporting modules. Some vendors price per meter or per site, some per load, and some take a success fee on the RFP savings, which I don't love. We pushed for a flat subscription because I didn't want the vendor's incentive tied to churning our supplier. Implementation is usually a one-time charge on top, maybe a quarter to half of first-year fees."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did your previous role at a data center operator shape how you think about this software?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A lot, actually. Data centers are obsessive about metering, every rack, every chiller, so I came in expecting that level of visibility and was a bit shocked at how manual things were on the mill side. At my previous company the device count exploded as we added edge locations. [[P3]] At that kind of scale, spreadsheets just break, and that's where I first saw what a proper procurement and data platform could do. When I came over, I basically wanted to bring that discipline with me, even though a mill has far fewer sites."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What has GridSense actually delivered for you so far?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The biggest win is bill validation, which is boring but real. We caught demand charge errors and a few misapplied tariff classes that, across the portfolio, paid for the subscription in the first year. The RFP module is also solid, it standardizes the bid sheets so we're comparing apples to apples, which used to take an analyst weeks. Forecasting is weaker, frankly; it's fine for steady loads but doesn't really understand mill downtime patterns unless you feed it a lot of manual input."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How confident are you in those savings figures? Did you validate them independently?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fairly confident. We didn't just take the vendor's dashboard number, we had internal audit pull a sample of the corrected invoices and tie them to the credits we actually received from the utilities. [[P2]] The point is the number held up under a pretty skeptical review, which is not always the case with vendor-reported savings."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thanks, I can't take that kind of detail, so let's leave it there. Turning to Amberline Power, what was the case for a longer-dated deal with a generator-backed supplier?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The logic is that a supplier with its own generation can offer longer tenors, five to ten years, at a price that's less exposed to the forward curve's risk premium. For a capital-intensive business like ours, locking a chunk of load that long is attractive because it makes mill economics more predictable for planning. Amberline also had a credible story on lower-carbon supply, which matters to some of our packaging customers. Where it stalled was mostly on our side, around how much load we were willing to commit given we were, sorry, are still evaluating the long-term footprint of a couple of older machines."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you compare Voltera and Amberline on the things that matter most to you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "On service and flexibility, Voltera is better for a load like ours; they're used to industrial swings and their account team actually picks up the phone. On long-term price certainty and the sustainability angle, Amberline has the edge because of the generation backing. Credit requirements were tighter with Amberline for longer tenors, which is logical but it's a cost. If I had to simplify: Voltera for the flexible core, Amberline potentially for a baseload slice, and that's roughly how we're thinking about it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "So a blended portfolio. What are you planning to buy or change over the next twelve to eighteen months?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Directionally, we'd like to move from mostly fixed to a layered hedging approach, where we buy blocks in tranches over time rather than doing one big fixed deal at renewal. That reduces the risk of timing the market badly on a single day. We'll probably expand the software to include a hedging and position-tracking module, which is maybe a twenty to forty percent bump on the subscription in typical market pricing. And we're keeping the longer-dated generator-backed option on the table for a portion of baseload."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is anything getting cut?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Consultants, mostly. We used to pay outside advisors for market views and RFP support, and between the software and building some internal capability, a lot of that is redundant. I'd also guess we stop paying for a separate sustainability reporting tool if the procurement platform's reporting matures, it's close but not quite there. Nothing dramatic, just consolidation."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are peers in heavy industry doing? Do you see similar trends?"
+  },
+  {
+   "speaker": "expert",
+   "text": "From industry conversations, yes, layered hedging is clearly the trend after the price volatility of the last few years. Nobody wants to be the CFO who locked a three-year fixed deal at the peak. There's also more interest in on-site generation and demand response, mills especially since we have biomass and steam on site anyway. The software adoption is uneven though; a lot of mid-sized industrials still run this on spreadsheets and a broker relationship."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would make you switch away from your current supplier or software vendor?"
+  },
+  {
+   "speaker": "expert",
+   "text": "On supply, a meaningful deterioration in service or swing charges that start biting would do it, price alone probably not since the market is so competitive. On software, if forecasting doesn't improve or if a competitor offered real hedging analytics integrated with bill data at a similar cost, I'd look. Switching costs on software are mostly the data migration and retraining, so it's not trivial but not prohibitive. I'd say we're sticky but not locked in."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: what advice would you give an investor evaluating these three companies?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Look at how well each handles volatile, complex industrial loads, because that's where buyers feel pain and where retention is earned. For the software side, bill validation is table stakes; the differentiator is going to be forecasting and hedging analytics. For generation-backed suppliers, the long-tenor demand is real but buyers' credit and footprint uncertainty slow deals down, so pipeline conversion can lag. That's my read, anyway, from the buying side."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time."
+  }
+ ]
+}

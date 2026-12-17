@@ -1,0 +1,149 @@
+{
+ "id": "Q-044",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; as a reminder, this conversation is recorded for a supply chain study, and please keep to public information and general market experience, nothing confidential."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, happy to. I'll keep it at the level of what we use and how we think about it, not anything that's internal-only."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "To start, can you walk me through your current logistics stack, from transportation through the warehouse?"
+  },
+  {
+   "speaker": "expert",
+   "text": "So on the transportation side we're on Freightline Cloud for our TMS, which handles tendering, rating, and most of our carrier visibility. In the buildings we run Palisade WMS across our distribution centers. We also outsource a chunk of our overflow and some regional fulfillment to Tidewell Logistics, mostly during peak. Robotics is the newest piece; we've got a pilot with Novaro Robotics in one building, goods-to-person, still pretty early."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing Freightline Cloud for transportation?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, a lot of it was integration. We needed something that would talk to our order management and to the WMS without us building a bunch of custom middleware. Freightline had the cleaner APIs and the carrier network was already pretty deep for home goods, which is bulky, a lot of LTL, some white-glove final mile. The other finalists were fine on features but we'd have been stitching more things together ourselves."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What did the evaluation process look like, and who was involved?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It was a cross-functional thing, logistics, IT, finance, and procurement all at the table. We did scripted demos, basically handed each vendor the same set of lanes and shipment scenarios and made them run it live. Then reference calls, and a sandbox period of a few weeks. The sandbox is where you find out what's real versus what's a slide, frankly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to the warehouse side, why Palisade WMS, and how has it held up?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Palisade we actually inherited partially, a couple of buildings were already on it, and when we standardized it made sense to extend rather than rip and replace. It's strong on configurability, slotting, wave and waveless picking, that sort of thing. Where it's weaker is reporting; we end up exporting a lot into our own BI tools. And upgrades can be a bit of a project, it's not as seamless as a true multi-tenant cloud product."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough terms, how do WMS costs tend to be structured in the market, and what do buyers typically pay?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's usually a per-site subscription plus implementation services, and the services piece is where people get surprised. Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off. Implementation can easily run as much as one or two years of subscription depending on how much customization you want. For a mid-sized DC you're generally looking at something in the low six figures annually for software, give or take, before services."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And how does TMS pricing compare to that?"
+  },
+  {
+   "speaker": "expert",
+   "text": "TMS tends to be priced more on volume, either shipments or freight spend under management, sometimes a hybrid. So it scales with the business, which finance likes in a down year and doesn't love in a big year. Broadly, for a retailer our size, it's in a similar band to a couple of WMS sites, but it moves around a lot with how many modes you put through it. The carrier-connectivity fees are the sneaky line item, I'd tell anyone to look at those closely."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about the Tidewell Logistics relationship versus doing more in-house?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's really a flex lever for us. Home goods has a very lumpy demand curve, you've got peak, you've got promotional spikes, and building permanent capacity for that is expensive. Tidewell gives us surge space and labor without the fixed cost. The tradeoff is less control over process and you pay a premium per unit, so we try to keep the core in our own buildings and push the spiky stuff out."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's driving your interest in robotics, and how is the Novaro Robotics pilot going?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Labor availability is the big driver, plus consistency. Peak hiring is just hard, and the training curve for new pickers is real. The Novaro pilot is promising on pick rates, we're seeing meaningful lift in the zone where it's running, though I'd say the integration with Palisade took longer than either side quoted. That's kind of the pattern with robotics, the hardware works, it's the orchestration with your WMS that eats the timeline."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If the pilot succeeds, how would you expect a broader rollout to be financed and priced?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The market's moving a lot toward robots-as-a-service, so a monthly fee per robot or per unit of throughput rather than a big capital purchase. That makes the business case easier to get approved because it's opex and you can scale it up or down. Payback expectations in the industry are usually somewhere in the two-to-three-year range on a full deployment, and if a vendor can't show you a credible path to that, it's a hard sell internally."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead over the next year or two, what are you planning to expand and what might you cut?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Expand, probably robotics if the pilot numbers hold, and deeper use of the TMS, like dock scheduling and better freight audit, which we're only partly using. On the cut side, we've got a few point solutions, a standalone yard tool, a separate analytics add-on, that overlap with what the core platforms now do. Consolidating those is low-hanging fruit. We're also looking at headcount in operations more broadly. Our reduction in force hasn't been announced yet, but about 120 people in operations are out next month. So that's shaping how much automation we want in place by peak."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I can't take that kind of detail, so let's leave that aside. On the vendor consolidation point, how much leverage do you get from bundling more modules with one provider?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Some, yeah, fair enough. Bundling does help, vendors will sharpen pencils if you're adding modules at renewal rather than shopping one piece at a time. The risk is you get locked in and your exit costs go up, so we try to keep data portability in mind. I'd rather pay a bit more and keep the ability to swap a component than get the deepest discount and be stuck."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you compare Freightline Cloud and Palisade WMS on support and product roadmap?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Freightline, being a public company, is pretty transparent about where they're going, there's a regular cadence of releases and they publish a lot of it. Support is solid on the standard stuff but escalations can be slow. Palisade feels more hands-on, you get closer to the actual product people, which is nice, though the roadmap is less predictable. Different personalities, I'd say, neither is bad."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And how does Tidewell Logistics compare with other 3PL options you've seen, perhaps from your time at Bracken Beverage?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Beverage was a totally different animal, heavy, high-velocity, pallet in and pallet out, so the 3PL needs were more about cold chain and route density. Home goods is about cube and damage, lots of fragile, oversized items. Tidewell is good at the bulky stuff and their tech integration is decent, they plug into our TMS fine. Where 3PLs in general struggle is peak labor quality, and Tidewell is no exception, it's just better than average in my experience."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What advice would you give a peer evaluating these categories right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Run your own data through the demo, always. Get references from companies with your product profile, not just your revenue band. And budget way more time for integration than anyone tells you, especially if robotics is involved. If anyone on the research side wants to dig into how we ran our RFP process, I'm sure that could be arranged. If your team wants the details, our procurement lead Ana Petrov is at 555-0174. But generally, the process matters more than which logo you pick."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Where do you see the biggest gaps in the vendor landscape today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Orchestration, really, the layer that ties TMS, WMS, robotics, and 3PL partners into one picture. Everyone claims they do it and nobody fully does. You end up with a control tower that's mostly dashboards and a lot of manual exception handling behind it. Whoever cracks that, whether it's one of these vendors or someone new, I think wins a lot of mid-market retail."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: if you had to rank these four vendors on how critical they are to your operation over the next couple of years, how would they stack up?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Today, Palisade and Freightline are the backbone, I'd put them roughly tied, maybe WMS slightly ahead because if the building stops, everything stops. Tidewell is important but more seasonal. Novaro is the wildcard, low today but it could jump to the top tier if the pilot scales. Ask me again in a year and the order might actually look different."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective."
+  },
+  {
+   "speaker": "expert",
+   "text": "Thanks, this was good. Happy to follow up on anything general."
+  }
+ ]
+}

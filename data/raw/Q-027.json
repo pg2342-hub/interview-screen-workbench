@@ -1,0 +1,137 @@
+{
+ "id": "Q-027",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This interview is recorded for a published sector study on advanced manufacturing, so please keep to public information and general market ranges, and skip anything confidential or personal. To start, can you describe your role and what your quality team oversees?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I'm Director of Quality at an aerospace components supplier, mostly machined structural parts, brackets, housings, and some additive tooling that supports production. My team owns inspection, first article work, traceability, and the quality side of any new equipment we bring onto the floor. So when we buy a machine, I'm usually the person asking how we're going to prove the parts are right, not just how fast it runs."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does your production and inspection setup look like today across CNC, additive, and controls?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The backbone is five-axis CNC, and a good chunk of that fleet is Kinsey Machine Tools, plus a couple of older brands we're slowly retiring. On additive, we run Axiom Additive polymer printers for jigs, fixtures, and drill guides, and one metal system that's mostly in qualification. Cell controls and a lot of the data collection sit on Meridel Controls hardware, which feeds our inspection records. It's not a perfectly unified stack, honestly, it grew up machine by machine."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing Kinsey for the CNC side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly repeatability and service. When I came over from Vantor Motors I was used to automotive volumes, where you tolerate a bit of drift because you're checking statistically on huge runs. In aerospace you're running small lots with tight tolerances, so thermal stability and how well the machine holds position after a warm-up matter a lot more. Kinsey's machines held up in our capability studies, and their field techs actually show up, which, as a private company, they seem to treat as a selling point."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are you seeing for pricing on five-axis machines in that class?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a mid-size five-axis machining center configured for aerospace work, you're generally in the four hundred thousand to around a million dollar range, depending on spindle, pallet changers, probing, all that. Probing and in-process measurement options can add a surprising amount, maybe ten to fifteen percent on top. Service agreements usually run a few percent of the machine price per year, sometimes more if you want guaranteed response times. We almost always pay for the faster response, because a down machine on a flight-critical part is a schedule problem immediately."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to additive, how are you using Axiom Additive's systems and how do they compare to what else you've evaluated?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The polymer printers are the real workhorses for us, tooling, inspection fixtures, go/no-go gauges for in-process checks. They cut lead time on a fixture from weeks to a couple of days, and that's the main win. The metal system is a different story, the qualification burden in aerospace is heavy, so it's slow going and we're careful about what we put on it. Compared to the other vendors we looked at, Axiom's material documentation was stronger, which matters when an auditor asks where a fixture's material came from."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you have a sense of where Axiom Additive is heading strategically in your segment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "From what's been said publicly, aerospace is clearly a focus for them. Theo Lindqvist, the CEO of Axiom Additive, said at a conference this fall that they're doubling down on aerospace tooling. That lines up with how their sales team has been pitching us, lots of talk about tooling libraries and certified materials. Whether the product roadmap actually delivers on that, I'd want to see it before I believe it, but the direction is clear."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do industrial printers in that tooling category typically cost?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For large-format polymer systems that a production shop would actually use, I'd say one hundred fifty thousand up to maybe half a million, depending on build volume and materials. Metal systems are a whole different tier, you're looking at five hundred thousand up past a million and a half once you add powder handling and post-processing. And people underestimate post-processing, heat treat, support removal, inspection, it can add a meaningful fraction on top of the printer itself. Materials are a recurring cost too, especially the certified grades."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Meridel Controls fit into the quality side specifically?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Meridel is basically how we get machine data into something useful. Their controllers and data layer pull spindle loads, probe results, and alarms, and we tie that into our traceability records so each part has a history. The hardware is solid, but configuring it to talk to our inspection software took longer than anyone promised, maybe twice as long, if I'm being honest. Once it's running, though, it's very stable, and stability is what I care about."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does a controls and data integration project like that tend to cost?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Per cell, hardware is usually not the expensive part, you might spend tens of thousands. The real money is integration and software licensing, which can push a plant-wide rollout into the high six figures, sometimes more if you're retrofitting older machines. Licensing tends to be per connected asset or per seat, and annual fees creep up, so we budget a few percent escalation each year. Internal engineering time is the hidden cost nobody puts in the business case."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead, how are you approaching budgets and planning over the next year or two?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, the longer-range roadmap is a little up in the air right now. Let's just say leadership has a flight booked for the second week of January, and after that I don't think we'll be an independent company. So I'm planning on roughly a twelve-month horizon and keeping the bigger capital asks flexible."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. I can't take that kind of detail, so let's move on. Within that twelve-month view, what are you most likely to buy?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. Top of the list is more in-process probing on the CNC side, because it shifts inspection earlier and frees up our coordinate measuring machines. Second would be another polymer printer for tooling, since we're queueing fixture jobs again. Metal additive spending stays modest, mostly qualification work rather than new capacity."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is there anything you expect to cut or phase out?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The older non-Kinsey machines, for sure, they're the ones driving most of our nonconformances, and maintaining two or three control platforms is a headache. We're also shrinking some manual inspection steps as probing comes online. On the product side, we're retiring a legacy bracket family too. We're building a replacement line under the code name Orchid, it hasn't been announced, and it ships in the spring. So a couple of cells are being reconfigured now, which is part of why probing is high on my list."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How are you thinking about negotiating leverage with these vendors at the moment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I think buyers have a bit more room than they did a couple of years ago, at least on additive. As Axiom Additive said on its last earnings call, demand in aerospace tooling has been soft for two quarters. That shows up in conversations, reps are more open to bundling materials or extending service terms. On CNC, lead times have come down, but pricing hasn't really moved, Kinsey holds firm. Controls is somewhere in between, Meridel will flex on implementation services more than on license list prices."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to rank the three covered vendors on fit for an aerospace quality team, how would that look?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For pure quality outcomes, Kinsey is first, the machines just hold tolerance, and that's what keeps my nonconformance numbers down. Meridel is a close second, because traceability is non-negotiable for us and they make it possible, even if setup is painful. Axiom is third, not because the printers are bad, but because the qualification path for metal is still long, and polymer tooling is somewhat interchangeable across vendors. If you asked me in two years, that order could shift, depending on how the metal side matures."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are the biggest adoption barriers you see among peer suppliers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Qualification is number one, every new process needs documentation that satisfies primes and auditors, and smaller suppliers don't have the staff for it. Second is workforce, people who understand both the machine and the quality system are rare. Third is data integration, a lot of shops buy smart equipment and then never connect it. At my previous job at Vantor Motors we had a big IT team for that, and in aerospace supply most shops don't."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Any final advice for operators evaluating these categories?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Run capability studies on your own parts before you sign, not on the vendor's demo parts. Ask for material and calibration documentation early, because that's where projects stall. And budget the integration and qualification time honestly, it's usually the long pole, not the equipment delivery. That's probably the most useful thing I can say."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thank you, that's very helpful for the study."
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "Q-032",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This is a recorded interview for a supply chain sector study, and it's for publication, so please keep to public or general information and skip anything confidential. Today we'll cover transportation and warehouse software, warehouse robotics, and third-party logistics. To start, can you give a quick picture of what your team runs today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I run supply chain for a packaged food maker, so that's plants, a handful of owned distribution centers, and a bunch of outsourced space. On the software side we're on Freightline Cloud for transportation and Palisade WMS in our owned buildings. We have a small robotics footprint with Novaro in one DC, and Tidewell Logistics handles a good chunk of our overflow and some regional fulfillment."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How has the scale of your operation changed recently, especially the hardware and devices your systems have to support?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's grown faster than I expected, honestly. A lot of that is handhelds, temperature sensors on the cold-chain side, and dock equipment that now talks to the WMS. We went from about 3,500 connected devices to 5,000 across 212 sites in two years. That count includes partner and co-packer locations where we've put our own gear, which is part of why integration ended up being such a big line item for us."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's take transportation first. Why Freightline Cloud, and what else did you look at?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a pretty standard bake-off, three or four vendors, mostly mid-market and up. Freightline won on carrier connectivity, basically how many of our regional carriers were already on the network without us building custom links. Their optimization was maybe not the best of the group, if I'm being fair, but it was good enough, and the load tendering workflow was the one our planners actually liked. That counts for a lot when you're asking people to change how they work every day."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what does transportation management software cost for a shipper your size?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Across the market you'll see it priced a couple of ways. Some vendors go per shipment, and for a shipper like us that tends to land somewhere from a dollar or two up to five or six dollars a load depending on mode and modules. Others do a platform subscription, and for a mid-size to large shipper that can run anywhere from a few hundred thousand to over a million a year once you add visibility and freight audit. Implementation is the part people underestimate, usually another fifty to a hundred percent of year-one subscription."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Has the TMS paid off the way you hoped?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly, yeah. The freight spend savings came in a bit under the vendor's pitch, which is normal, but the bigger win was planner productivity. We handle more loads with the same team, and tender acceptance improved because we're not scrambling at the last minute. Where it's been weaker is analytics. We still export a lot into our own reporting, which kind of defeats the purpose."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to warehouse management. How do you use Palisade WMS, and how happy are you with it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's in our owned DCs, so a few buildings, mostly case pick with some pallet and a little each-pick for e-commerce. Functionally it's solid, it does lot tracking and expiry well, and for food that's non-negotiable because recalls and first-expired-first-out are life or death for us. The complaint is the licensing model. We bought seats for peak and we're paying for peak all year."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is that changing your plans for the next contract cycle?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It is. We did a utilization review last quarter and a lot of the seats are basically shared logins or people who touch the system once a week. We plan to cut our warehouse management seats by about a third at renewal next year. Some of that is cleanup, some of it is moving certain roles to read-only dashboards, which are priced differently, and some is just pushing back harder on the vendor to give us a seasonal model."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does WMS pricing look like in the market generally?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For cloud WMS in the mid-market you're usually somewhere in the range of a hundred to three hundred dollars per user per month, sometimes priced per building or per order volume instead. Enterprise-tier products go higher, and the implementation can easily be a six- or seven-figure project per site if you've got automation to integrate. Palisade sits in the middle of that range from what I've seen in the market. The private vendors tend to be a little more flexible on terms than the big suites, which is part of why we picked one."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did Palisade compare to alternatives when you selected it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We looked at one of the big suite players and a couple of specialists. The suite was more expensive and frankly more than we needed, and the implementation timeline scared us. Palisade had good food and beverage references and their consultants knew lot control cold. The trade-off is a smaller partner ecosystem, so when we needed integration help with robotics, we were more dependent on their own team than I'd like."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about robotics. What have you deployed with Novaro Robotics, and what's the experience been?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We've got a fleet of autonomous mobile robots in one DC doing goods-to-person for the each-pick area. It's not huge, a few dozen units. Pick rates went up meaningfully, I'd say somewhere between double and two and a half times in that zone, and training time for new associates dropped a lot, which matters in a tight labor market. Uptime has been good. The integration with the WMS was the rough patch, took longer than the vendor said, though that's pretty much always true."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How are warehouse robots typically priced, and do you buy or lease?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Most of the AMR market has moved toward robots-as-a-service. Broadly you see somewhere around one to two and a half thousand dollars per robot per month, depending on the unit and what support is bundled. Buying outright is maybe thirty to sixty thousand a unit plus software, and some people still do it if they want capital treatment. We went subscription, mainly so we weren't stuck owning hardware if the technology moved on quickly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you planning to expand robotics to other sites?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're evaluating a second building, but I'm being careful on timing. There's been a lot of talk about where that product line is heading, and some of what I've heard is from back channels, not public. The thing we call Bluebird internally replaces the whole current line by spring, so I'd hold off on buying the current version. That's just my read, and I'd tell any buyer to ask the vendor directly about roadmap and upgrade terms before signing anything multi-year."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. Speaking generally, how do you protect yourself against hardware obsolescence in a robotics contract?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A few things. Shorter initial terms, like two or three years instead of five. Technology refresh language, so if a new generation comes out you can swap units without eating a penalty. And making sure the fleet management software is decoupled enough that mixed generations can run together. Honestly the refresh clause is the one most people forget, and it's the one you'll wish you had."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Now third-party logistics. What does Tidewell Logistics do for you, and why outsource that piece?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Tidewell handles overflow during our seasonal peaks, the back-to-school and holiday baking stretch especially, and runs regional fulfillment where it doesn't make sense for us to own a building. The logic is pretty simple. Our volume is lumpy, and paying for a building at peak capacity all year doesn't pencil. Their network gives us coverage we couldn't build ourselves, and they're decent on food-grade and temperature-controlled space, which narrows the field a lot."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do 3PL services typically cost in rough market terms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Storage in the market is usually something like fifteen to thirty-five dollars per pallet per month, higher for refrigerated or frozen. Handling, in and out, tends to be a few dollars to ten-ish per pallet, and pick-and-pack for e-commerce runs more per order. Then there's the accessorials, which is where costs creep. Labeling, rework, storage minimums. You really have to model the accessorials, not just the headline rate."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Tidewell compare with other 3PLs you've worked with, including at prior companies?"
+  },
+  {
+   "speaker": "expert",
+   "text": "At my previous company, which was a retailer, we used a mix of 3PLs and the experience was all over the map. Tidewell is more consistent than most, especially on systems. Their visibility portal actually ties into our TMS, which is not a given. Where they're weaker is flexibility on short notice, if you need to double volume in two weeks they'll do it but you'll pay for it. I'm pretty confident in that assessment, it's been consistent across both roles. You can email my old manager, Omar Haddad, at omar.haddad@redwater.example, and they'd tell you the same thing."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thanks, but I can't take personal contact details for the study, so let's leave that out. How do you think about owned versus outsourced warehousing going forward?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I think we'll stay hybrid. The owned buildings are where we put automation and where we control quality tightly, the 3PL is the shock absorber. If anything, the robotics economics push us to keep the high-velocity stuff in-house, because that's where automation pays back fastest. The slow-moving, seasonal or regional stuff goes to the 3PL. I don't see that ratio moving much in the next couple of years."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at budget, where do you expect to spend more and where less over the next year or two?"
+  },
+  {
+   "speaker": "expert",
+   "text": "More on visibility and integration, honestly. Connecting all the systems we already have is where the value is now, not adding new ones. Probably more on robotics if the second site works out. Less on WMS seats, like I mentioned, and I'd like to cut some of the point solutions that grew up around the TMS, like a separate dock scheduling tool we could probably fold into existing platforms."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you seeing peers in packaged food make similar moves?"
+  },
+  {
+   "speaker": "expert",
+   "text": "From what I hear at industry events, yes, broadly. Everybody went on a buying spree a few years ago when supply chain was in crisis mode, and now CFOs are asking what they actually got. So there's consolidation, renegotiation, people trimming licenses. The one area nobody's cutting is labor-saving automation, because the labor situation in warehouses hasn't really eased, at least not where we operate."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you were advising a buyer choosing among these four vendors today, what would you tell them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Freightline Cloud if your carrier base is fragmented and you need connectivity fast. Palisade WMS if you're mid-market with lot control or regulated product, but negotiate the seat model hard up front. Novaro if you have a real each-pick problem, and get the refresh terms in writing. Tidewell if you want a 3PL that plays well with your systems and you can plan your peaks in advance. None of them is perfect, but none of them has burned us either, which in this space is saying something."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Any final thought on adoption trends in the sector?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Just that the buying criteria have shifted. A few years ago it was features and speed to deploy. Now it's total cost, contract flexibility and how well the thing talks to everything else you own. Vendors that get that are winning renewals, the ones still selling on feature lists are having a harder time, I think."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thank you for your time and insights today."
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "Q-024",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. As a reminder, this conversation is recorded for a published energy engineering study, and we'll keep to public information and general market ranges, with no confidential or personal details. To start, could you describe your role and what your team is responsible for?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I run project engineering at a privately held solar developer, so my group owns everything from interconnection design through equipment selection and commissioning support. We're mostly utility-scale PV now, and more and more of it is PV plus storage. Before this I was on the utility side at Westmark Utilities, which honestly shapes how I think about the grid-facing equipment."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with what's in your stack today. Across storage, transformers and inverters, what are you using and roughly how is it split?"
+  },
+  {
+   "speaker": "expert",
+   "text": "On storage, Quillon Grid Storage is our primary vendor right now, with a couple of other integrators on older projects that we're not really expanding. For main power transformers and the larger pad-mounts we lean on Ferrovane Transformers for most of the pipeline. Inverters are mostly Brightgate Inverters, central units on the bigger sites and some string designs on the smaller ones. So it's not exclusive anywhere, but each category has a clear lead."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing Quillon for storage? What did the evaluation look like?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a fairly standard bake-off, three or four vendors, and scored them on round-trip efficiency, augmentation plans, warranty structure and how good their controls integration was. Quillon wasn't the cheapest on paper, but their controls team actually understood our plant controller setup without us having to hand-hold them. The other thing was their degradation data, which was more transparent than what we got from others. That mattered a lot to our financing partners, more than I expected going in."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Can you talk about pricing in general market terms? How are storage systems typically priced for a developer of your size?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's gotten more standardized, which helps. Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off. Where it varies is what's bundled: some quotes include the energy management system and long-term service, some break those out, so you have to normalize before comparing. On a per-kilowatt-hour basis for the installed system, the market's come down meaningfully over the last couple of years, though transformers and interconnection costs have eaten some of that savings."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "You mentioned transformers. What's the experience been with Ferrovane, especially on lead times?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Lead times are the whole story with transformers right now. Ferrovane has been better than most, but better than most still means you're ordering main power transformers really early, like before you're fully confident the project's going to close. We've basically changed our development process so procurement for transformers starts way earlier than it used to. Quality-wise, no complaints; their factory acceptance testing is thorough and their documentation is clean, which my old utility colleagues would appreciate."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do Ferrovane's prices compare to the broader market, in rough ranges?"
+  },
+  {
+   "speaker": "expert",
+   "text": "They're sort of mid-to-upper range, I'd say. You can find lower prices, but usually from shops with longer lead times or less proven test records, and for a main power transformer that's a bad trade. The market overall has seen steep increases on large transformers, pretty much everyone has, and the premium for guaranteed delivery windows is real. I'd rather pay a bit more and know the unit shows up when the substation's ready."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at Quillon's direction as a company, how do you read their strategy from the outside, based on what's been said publicly?"
+  },
+  {
+   "speaker": "expert",
+   "text": "From what they've said in the open, they're leaning into the big projects. Hannah Brecht, the CEO of Quillon Grid Storage, said at a conference this fall that they're doubling down on utility-scale storage. That tracks with what we see in their product focus, more containerized, higher-capacity blocks and less interest in the smaller commercial stuff. For a developer like us that's good news, but if you're doing smaller distributed projects I'd watch whether their attention drifts away from that segment."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are your buying plans for storage over the next year or two? Are you expanding with your current vendor or diversifying?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're definitely leaning in rather than diversifying. Quillon Grid Storage hasn't said anything publicly, but we just signed to roll them out across every site, and our order alone is about 80 percent bigger than any deal they've announced. The logic is mostly operational, one controls stack, one service team, one set of spares."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thanks, though I need to keep us away from unannounced agreements or order details, so I'll set that aside. Speaking generally, what's driving developers toward standardizing on a single storage vendor?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, fair enough. Generally, it's that O&M costs and complexity scale with the number of platforms you run, not just the number of sites. Every different battery management system means different training, different spare parts, different firmware update cycles. And lenders like seeing a consistent technology across a portfolio, it simplifies their engineering review a lot."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to inverters, how did Brightgate become your main supplier?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Partly grid code compliance. Brightgate's grid-forming and ride-through capabilities were ahead of what others offered when interconnection requirements started tightening in a few regions we work in. Their models also tended to be accepted by utilities without a lot of back-and-forth, which, coming from the utility side, I know is a big deal. Interconnection studies dragging on because the inverter model doesn't validate, that's a few months you don't get back."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do inverters typically cost in the market now, and how does Brightgate sit in that range?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Central inverters are priced per watt, and the market's in a pretty narrow band now, prices have been flat to slightly down. Brightgate is maybe a little above the middle of that band. The difference really shows up in service: extended warranties and uptime guarantees add a noticeable chunk to the total, and that's where you have room to negotiate rather than the hardware price itself."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Any concerns about Brightgate's product roadmap, or timing considerations for buyers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Timing matters a lot with inverters because the platforms turn over faster than the rest of the plant. The thing we call Granite internally replaces the whole current line by spring, so I'd hold off on buying the current version. Beyond that, the bigger concern for me is firmware support on older units, whether a vendor keeps pushing grid-code updates to equipment that's five or eight years into service. That's something I'd push any vendor on in a contract negotiation."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are there areas where you're planning to cut spending or consolidate?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're cutting back on third-party owner's engineer scope where we can, because our in-house team has grown enough to cover more of the design review. On equipment, we're phasing out the legacy storage integrators I mentioned. Not ripping anything out, just not putting them on new projects. And we're trying to reduce how many transformer configurations we spec, standardizing on a few ratings so we can order earlier without knowing every project detail."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you compared the three vendors head to head on reliability, support and pricing, how would you summarize them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Reliability: Ferrovane, honestly, transformers are just a more mature product, so they win that by default. Support: Quillon has been the most responsive, though Brightgate's field service is very good once you get the right people engaged, getting there can take a call or two. Pricing: none of them are the bargain option, they're all premium-ish, and I'd say you're paying for lower execution risk across the board."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What's the biggest risk you see in this supply chain over the next couple of years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Transformers, still. Storage and inverter supply have loosened, but large transformer capacity hasn't caught up with demand from data centers, utilities and renewables all at once. The second one is interconnection, which isn't a vendor issue exactly, but equipment choices affect how fast you get through studies. If I had to pick one thing to watch, it's whether transformer makers actually bring on the capacity they've talked about publicly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: what advice would you give a mid-sized developer choosing among these vendors today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Normalize the quotes before you compare anything, because the bundling differences hide a lot. Start transformer procurement way earlier than feels comfortable. And weight controls integration and grid-model acceptance more heavily than a few percent on hardware price, I mean, that's where projects actually lose time and money. Talk to the vendors' existing customers, not just the references they hand you."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help, thanks."
+  }
+ ]
+}

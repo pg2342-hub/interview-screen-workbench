@@ -1,0 +1,189 @@
+{
+ "id": "Q-036",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; as a reminder, this conversation is recorded for a published sector study on energy engineering, and please keep to public or general information and skip anything confidential or personal."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, understood. Happy to talk about how we buy equipment and what we see in the market, just at a general level."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "To start, can you describe the kinds of projects your construction group delivers and where grid storage, transformers, and inverters fit in?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We do a mix of utility-scale solar, standalone storage, and a growing number of hybrid sites where the two share an interconnection. On almost every one of those, the long-lead items are the main power transformer, the inverters or power conversion systems, and the battery enclosures. Those three basically set the schedule. If any of them slips, the whole critical path slips with it, so a lot of my job is really procurement timing dressed up as construction management."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Which vendors are you working with today across those three categories?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For storage we've used Quillon Grid Storage on a good share of recent projects, alongside a couple of others depending on what the owner specifies. On transformers, Ferrovane Transformers has been one of our more reliable suppliers for the large substation units. And for solar inverters, Brightgate Inverters is on a fair number of our sites, though honestly the owner often picks the inverter before we're even engaged."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How much influence does your team actually have over vendor selection versus the project owner?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It varies a lot. On full EPC wraps where we carry the performance guarantee, we have real say, sometimes the final say, because we're on the hook if it underperforms. On projects where the owner procures major equipment directly and hands it to us, we're more of an advisor. I'd say it's roughly half and half these days, maybe tilting toward owner-furnished equipment because owners want to lock in supply early."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "When you do drive the choice, what criteria matter most?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Delivery certainty is number one, and it's not close. After that it's the quality of field support during commissioning, because that's where schedules really get hurt. Price matters, obviously, but a cheaper unit that shows up eight weeks late costs us far more than the savings. Bankability is the other piece, whether lenders and independent engineers are comfortable with the vendor's track record and warranty backing."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's take transformers first. How has the market changed for large power transformers over the past couple of years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It got very tight. Lead times on large substation transformers stretched way out, in some cases well past a year, and that forced everybody to reserve manufacturing slots much earlier than we used to. We started treating transformer orders almost like a pre-development activity. It's eased a little, I'd say, but not back to where it was, and the bigger units are still the bottleneck."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Ferrovane Transformers compare with other transformer suppliers you've worked with?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Their strength in our experience is that when they give a delivery date, it tends to hold, which is rarer than it should be. Factory acceptance testing has been smooth, and their documentation is clean, which matters for our interconnection paperwork. The trade-off is they're not usually the cheapest bid, and being private, some lenders ask a few more questions about their balance sheet. But for the critical-path unit, we've been willing to pay a modest premium for predictability."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In rough market terms, what are large power transformers running these days?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Speaking generally about the market, not any specific contract, a large substation step-up transformer for a utility-scale site has been in the low single-digit millions of dollars, depending heavily on the MVA rating and voltage class. Pricing climbed noticeably during the shortage, I'd say on the order of fifty percent or more over pre-shortage levels for some classes. Pad-mount units for collection systems are much smaller ticket items, tens of thousands each, but you buy a lot of them."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to storage, what does your experience with Quillon Grid Storage look like?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's been mostly positive. Their containerized systems come fairly complete from the factory, so field integration hours are lower than with some of the more piecemeal offerings. Where we've had friction is the controls integration, getting their energy management system to talk cleanly with the site controller and the utility's requirements. That's not unique to them, to be fair, it's an industry-wide headache, but it's where most of our commissioning time goes on storage."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about storage pricing at a market level right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Installed system costs for utility-scale storage have come down meaningfully, mostly because cell prices dropped. On a fully installed basis, including balance of plant and our work, you see a pretty wide range, roughly a few hundred dollars per kilowatt-hour, depending on duration, site conditions, and how much the owner wants in augmentation. Four-hour systems are the default ask now. Two years ago it was a lot more mixed, two-hour was still common."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is your company being asked to do more standalone storage or more hybrid sites?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Both are growing, but hybrids are growing faster in our pipeline. Owners like sharing the interconnection and the transformer, which ties back to what I said about transformer scarcity. If you already fought for a slot on a big unit, you want to squeeze as much value through it as you can. So the storage scope is increasingly something we bolt onto a solar project rather than a separate job."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Now inverters. How does Brightgate Inverters perform on your sites?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Hardware-wise, pretty solid. We've seen reasonable availability numbers once the sites are past the first few months. The early-life period is where we see the most nuisance trips and firmware issues, and how fast the vendor responds then really shapes our opinion. Brightgate's response has been decent, I'd call it middle of the pack, better in some regions than others."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you seeing a shift between central inverters and string inverters on utility-scale projects?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, string has been gaining ground, even on larger projects. The argument is that you swap a failed unit in an afternoon instead of losing a big block of capacity waiting for a central inverter repair. Central still wins on upfront cost per watt in a lot of cases, and on very large flat sites it can make sense. But the O&M crews generally prefer string, and owners are listening to them more than they used to."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How are you thinking about service and maintenance spending on inverters going forward?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We've been taking a hard look at that, actually. On a lot of our self-performed O&M work, we were paying for full-scope vendor service on fleets where our own technicians were already doing most of the first-line troubleshooting. We plan to cut our inverter service contracts by about a third at renewal next year. We'd keep vendor coverage for the complex repairs and warranty work, and bring more of the routine stuff in-house where our crews are already trained."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What made that shift feasible now, when it might not have been a few years ago?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly the move to string inverters and better remote monitoring. When a unit fails, the fix is often just a swap, and you don't need a factory technician for that. We've also built up spare inventory on our larger sites. Plus, frankly, the vendor service rates went up, so the math changed."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In general market terms, what does inverter service typically cost an owner or contractor?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Across the market, full-scope inverter service agreements are often quoted per kilowatt per year, and you'll see something in the low single-digit dollars per kilowatt range, sometimes a bit more for comprehensive uptime guarantees. Extended warranties are priced separately and vary a lot by term. Over the life of a site those add up to a meaningful line item, which is why people are scrutinizing them."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Beyond service contracts, where else are you planning to change spend over the next twelve to eighteen months?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're putting more money into early procurement, which sounds odd, but reserving transformer and storage capacity earlier has saved us more than it costs. We're also investing in commissioning software and better controls testing up front, so we're not debugging integration in the field. Where we're trimming is mostly redundant third-party inspections. We had layered too many of those on during the supply-chain mess, and some of them overlap now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are there capabilities you wish these vendors offered that they don't today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Better integrated controls packages, mainly. Right now the storage vendor, the inverter vendor, and the site controller are often three different parties pointing at each other when something doesn't work. If one of them, say a storage vendor like Quillon, offered a genuinely end-to-end controls stack with clean interfaces to the inverters, I think a lot of EPCs would pay for it. On transformers, I'd just like more transparency on factory scheduling, real visibility rather than a date on a letter."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does the public versus private status of these vendors affect your evaluation?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It matters more to lenders than to us, honestly. With a public company like Quillon, the financials are out there, so the independent engineer and the banks can do their homework easily. With private vendors like Ferrovane or Brightgate, we sometimes need to provide extra comfort, parent guarantees, longer-term warranty backing, that kind of thing. It's rarely a deal-breaker, but it adds a few weeks of paperwork."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Comparing your current company with your earlier experience at a developer, how does vendor management differ between the two sides?"
+  },
+  {
+   "speaker": "expert",
+   "text": "On the developer side, at Solace Renewables, the focus was on long-term asset performance and getting the lowest levelized cost. On the construction side it's much more about schedule and risk transfer, what happens if this arrives late or fails at commissioning. I think having seen both helps, because I can usually anticipate what the owner will push back on. But the incentives really are different, and vendors sometimes pitch to the wrong one."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead, what trends do you expect to shape equipment buying in this space?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Longer-duration storage will keep pushing up, so more containers per site and more pressure on site layouts. I think transformer supply will slowly loosen as new manufacturing capacity comes online, but large units will stay tight for a while. On inverters, grid-forming capability is going to become a real requirement in more interconnection agreements, and vendors who can prove that in the field will have an edge. And everybody's going to keep wrestling with domestic content rules shaping where equipment is sourced."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to rank the three covered vendors on overall execution for an EPC like yours, how would they stack up?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Hard to rank across different categories, but if you force me, Ferrovane on delivery reliability, then Quillon close behind for completeness of the product, then Brightgate, which is solid but where the service experience has been more uneven. That's my view from our sites, though, and other contractors may see it differently depending on region. None of them are ones I'd avoid, it's more about where each needs to tighten up."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Any final thoughts for investors or operators following this sector?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Watch the long-lead equipment, because that's where projects actually win or lose. Pricing headlines get attention, but delivery and commissioning support drive real outcomes on the ground. And I'd pay attention to how service models change, since more contractors are going to rethink what they outsource versus do themselves."
+  }
+ ]
+}

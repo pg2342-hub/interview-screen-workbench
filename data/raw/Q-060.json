@@ -1,0 +1,157 @@
+{
+ "id": "Q-060",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. As a reminder, this conversation is recorded for a published study on energy engineering, and please avoid sharing any nonpublic or personal information. To start, could you describe your scope as it relates to grid equipment and storage?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I run construction for our projects, which are mostly onshore wind, plus a growing number of hybrid sites where we pair wind with storage and occasionally a small solar block. So I own the build schedule from notice to proceed through energization, and procurement of long-lead electrical equipment sits close to me. Main power transformers, collector system gear, and now battery systems are the big-ticket items I lose sleep over."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with transformers. What does your team use today for main power transformers, and how did you settle on it?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We've got a mix, honestly, but Ferrovane Transformers has become one of our primary suppliers for the substation MPTs. That decision was mostly about lead time and test reliability, not price. A few years back the whole market went to lead times that were just brutal, and the vendors who could give us a credible slot and then actually hit their factory acceptance test date won the business. Ferrovane was one of the few that didn't slip on us repeatedly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do lead times and pricing look like in that category right now, in rough market terms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a large main power transformer, you're still looking at something like two to three years from order to delivery in a lot of cases, sometimes a bit better if you take a standard design. Pricing, broadly, for the size class we use, the market is somewhere in the low single-digit millions per unit, and it roughly doubled from where it sat before the supply crunch. It's come off the peak a little, maybe, but I wouldn't call it a correction. Generator step-up and pad-mount units in the collector system are much cheaper individually, but you buy a lot of them, so it adds up."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you manage that lead-time risk in practice?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We reserve manufacturing slots before projects are fully de-risked, which finance doesn't love. Basically we pay a reservation or an early milestone to hold capacity, and if a project slips we try to reassign the unit to another site. That only works if you standardize specs, so we pushed hard on a couple of standard voltage and MVA configurations. Ferrovane was fairly flexible on that, which mattered more than a few percent on price."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Ferrovane compare with other transformer suppliers you've evaluated?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Their engineering responsiveness is good, and their test reports come back clean and on time, which sounds minor but it's not. Where they're weaker is field service coverage, they're a private company and leaner, so if something goes wrong during energization in a remote area, getting a technician out quickly can be harder than with the bigger global players. The bigger players, on the other hand, tend to be less willing to customize or hold slots for a developer our size. So it's a trade-off, and we accept it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to storage. What's your current approach to battery systems on hybrid sites?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We've done several hybrid projects now, and Quillon Grid Storage supplied the integrated systems on most of them. We buy something close to a full wrap, containers, the battery management, the power conversion, and the integration support, with a separate EPC doing the balance of plant. Early on we tried to split the scope across more vendors and, well, the finger-pointing during commissioning was painful. One throat to choke is worth a premium for a construction team."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are you seeing in storage pricing and vendor leverage right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's moved in the buyer's favor, no question. Installed system pricing for utility-scale has come down meaningfully, cell costs dropped and that's flowed through, though the integrated system price hasn't fallen as fast as the cell price. As Quillon Grid Storage said on its last earnings call, demand in utility-scale storage has been soft for two quarters. So we've had more room to push on warranty terms and delivery commitments than we did a couple of years ago. I'd say for a multi-hour system, all-in pricing per kilowatt-hour is clearly lower than our earlier projects, but I'd rather not get more precise than market ranges."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. Beyond price, how does Quillon stack up on execution?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Commissioning support has been the strong suit. Their field engineers know the controls well, and when we had integration issues with our plant controller they actually stayed on site until it was sorted. The weaker area is documentation, the as-builts and the O&M manuals came in late on one project, and we had to chase them. Augmentation planning, meaning how you add capacity as the cells degrade, is something I'd like them to be more concrete about upfront."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Where do inverters come in for you, and have you worked with Brightgate Inverters?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Inverters matter for us on the solar blocks and for any DC-coupled storage designs, which we've looked at but mostly not done. We evaluated Brightgate Inverters for a hybrid site with a small solar component and ended up using them there. Their central inverter product was competitive on price and efficiency, and the grid support functions, the reactive power and ride-through behavior, met interconnection requirements without a lot of custom firmware work. That last bit saved us schedule."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you compare Brightgate with alternatives on reliability and support?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Early field reliability has been fine, but it's a small sample for us, so I'd hedge on that. Support was responsive during commissioning. Where I'd be cautious is long-term service capacity, again a private company and you want to know they'll be around for the twenty-plus-year life of the asset, or at least that spares will be. So we negotiated for spare parts on site, which is a normal ask but it was a deciding factor."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about vendor viability more generally when you're signing up for long-life equipment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's a real part of the scorecard now. We look at balance sheet strength where we can see it, warranty backing, whether there's insurance or escrow behind long-term warranties, and how much of the supply chain they control. For public companies like Quillon you get disclosure, which helps. For private ones like Ferrovane and Brightgate, we lean more on references and site visits, and frankly on our own experience with them."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead over the next year or two, what do you plan to buy more of, and where are you cutting back?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We plan to buy more storage, that's the clearest growth area, because hybrid sites help us with interconnection and with capture prices. Transformers, we'll keep reserving slots but probably not expand the pipeline of reservations much, because we've got decent coverage. Where we're cutting is more on the internal side and some discretionary engineering studies. Our reduction in force hasn't been announced yet, but about 120 people in operations are out next month. On the procurement side, though, the equipment plan itself doesn't really change."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I'm not able to take that kind of detail, so let's set it aside. On the storage side, are you considering adding a second supplier alongside Quillon?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yes, we're qualifying a second integrator, mostly for supply diversity and to keep pricing honest. Nothing against Quillon's performance, it's just policy at this point not to be single-sourced on a category this big. The qualification work is heavier than people assume, though, you're redoing controls integration, interconnection studies sometimes, and safety reviews with the local fire authorities. So switching costs are real, and that probably keeps Quillon as primary for a while."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What specifications or features are becoming more important in your storage evaluations?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Safety design is near the top, fire suppression approach, spacing, how the system handles thermal events, because permitting jurisdictions are getting stricter. Then round-trip efficiency and degradation guarantees, since that drives the augmentation budget. And grid-forming capability is moving from nice-to-have to something we ask about every time, partly because some utilities are starting to want it. I'd say five years ago at Pyrenne Engineering we barely talked about any of that, it was all price per kilowatt-hour."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does your previous experience on the engineering side shape how you run procurement now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly it made me allergic to vague scope boundaries. On the engineering side you see every dispute that comes from an interface nobody owned, the transformer-to-switchgear connection, the storage-to-plant-controller handshake, that sort of thing. So now I push for interface matrices in every contract, who owns what at each boundary. It's boring paperwork but it saves months in the field."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are the biggest construction risks you see tied to these three equipment categories?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Transformer delivery is still the single biggest schedule risk, if that unit's late, nothing energizes, full stop. With storage, it's commissioning and getting the controls to behave with the utility's requirements. Inverters are lower risk for us, mostly because the solar pieces are small. Oh, and shipping damage on transformers, we had one arrive with impact recorder readings that triggered a full inspection, which ate a few weeks."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you had to rank the three covered vendors on how critical they are to your build plan, how would you order them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Ferrovane first, because of the transformer lead-time issue, losing a slot would hurt us more than anything. Quillon second, because storage is growing as a share of our capex and commissioning is complex. Brightgate third, purely because solar is a smaller part of what we build, not a knock on their product. If our solar mix grew, that ordering could shift."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: what would you want investors following these vendors to understand about how developers are buying?"
+  },
+  {
+   "speaker": "expert",
+   "text": "That schedule certainty is worth more than headline price to most construction teams. A vendor who hits their dates and shows up for commissioning will keep winning repeat business even if they're a bit more expensive. Also, buyers have more leverage in storage right now than in transformers, so I'd expect margins to behave differently across those categories. That's my read, anyway, from where I sit."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help, thanks."
+  }
+ ]
+}

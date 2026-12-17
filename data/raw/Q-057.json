@@ -1,0 +1,141 @@
+{
+ "id": "Q-057",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; this interview is recorded for a study on advanced manufacturing, and please avoid sharing confidential or personal details. To start, can you describe your role and how capital equipment decisions get made on your side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I run procurement for a valve and pump maker, so everything from castings and bar stock up to the big capital buys lands on my desk at some point. I'll keep the org chart part a bit vague, honestly. I'm the only person in this role at a company our size in Wichita, so anyone local would know it's me. What I can say is that machine and automation purchases go through a small committee: me, the plant engineering lead, operations, and finance signs off on anything over a set threshold."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. What does your installed base look like today across machining, additive, and controls?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Machining is the core of the business, so that's the bulk of it. We run a mix of horizontal machining centers and turning centers, and a meaningful share of the newer ones are from Kinsey Machine Tools. On controls, most of our lines are standardized on Meridel Controls for PLCs and the HMI layer, though there are a couple of older cells running legacy stuff we haven't gotten around to ripping out. Additive is the smallest piece. We have a handful of Axiom Additive systems, mostly for tooling, fixtures, and some prototype impeller work."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up with Kinsey on the machining side? What was the selection process like?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A lot of it was service, to be honest. When we did the last big round of evaluations we had three or four builders in, ran test cuts on our own parts, stainless bodies, some duplex, and the cycle times were all within maybe ten percent of each other. Where Kinsey pulled ahead was field service response and how willing they were to do application engineering up front. Being private, they also felt a bit more flexible on configuration, less of a take-the-catalog-or-leave-it attitude."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And on controls, why standardize on Meridel Controls rather than mixing vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Maintenance headcount, mostly. Our techs can't be experts in four different programming environments, and every time we added a second platform we paid for it in downtime and training. Meridel isn't the cheapest, but the tooling is consistent, spare parts are easy to stock, and their integrators are everywhere. I came from aerospace components before this, and we learned the same lesson there: standardizing the control layer pays back more than squeezing price on any one cell."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about pricing in broad market ranges. What does a typical five-axis or horizontal machining center in your class cost today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For the horizontals we buy, with pallet changers and a decent tool magazine, you're generally looking at somewhere in the four hundred thousand to eight hundred thousand dollar range per machine, depending on spec. Five-axis is wider; a mid-size five-axis can be four to six hundred thousand, and once you add automation, probing and a cell controller you can push well past a million. Installation, rigging and foundation work adds maybe five to ten percent on top, which people forget to budget for. Service contracts tend to run a few percent of machine value per year."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How about industrial additive systems? What ranges are you seeing there?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Polymer systems for fixtures and jigs are relatively cheap, low six figures at most, sometimes less. Metal powder-bed systems are a different animal, roughly half a million to well over a million for the bigger build envelopes, and powder and argon are real ongoing costs. I'll stay at the market level here. Our agreement with Axiom Additive has a most-favored-customer clause, so they can't sell cheaper to anyone in our region. Beyond the hardware, the consumables are where the total cost really shows up, so we model those over five years rather than just looking at the sticker."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And controls? How do you think about spend on the automation layer?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Controls are usually a smaller line item per cell but they add up across a plant. A full retrofit of a machining cell, PLC, HMI, safety, networking and integrator labor, typically runs maybe seventy-five to two hundred thousand depending on complexity. The integrator labor is often half of that or more. Software licensing has crept up too; more of it is subscription now, which finance doesn't love."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking ahead twelve to twenty-four months, what are you planning to buy, and where are you cutting?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Biggest bucket is more five-axis capacity plus automation, so we can run lights-out on second and third shift. Some of that is just labor; we can't hire machinists fast enough. A chunk of the new capex is also tied to product work. We're building a replacement line under the code name Bluebird, it hasn't been announced, and it ships in the spring. So that's a big reason the machining budget is up this cycle."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I can't take details about unannounced products, so let's set that aside. Focusing on the equipment itself, are you leaning toward Kinsey again for the five-axis expansion?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Leaning that way, yes, but we're making them compete. We'll have at least one other builder quote it. Kinsey's advantage is that our programmers already know their machines and we have the post-processors dialed in, so switching has a real hidden cost. If someone came in fifteen, twenty percent cheaper with comparable service, though, we'd have to take it seriously."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Have you seen lead times or pricing leverage change in the machine tool market recently?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Definitely. A couple of years ago you were waiting nine to twelve months for some configurations and nobody would budge on price. Now lead times are down to something like four to six months on a lot of models, and there's more room to negotiate on extras, training, tooling packages, extended warranty. Part of that is aerospace easing off. As Meridel Controls said on its last earnings call, demand in aerospace tooling has been soft for two quarters. When that segment slows, builders who lean on aerospace orders get a lot more interested in industrial buyers like us."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Where does additive fit in your plans? Are you expanding, holding, or pulling back on Axiom Additive?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Holding, with maybe a modest expansion on the polymer side. Metal additive for production parts hasn't really penciled out for us; our volumes are too high and castings are cheap. Where it's been great is tooling: conformal-cooled inserts, custom fixtures, soft jaws, that kind of thing, where we cut lead time from weeks to days. I'd say the metal machines are maybe sixty percent utilized, which is honestly fine for what we use them for, but it doesn't justify buying another one right now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you compare the three covered vendors on service and support?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Kinsey is the strongest on field service in our experience, a tech on site within a day or two most of the time. Meridel Controls has the deepest bench because of their integrator network; direct support can be a bit bureaucratic, but you can almost always find someone who knows the platform. Axiom Additive is good technically, but it's a smaller user base, so when something odd happens, like a recoater issue or a parameter question, you're more dependent on their application engineers and the queue can be longer. I'd rank service Kinsey, then Meridel, then Axiom, but the gaps aren't huge."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What about software and connectivity? How well do these systems talk to each other?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Better than they used to, still not great. The Kinsey machines expose data reasonably well through standard protocols, and Meridel has decent tools for pulling that into a line-level dashboard. Axiom has its own build-management software, which is fine on its own, but getting that data into our plant-wide reporting took custom work. If I had one ask of all three, it would be less proprietary lock-in on the data side; we're paying for the machine, we should own the data easily."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are there any areas where you'd consider switching away from one of these vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Controls is the stickiest; we're not switching off Meridel unless something dramatic happens, the retraining cost alone would kill it. Machine tools are more open, like I said, every purchase is competitive. Additive is probably the most exposed, not because of Axiom specifically but because the category is moving fast and newer, cheaper systems keep showing up. If our next additive buy happens, it'll be a genuine open evaluation."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How are pricing trends looking overall? Any vendors pushing increases?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Controls pricing has gone up steadily, low to mid single digits a year, and more of the software is moving to subscription, which raises total cost even if hardware is flat. Machine tools have actually gotten a bit softer, mostly through concessions rather than list price cuts. Additive hardware pricing has been flat to down, but consumables haven't really followed. So net, our biggest cost pressure is on the controls and software side, which is kind of the opposite of what I'd have guessed a few years ago."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: what advice would you give an investor trying to understand demand from mid-size industrial manufacturers like yours?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Watch labor more than anything. Our automation spend is driven almost entirely by not being able to staff third shift, and that's true for most peers I talk to. Second, the industrial side is steadier than aerospace or auto; we don't swing as hard, so vendors that balance their mix tend to hold up better. And don't overestimate additive in production for companies like us; it's a tooling story for now, and that's a smaller but pretty sticky market."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to help. Good luck with the study."
+  }
+ ]
+}

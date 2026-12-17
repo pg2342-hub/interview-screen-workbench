@@ -1,0 +1,181 @@
+{
+ "id": "Q-018",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This is a recorded interview for the Energy Engineering study, and we'll stay on public information and general market practice, so please skip anything confidential. To start, can you describe what your team is responsible for?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. I run project engineering for our wind portfolio, so everything from interconnection design through to the balance-of-plant equipment specs. More and more of that is hybrid now, wind plus storage and sometimes a solar block on the same point of interconnection. So I end up spending a lot more time on batteries and inverters than I would have guessed a while back."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with what's installed today. Which of the covered vendors show up in your projects?"
+  },
+  {
+   "speaker": "expert",
+   "text": "All three, in different roles. Ferrovane Transformers is on most of our collector and main power transformer packages, that's been a pretty steady relationship. Quillon Grid Storage is on a couple of our co-located storage builds, and Brightgate Inverters is on the solar portions of the hybrid sites. Brightgate is the newest of the three for us, honestly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did Ferrovane end up as the default for transformers?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly lead times, if I'm being blunt. When the transformer shortage hit, the question stopped being who's cheapest and became who can actually deliver a main power transformer inside of, call it, two years. Ferrovane was one of the few that would commit to a slot and hold it. Quality's been good too, factory acceptance testing has been clean, but the schedule certainty is what got them in the door."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is that still the deciding factor, or has it shifted?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's loosening a bit. Lead times across the market have come in somewhat, not back to where they were before the crunch, but you're not seeing the three-plus-year quotes as often. So we're starting to run competitive bids again on the smaller units, the collector-side stuff. The big MPTs, we'll probably keep reserving capacity early regardless, because if that one slips the whole project slips."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about pricing for transformers in general terms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "In broad terms, pricing roughly doubled at the peak for large power transformers, and it's flattened since but hasn't really come down much. For a wind project in the couple-hundred-megawatt range, the main transformer is a meaningful line item, low single-digit millions is a fair market range depending on rating and spec. The bigger cost driver lately has been the extras, the monitoring packages, extended warranties, spare parts commitments. That's where the negotiation actually happens now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to storage. How did you choose Quillon for the co-located builds?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We ran a fairly structured evaluation, I think four or five integrators made the shortlist. Quillon scored well on the controls side, their energy management system integrated with our plant controller with less custom work than the others. That matters a lot for a hybrid site because you're trying to coordinate wind ramp, battery dispatch and the interconnection limit all at once. Cell pricing was competitive but, you know, everybody's cell pricing is competitive now, it's not really a differentiator."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does storage pricing look like across the market right now, in ranges?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a full system, containers, PCS, controls, installed, you're seeing something in the low-to-mid two hundreds per kilowatt-hour for four-hour systems at utility scale, and it's been trending down. The software and long-term service piece is priced differently, though. [[P1]] That discount depends a lot on how many sites you bring and whether you sign a multi-year service term, so the per-site number on paper is rarely what anyone pays."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How is the service component structured, generally speaking?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Usually it's a capacity maintenance agreement plus a performance guarantee, round-trip efficiency, availability, that sort of thing. Some vendors bundle augmentation in, some price it separately. My bias is to keep augmentation separate, because cell prices keep falling and I don't want to lock in today's price for batteries I'm going to add in year eight. Not everybody agrees with me on that, our finance folks sometimes prefer the certainty."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you planning to expand storage on future projects, or hold steady?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Expand, but more selectively than we'd sketched out earlier. The economics really depend on the market you're in and the interconnection situation. Where we've got curtailment issues or a good capacity market, storage makes a lot of sense to add to a wind site. Elsewhere it's harder to pencil, and the broader market picture isn't helping. [[P2]] So pricing leverage has shifted a bit toward buyers, which I'll take, but it also tells you a lot of developers are being more cautious, us included."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Does that softness change how you'd approach Quillon versus other integrators on the next round?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Maybe a little. When demand's soft, vendors get more flexible on terms, longer warranties, better availability guarantees. I'd expect to push on that. The flip side is you also want to be sure your integrator is going to be around for a twenty-year service obligation, so balance sheet strength matters more, not less. Quillon being public helps there, at least you can read the filings."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's turn to inverters. How did Brightgate come into the picture?"
+  },
+  {
+   "speaker": "expert",
+   "text": "That was really driven by the solar add-ons. We're a wind shop at heart, so when we started putting solar blocks on hybrid sites we didn't have a deep bench of inverter relationships. Brightgate came recommended through our EPC partners, and they had a central inverter product that fit the block sizes we wanted. The grid-forming capability was also on their roadmap earlier than some others, which was a factor for one of our interconnection studies."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Why does grid-forming matter for your sites?"
+  },
+  {
+   "speaker": "expert",
+   "text": "In some weaker parts of the grid, the utilities and the system operators are starting to ask for it, or at least strongly hinting at it in the interconnection process. Short-circuit strength is low, you've got a lot of inverter-based resources nearby, and they want new plants to help stabilize rather than just follow. I saw a lot of that from the utility side back at Westmark, frankly, the planning engineers were worried about it years before developers were. So any inverter or PCS vendor that can credibly do grid-forming has an edge with us."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does inverter pricing compare to what you expected going in?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Lower than I expected, actually. Utility-scale central inverters are pretty commoditized now, you're talking a few cents per watt range for the hardware. Where the cost creeps up is the medium-voltage skid, the integration, and again the service contract. And the tariff and domestic content stuff adds noise, so you sometimes pay a premium for a supply chain that qualifies for incentives. That premium can be worth it, depending on the project."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How has Brightgate performed in operation?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly fine. We had some early firmware issues on commissioning, nothing unusual, every vendor has those. Their field service response was decent but stretched thin in a couple of regions, which I think is a private-company scale thing. If I'm grading, I'd say the product's strong and the service organization is still catching up to it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you compared the three vendors side by side, how would you characterize each?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Ferrovane, reliable and schedule-focused, not the cheapest, but you know what you're getting. Quillon, strongest on software and controls integration, pricing middle of the pack, and I watch their service capacity as their installed base grows. Brightgate, good technology, a bit ahead on grid-forming, and the service footprint is the thing I'd want to see improve. They're not really competitors with each other, more like pieces of the same hybrid site, so it's more about how well they play together."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On that point, how much integration friction do you see between vendors on a single site?"
+  },
+  {
+   "speaker": "expert",
+   "text": "More than you'd like. The plant controller is where it all comes together, and every vendor has its own protocol quirks and its own view of who's responsible when something trips. We've moved toward putting the integration responsibility squarely on one party, usually the EPC, with clear interface specs up front. That cut our commissioning time noticeably, maybe by a few weeks on the last hybrid, though I'd want to check the exact number."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at the next budget cycle, where are you planning to spend more and where are you cutting?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Spending more on grid-side equipment and studies, honestly. Interconnection is the bottleneck for everybody, so anything that helps us get through the study process faster, better modeling, more capable inverters and PCS, gets money. We're cutting back on some of the bespoke monitoring add-ons we used to buy per device. We'd rather have one SCADA and analytics layer across the site than three separate vendor dashboards."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Does that consolidation affect what you buy from the covered vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A bit. We'll still take their native monitoring where it's needed for warranty, but we'll push back on paying separately for analytics we're not going to use. Transformer monitoring is the exception, the dissolved gas and thermal monitoring on a big unit is genuinely valuable, we'll keep paying for that. It's more the software subscriptions layered on top that are going to get scrutinized."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What adoption trends do you expect in hybrid wind-plus-storage over the next few years?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I think hybrids become the default for new wind in certain regions, especially where curtailment is bad. Four-hour storage is the common duration today, I could see some longer-duration builds where the capacity value supports it. And I expect grid-forming to go from a nice-to-have to a requirement in some interconnection queues. That last one, I'd put fairly high confidence on."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would make you switch away from any of the current vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For transformers, a delivery miss on a critical unit, that's basically the one thing. For storage, if service performance slipped, availability below guarantee, slow response, that kind of thing, or if another integrator clearly leapfrogged on controls. For inverters, if service coverage didn't improve in the regions we're building in. None of those are happening right now, to be clear, it's more the criteria I'd watch."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question. What advice would you give a peer developer evaluating these categories today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Reserve transformer capacity early, even if lead times are easing, because that's the item that kills schedules. On storage, separate the hardware price from the long-term service and augmentation pricing and negotiate them independently. And on inverters, ask hard questions about grid-forming and about field service coverage where your projects actually are, not just the national map. That's probably the best summary I can give."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time today."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to do it, thanks."
+  }
+ ]
+}

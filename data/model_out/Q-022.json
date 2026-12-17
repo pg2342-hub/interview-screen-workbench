@@ -1,0 +1,133 @@
+{
+ "id": "Q-022",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; this conversation is recorded for publication, so please stick to your own experience and leave out confidential or personal details. Today we're covering building access, leasing software and building operations platforms in multifamily."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sounds good. I run technology for an apartment REIT, so my world is mostly the property-level stack: access, leasing, maintenance, and the plumbing that ties those into accounting. Before this I was on the commercial side at Fairmount Commercial, which comes up sometimes because the buying logic is pretty different."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with what you use today. What does the stack look like across your portfolio?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Access control is mostly Doorway Systems, call it the large majority of our communities, with a handful of older properties still on legacy fob systems we inherited through acquisitions. Leasing runs on LeaseLoop for the front end: tours, applications, renewals, that kind of thing. Canopy Building OS is in a pilot on a subset of properties for work orders and building systems monitoring. Everything else, accounting and the property management system of record, sits underneath all of that."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did you end up choosing Doorway Systems for access?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, it came down to resident experience and the ability to manage everything centrally. We wanted mobile credentials, self-guided tour access, and package room control all in one place, and they were the most complete on that list when we ran the evaluation. The other piece was the install network, because a great product with a bad local installer is a nightmare. We did look at two or three smaller players, and some of them had nicer apps, but they couldn't support a rollout at our scale."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does access control cost in rough market terms? How do buyers typically see pricing?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's a mix of upfront hardware and install plus a recurring software fee. [[P1]] On the recurring side, the market's usually somewhere in the low single dollars per unit per month, depending on how many doors and features you turn on. Hardware is the real swing factor, though, because retrofitting an older garden-style property is a totally different bill than a new mid-rise where you spec it from day one."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does the split between hardware and software usually work out over the life of a deployment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "In year one hardware dominates, no question, sometimes it's most of the spend. But over five years or so the software subscription catches up and passes it, which a lot of people forget when they're comparing bids. We model it as total cost per unit over the expected hardware life, not just the install quote. That's probably the single most useful thing I'd tell someone buying in this category."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to LeaseLoop, how did the selection and rollout go?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The selection was fairly quick, because the leasing teams loved the demo, and their lead-to-lease funnel reporting was better than what we had. The rollout itself, the leasing side went fine, but the accounting handoff did not. [[P2]] That tells you where the real cost of switching lives: not in the leasing screens, but in everything downstream that depends on clean data flowing into the books. If I did it again, I'd budget more time for the integration testing, maybe double what we planned."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "In market terms, how is leasing software like LeaseLoop typically priced?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly per unit per month, and for a platform covering the full leasing workflow you're usually looking at roughly one to three dollars a unit, depending on modules. Some vendors charge extra for things like AI leasing assistants or advanced analytics, and that's where the price creeps. There's also usually an implementation fee, which in my experience is a rounding error compared to the internal labor you end up spending."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What about Canopy Building OS? What's the pilot testing, and how's it going?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The pilot is about whether we can get maintenance and building systems onto one operational view. Today a technician might check three different tools to figure out why a boiler alarm went off and whether there's already a work order for it. Canopy pulls sensor data and work orders together, and early on the main win is fewer duplicate tickets and faster triage. It's not perfect; the integrations with some of our older building equipment have been, let's say, a project."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Canopy compare with what an access vendor like Doorway Systems can offer on the operations side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "They overlap a little, but not much. Doorway is excellent at the door and the credential, and they've added some building insights, but it's really an access-first product. Canopy is trying to be the operating layer for the whole building, so access is one data source among many. I'd actually rather they integrate well than compete, and so far the integration between the two has been decent, not seamless."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Stepping back to budgets, how is overall technology spend being framed for next year?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Budget's tied to how the business is doing, obviously, and leadership wants to see that tech spend pays for itself in operating costs. [[P4]] So the point is, we're not in cut mode, we're in prove-it mode."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "I can't take that kind of detail, so let's leave that aside. In practical terms, what are you planning to add, expand or cut?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. On the cut side, the legacy fob systems are going away, and we'll consolidate onto one access platform wherever the economics work. We'll probably expand Canopy if the pilot numbers hold, maybe to a meaningful chunk of the portfolio, though that's still a decision ahead of us. And on leasing, we're more likely to add modules than switch vendors, because after that migration nobody wants to do it again."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking across the three vendors, where do you see momentum building in the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Access control is getting crowded, but the bigger players are pulling ahead because owners want fewer vendors, not more. [[P3]] On leasing, I think the category is maturing, and differentiation is shifting toward automation, like who can answer prospect questions at two in the morning without a person. Building ops is the least mature of the three, which is why it's interesting, and also why it's risky."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does buying in multifamily compare with what you saw on the commercial side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Commercial is way more about the tenant relationship and the building as a brand, so access and amenities get sold to the office tenants as much as to the owner. In multifamily, the resident is the customer, and there are thousands of them, so self-service and reliability matter more than polish. Commercial deals also tended to be building by building, whereas we buy portfolio-wide and expect pricing to reflect that. Actually, I'd say the procurement cycles are similar in length; it's the stakeholders who are different."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How much are AI features influencing your buying decisions right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Less than the marketing would suggest. On leasing, AI assistants that handle inquiries and scheduling are real and save actual hours, so that matters. On building ops, predictive maintenance is promising, but I haven't seen it pay off at scale yet in apartments. I tell vendors to show me the before-and-after on a property like ours, not a slide."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are the biggest risks you see with each of these vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "With Doorway Systems, it's hardware dependence, so if they ever change hardware generations, the retrofit cost lands on owners. With LeaseLoop, it's integration depth with the accounting systems, which is the same thing that bit us. With Canopy, it's mostly maturity: being private and growing, you worry about whether they keep up support quality as they add customers. None of those are dealbreakers, they're just what I'd keep an eye on."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: what should investors and operators watch for in this space over the next year or two?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Consolidation, for one, because owners are tired of managing a dozen vendors and will reward whoever can cover more of the stack without being mediocre at it. Second, watch integration quality, not feature lists, since that's where projects succeed or fail. And third, pay attention to whether building ops platforms can show hard savings in maintenance costs. If they can, that category takes off; if they can't, it stays a nice dashboard."
+  }
+ ]
+}

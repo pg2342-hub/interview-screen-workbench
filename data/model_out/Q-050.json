@@ -1,0 +1,161 @@
+{
+ "id": "Q-050",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining; as a reminder, this conversation is recorded for the supply chain study, and we'll stay on your general practices and market-level views, not confidential or personal details. To start, can you give me a quick picture of your distribution setup today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. We're a home goods retailer, so it's a mix of bulky stuff like furniture and rugs, and then a lot of small-parcel things like kitchenware and decor. We run a handful of our own DCs, and we lean on a third-party logistics partner for overflow and some regional e-commerce. Store replenishment is still the bigger volume, but e-commerce is where all the complexity lives."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What systems sit underneath that today, on the transportation and warehouse side?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Transportation is on Freightline Cloud, and warehouse management is Palisade WMS across our owned buildings. For the 3PL piece we use Tidewell Logistics, and they run their own systems, so we just integrate with them. We have a pilot of Novaro Robotics units in one building, mostly goods-to-person for the small-parcel pick zone."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with transportation. How did you end up choosing Freightline Cloud?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, it came down to carrier connectivity and how fast we could get rating and tendering live. Our old TMS was on-prem, heavily customized, and every carrier change was a mini project. We ran a fairly standard RFP with three vendors, did scripted demos with our own lanes, and Freightline was the one that didn't need a bunch of custom work to handle our LTL-heavy mix. The parcel side was a little weaker, I'll say that, but it's gotten better."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did the cutover itself go?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Better than I expected, frankly. We phased it by region, kept the old system as a read-only fallback for a couple of months, and we barely touched it. [[P3]] A lot of that was on our side too, we cleaned up our carrier master data before we started, which I'd tell anyone to do first."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood, I'll keep us away from personal details there, so let's move on. In rough market terms, what does a TMS like that cost for a retailer of your size?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For a mid-size retailer, cloud TMS subscriptions tend to land somewhere in the low-to-mid six figures a year, depending on shipment volume and modules. Some vendors price per shipment, often in the range of a dollar or two per load once you're at scale, others do tiered annual subscriptions. Then you add implementation, which in my experience runs anywhere from half to one times the first-year subscription. Optimization modules are where the price creeps, so watch those."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Moving to the warehouse side, how is Palisade WMS working for you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Functionally it's solid. Wave and waveless picking both work, slotting is decent, and the labor management add-on is actually useful, which isn't always true. The thing we've run into is that the seat-based licensing doesn't match how we work anymore. A lot of our supervisors log in once a week to check a report, and we're paying full freight for them."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Is that changing what you plan to buy going forward?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yeah, it is. We did a usage audit this year and found a big chunk of named users were basically dormant. [[P1]] That's not us leaving Palisade, to be clear, we're just right-sizing and pushing more of the casual reporting into our BI layer instead of the WMS front end."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do WMS seats typically run in the market?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Market-wise, I see cloud WMS named-user pricing anywhere from roughly a hundred and fifty to three hundred dollars per user per month, sometimes with a platform fee per site on top. Concurrent licensing is cheaper per head effectively but harder to negotiate. Some vendors are moving to per-transaction or per-order pricing, which I actually like for a seasonal business like ours. Our peak around the holidays is maybe two and a half times a normal month, so flat seat pricing hurts in the slow months."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does Palisade compare with other WMS options you've looked at?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Compared to the big suite players, Palisade is easier to configure and their support team actually answers. The tradeoff is depth on really complex stuff, like heavy kitting or multi-client 3PL features, which we don't need. At my previous company we were on a larger suite product and it took forever to change a pick rule. So for a retailer our size I'd put Palisade near the top, with the caveat that you should negotiate the licensing model hard up front."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk about the Novaro Robotics pilot. What problem were you trying to solve?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Labor, mostly. Our small-parcel pick zone is where we have the worst turnover and the hardest time staffing peak. Goods-to-person cuts the walking, so you get more picks per hour per person with less training. We wanted to know if it held up with our product mix, because home goods has a lot of awkward shapes, glassware, odd-sized boxes."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And how has it held up?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mixed but leaning positive. For the small, regular items, pick rates roughly doubled versus manual zone picking, which is in line with what the vendor said. For the awkward stuff, we just kept it out of the system, so you end up with a hybrid floor. The integration with Palisade took longer than planned, maybe six or eight weeks extra, mostly because of how tasks get released, not anything broken on either side."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What does a robotics deployment like that cost in market terms?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A lot of these vendors now offer robots-as-a-service, and the ranges I've seen are something like fifteen hundred to three thousand dollars per robot per month, depending on the robot type and the service level. If you buy outright, it's much more capital up front, plus software and maintenance. Then there's the infrastructure, racking, charging, network, which people underestimate. All in, the payback math for us looks like two to three years if utilization stays high, longer if it doesn't."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Are you planning to expand beyond the pilot?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Probably one more building over the next couple of years, not a full rollout. The finance case only works in the buildings with high e-commerce unit volume. For store replenishment, where we're moving full cases and pallets, the robots just don't buy us much. So I'd call it targeted expansion, not a big bet."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Turning to the 3PL side, how do you use Tidewell Logistics, and how did you pick them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "They handle overflow during peak and a couple of regions where it doesn't make sense for us to run a building. We picked them mainly for network coverage and because they were willing to integrate directly with our TMS rather than making us use their portal for everything. Service has been fine, honestly. Peak is always stressful with any 3PL, and they've been about as good as anyone."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do 3PL fees look like in the market for e-commerce fulfillment?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For e-commerce, pick-and-pack fees commonly run somewhere around two fifty to four dollars per order for a typical small order, plus per-item fees for extra units. Storage is usually per pallet per month, and for bulky home goods that's where the cost really adds up. A lot of 3PLs also have peak surcharges or minimums. So when we compare a 3PL against running our own building, it's really storage cost and labor flexibility we're trading off."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you see the software vendors moving into the 3PL's territory, or vice versa?"
+  },
+  {
+   "speaker": "expert",
+   "text": "A bit, yeah. The TMS vendors especially want to own more of the e-commerce order flow, not just freight. [[P2]] So that's the public direction, and I think it makes sense, because parcel and last-mile is where a lot of retailers are spending. I'm a little skeptical they'll get as deep as a real WMS, but some tighter order orchestration would help us."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you rank the four covered vendors on value for money today, how would you order them?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Freightline first, because the freight savings from better tendering paid for the subscription pretty quickly. Palisade second, it would be first if the licensing fit better. Tidewell third, solid but you're paying for flexibility, which is the point. Novaro last on pure value right now, only because the payback is still in progress, not because the tech disappoints."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are the biggest risks you're watching in this stack over the next year or two?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Integration sprawl is the big one. Every vendor wants to be the system of record for something, and the more that overlaps, the more reconciliation headaches we get. The second is pricing changes at renewal, especially vendors shifting to usage-based models in ways that look cheaper and turn out not to be. And on robotics, it's mostly whether utilization holds when volume softens."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: what advice would you give a peer retailer evaluating these categories now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Run demos with your own data, not the vendor's sample data, that alone filters out a lot. Get usage numbers before you sign seat-based contracts, because you'll overbuy otherwise. For robotics, pilot in one zone and be honest about which SKUs don't belong. And clean your master data before any switch, I can't say that enough."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and perspective."
+  }
+ ]
+}

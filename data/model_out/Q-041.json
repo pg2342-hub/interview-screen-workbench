@@ -1,0 +1,149 @@
+{
+ "id": "Q-041",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation will be recorded and published, and we'll stay on energy procurement at a market level, so please skip any confidential contract terms or personal details. To start, can you describe how your team buys electricity today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure, happy to do it. We're a cold storage operator, so power is our second-biggest cost after labor, and some months it's close. Most of our sites in deregulated markets buy retail supply from Voltera Energy Services, and a couple of newer sites came onto Amberline Power through an acquisition. On top of that we run GridSense for bill auditing, interval data, and running our supply RFPs."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does the load profile of a cold storage facility shape what you buy?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It shapes everything, honestly. Our refrigeration runs around the clock, so we have a very flat, very high baseload, which suppliers like because it's easy to hedge. The flip side is that demand charges can be a third of the bill at some sites, so the supply price only gets you so far. A warehouse full of frozen product can coast for a few hours, though, so we've started treating the building itself like a thermal battery."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "When you moved most sites to Voltera, what drove that choice?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mostly the ability to put multiple sites across different utility territories onto one master agreement with one invoice format. We ran an RFP with maybe five suppliers, and the price spread on the fixed products was narrow, within a few tenths of a cent. So it came down to billing quality and how flexible they'd be on block-and-index structures. Voltera was willing to let us fix a baseload block and float the rest, which fit our flat load really well."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Without naming contract specifics, what price ranges are you seeing for commercial supply right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "In the markets we're in, all-in fixed supply for a load like ours has been landing somewhere around seven to ten cents a kilowatt-hour, depending heavily on the zone and the term. Shorter terms have been a bit cheaper lately, which is kind of unusual. Block-and-index tends to come in a little under full fixed on average, but you're taking on the index risk for the floating portion. And that's supply only, delivery charges are on top and we can't shop those."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Where does GridSense fit relative to a traditional broker?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We used a broker for years, and the broker fee was baked into the rate, usually something like one to four mils per kWh. For a load our size that adds up fast, it can be a real number. GridSense charges a flat subscription instead, and for a mid-size portfolio like ours these platforms run in the low-to-mid five figures a year. So the math favored software once we had someone in-house who could actually run the RFPs."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How would you rate GridSense on the features you actually use?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The bill audit piece has paid for itself, it catches tariff misclassifications and meter errors we'd never spot manually. The RFP module is good, suppliers respond to it, which wasn't a given early on. Where it's weaker is demand-side stuff, it'll show you your peaks but doesn't really tell you what to do about them. [[P1]] But I'll keep my comments to what we see as a paying customer, because that's what matters for your readers."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Understood. How has the Amberline Power relationship compared with Voltera on the acquired sites?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Different flavor. Amberline owns generation, so their pricing on longer fixed terms has been pretty competitive, they seem comfortable going out three or four years. Their account service is a bit more, I'd say, corporate, slower to respond on billing questions. Voltera feels more nimble day to day but they're buying in the wholesale market like everyone else, so on long terms they don't always have the same edge."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you expect Amberline to become more or less competitive for commercial accounts like yours?"
+  },
+  {
+   "speaker": "expert",
+   "text": "More, I'd guess. [[P3]] That lines up with what we've noticed, their reps have been a lot more proactive this year about bidding on our sites, even ones they didn't win last cycle. If that translates into sharper pricing on multi-year deals, we'll take a harder look at consolidating some sites with them."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do you think about fixed versus index right now?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're mostly fixed on the baseload and taking a little index exposure on the margin. Cold storage has thin margins and our customers don't love pass-through surcharges, so budget certainty is worth a lot to us. I'd say we're maybe seventy, seventy-five percent hedged across the portfolio. Actually, a bit higher at the summer-peaking sites, closer to eighty-five."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How do your peers in the region approach this? Are they making similar choices?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I'd rather not get too specific on local comparisons. [[P2]] Speaking broadly, most mid-size industrial and cold chain operators I talk to at trade events are still using brokers, and the software shift is slower than vendors would like you to think."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thanks, I'll leave that kind of detail out and keep us at the market level. What's on your buying list for the next twelve to eighteen months?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Top of the list is some kind of load-shifting control, software that can pre-cool rooms ahead of peak windows and coast through them. We're piloting that at one site and the early numbers on demand charge savings look decent, maybe ten to fifteen percent on the demand portion. After that, we're evaluating battery storage at our two highest-demand sites, though the payback is still marginal without incentives. And we're looking at whether we want a renewable component in the next supply contract, because a few of our food customers are asking about it."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What are you planning to cut or consolidate?"
+  },
+  {
+   "speaker": "expert",
+   "text": "The last broker relationship we have, which covers a handful of smaller sites, will probably go at the next renewal. We'd move those into GridSense and run them in the same RFP cycle. We'll also likely drop a separate demand-response aggregator if the load-shifting pilot works, because we'd rather control the curtailment ourselves than get a call on a hot afternoon. That's not decided yet, though."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "On renewables, how are suppliers pricing green options for buyers your size?"
+  },
+  {
+   "speaker": "expert",
+   "text": "For straight renewable energy credits bundled into a retail contract, the premium has been fairly small, a fraction of a cent per kWh in most cases. A real off-site power purchase agreement is a different animal, we're too small to do one alone and the aggregated deals have a lot of complexity. Both Voltera and Amberline offer green products, Amberline leans on their own assets, Voltera tends to source credits. For our customers' purposes the credit-based approach is probably enough for now."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If you were advising a similar cold storage operator starting from scratch, what would you tell them about choosing between these vendors?"
+  },
+  {
+   "speaker": "expert",
+   "text": "First, get your interval data in order before you shop, because suppliers price a flat load better when they can see it's flat. Then decide whether you've got the internal bandwidth to run procurement; if you do, a platform like GridSense beats paying broker mils. On supply, I'd run both Voltera and Amberline in the same RFP, Voltera for flexibility on structured products, Amberline for longer fixed terms. And don't ignore the demand side, because that's where a lot of the money actually is."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How did your experience in paper manufacturing shape how you approach this?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Paper mills are huge, continuous loads too, so I came in already thinking about hedging a baseload and managing peaks. The difference is a mill often has onsite generation and a dedicated energy team, and in cold storage you're usually doing it with a much smaller staff. So I lean on software and on supplier structures that don't need constant babysitting. That was a bit of an adjustment, frankly."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Any concerns about supplier risk, like a retail supplier exiting a market or struggling financially?"
+  },
+  {
+   "speaker": "expert",
+   "text": "It's always in the back of my mind after the volatility of the past few years, when some smaller retailers just disappeared. That's partly why we stuck with larger, public suppliers like Voltera and Amberline, you can at least read their filings. We also make sure contracts have clear provisions for what happens if a supplier exits a utility territory. I wouldn't sign with a small private retailer just to save a tenth of a cent."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Last question: over the next couple of years, what's the biggest shift you expect in how mid-size operators buy energy?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I think procurement and load management merge into one job. Right now buying supply and managing demand are often separate vendors and separate people, and that won't last. Whichever vendor ties the two together well, whether it's a supplier or a software company, is going to win a lot of mid-market accounts. We'd certainly be interested."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thank you for your time and for keeping things at the market level."
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure thing, glad to help. Good luck with the study."
+  }
+ ]
+}

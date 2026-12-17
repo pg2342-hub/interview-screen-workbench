@@ -1,0 +1,149 @@
+{
+ "id": "Q-052",
+ "turns": [
+  {
+   "speaker": "interviewer",
+   "text": "Thanks for joining. This conversation will be published as part of our Real Estate and PropTech study, so please keep to your own experience and public or market-level information rather than confidential terms or personal details. Is that okay?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Yep, that works. I'll flag it if something's getting too close to the line, and you can do the same."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "To start, can you give a rough picture of the portfolio you oversee and the main technology systems your team runs day to day?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Sure. It's mostly suburban office and some flex industrial, a mix of multi-tenant buildings, a couple dozen sites in the region. Day to day the big three are access control, leasing and tenant workflow, and then building operations, meaning work orders, preventive maintenance and some energy monitoring. Around that there's accounting, which corporate owns, and a long tail of point tools the site teams picked up over the years. Part of my job lately has been trimming that tail."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's start with access control. What do you use today, and how did that decision get made?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We're on Doorway Systems for most of the portfolio: card and mobile credentials, plus smart locks on suites and some amenity spaces. It was a bake-off, honestly, three vendors, and Doorway won mostly on reliability and the fact that their mobile credential actually worked on older readers without us ripping everything out. Price was a factor, but not the deciding one. The deciding one was that our engineers didn't hate it, which, if you've managed buildings, you know matters a lot."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How does pricing generally work in access control for a portfolio like yours? Market ranges are what's most useful here."
+  },
+  {
+   "speaker": "expert",
+   "text": "It's a bit all over the place, depending on whether you're buying hardware, software or both. [[P4]] On top of that there's usually a per-door or per-credential software fee, and that's where costs creep, because every new amenity room or suite lock adds to it. Hardware refresh is the other big lump. Readers and controllers on a mid-size building can run into the tens of thousands if you're doing a full swap, less if you can reuse wiring."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "And how does your own spend sit relative to that market picture?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I'd say we did fine on it. [[P2]] That said, we push hard on every renewal, so I wouldn't read it as us being special."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Thanks. I can't take contract-specific terms, so let's keep pricing at the market-range level. Moving to leasing: what's your setup there?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Fair enough. On leasing we use LeaseLoop for pipeline tracking, tour scheduling and some of the tenant onboarding. Before that it was, I'm not exaggerating, spreadsheets and a shared inbox at a lot of sites. LeaseLoop's strength is that brokers will actually use it. The broker portal is simple enough that outside brokers log in without us chasing them, and that was the problem we were really trying to solve."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What were the alternatives you looked at, and where does LeaseLoop fall short?"
+  },
+  {
+   "speaker": "expert",
+   "text": "We looked at a couple of the bigger leasing suites, but they were built more for multifamily or for very large office owners, and they felt heavy for us. Where LeaseLoop falls short is reporting. The canned reports are fine, but anything custom, like rolling up pipeline by submarket against budget, still ends up exported to a spreadsheet. Their integration with accounting is also kind of one-directional. I'd call it a good product for a mid-size manager, not yet a platform."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What do mid-size managers typically pay for leasing software in that category?"
+  },
+  {
+   "speaker": "expert",
+   "text": "From what I've seen across peers, it's usually priced per property or per square foot under management, with tiers. For a portfolio our size you're probably talking low-to-mid five figures a year all in, maybe higher if you add the marketing modules. The bigger suites can easily be double that once you count implementation. Implementation is the hidden cost, actually. Data migration from old spreadsheets took us longer than the software rollout itself."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Let's talk building operations. Where does Canopy Building OS fit for you?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Canopy is our newest one, and it's mostly at a handful of the larger buildings right now. It handles work orders, preventive maintenance schedules and tenant service requests, and it can pull in some equipment data for energy monitoring. The engineers like the mobile app, which, again, is half the battle. We're still in the phase of seeing whether it earns a portfolio-wide rollout or stays at the bigger sites."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What would decide that rollout?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Two things, mainly. First is whether we can show fewer reactive work orders, because if preventive maintenance is actually getting done, emergency calls should drop, and that's something ownership understands. Second is the energy piece. Some of our owners have sustainability reporting asks now, and if Canopy can feed that without a separate tool, that's a real consolidation win. If it ends up being just a nicer work order app, it's harder to justify at the small buildings."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Looking at the next twelve to eighteen months across all three areas, what are you planning to add, expand or cut?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Expand on Canopy if the pilot numbers hold, probably keep LeaseLoop flat, and trim access control. [[P1]] We're not leaving the platform. We're just right-sizing what we actually use."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Why the smart locks specifically?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Honestly, we over-deployed. A few years ago the thinking was every suite and every closet gets a connected lock, and in practice a bunch of those doors get opened twice a month. Some of them are in vacant suites, and some tenants asked for plain keyed locks back. So we audited usage, and a chunk of licenses are basically paying for doors nobody manages through the app. The high-traffic stuff, main entries, amenity spaces, stays connected."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "Do you see Doorway Systems under pricing pressure from competitors in your market, or is switching just too costly?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Switching is a pain, mostly hardware and retraining, so there's inertia working in their favor. But they're also pretty disciplined on price around here, from what I can tell. [[P3]] So my leverage is more on volume, meaning how many licenses I carry, than on squeezing the rate. Competitors do come knocking with aggressive first-year offers, but the total cost over five years usually isn't that different once you count the hardware."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "How well do these three systems work together today?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Better than they used to, not as well as the sales decks say. Doorway and Canopy talk to each other in a basic way. A tenant move-in can trigger credential setup, and an access fault can open a work order. LeaseLoop to the others is mostly manual still, so when a lease is signed, someone kicks off the move-in steps by hand. If one of these vendors nailed that lease-to-access-to-operations handoff, that'd be a real selling point for managers like us."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "You were previously at Harborview REIT. How does the buying process differ between a REIT and a third-party manager?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Pretty different. At a REIT, the owner and operator are the same entity, so technology decisions get made centrally, with bigger budgets and longer evaluation cycles, and the payback math is about asset value over years. As a third-party manager, we're often spending against owner budgets, and every owner has opinions. So we gravitate toward tools that are easy to justify building by building, with per-site pricing and quick wins. It also means we can't standardize as hard as a REIT can, which is part of why the tool sprawl happened."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "What adoption trends are you seeing among peer managers in the region?"
+  },
+  {
+   "speaker": "expert",
+   "text": "Mobile credentials are basically table stakes now for anything Class A or B. Tenants expect it, and brokers bring it up on tours. Building operations software is where the growth is, I think. A lot of peers are still on paper or a basic ticketing tool and are just starting to look at something like Canopy. Leasing software is more mature, and people are consolidating rather than adding. The other trend, honestly, is everyone auditing seat and license counts like we're doing, because budgets got tighter."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "If an investor or operator reading this wanted one takeaway about where spend is heading, what would it be?"
+  },
+  {
+   "speaker": "expert",
+   "text": "I'd say spend is shifting from coverage to utilization. Three or four years ago the pitch was to connect everything, and now owners want to see that what's connected actually gets used and saves labor. Vendors that can prove that with data, and price in a way that flexes down when a building is half vacant, will keep the accounts. The ones that just count doors and seats are going to see the kind of trimming we're doing."
+  },
+  {
+   "speaker": "interviewer",
+   "text": "That's very helpful. Thanks for your time and for keeping things at the market level."
+  },
+  {
+   "speaker": "expert",
+   "text": "Happy to. Good luck with the study."
+  }
+ ]
+}
