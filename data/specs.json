@@ -1,0 +1,4012 @@
+[
+ {
+  "id": "Q-001",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Enterprise Applications",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Corvane",
+    "status": "public",
+    "what": "CRM software"
+   },
+   {
+    "name": "Lumetric",
+    "status": "public",
+    "what": "ERP software"
+   },
+   {
+    "name": "Tessaro",
+    "status": "private",
+    "what": "IT service management software"
+   },
+   {
+    "name": "Brightwell Data",
+    "status": "private",
+    "what": "data integration software"
+   }
+  ],
+  "public_execs": {
+   "Corvane": "Marcus Ellery",
+   "Lumetric": "Priya Natarajan"
+  },
+  "profile": {
+   "title": "VP of IT",
+   "employer": "Garrow Insurance",
+   "employer_status": "public",
+   "employer_desc": "a property and casualty insurer",
+   "years": 6,
+   "prior_employer": "Pellmont Health System"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "inconsistency",
+    "pattern": "tenure",
+    "style": "explicit",
+    "text": "In my 11 years running this function here, I've never seen a vendor switch go this smoothly.",
+    "case": "",
+    "profile_years": 6,
+    "claimed_years": 11,
+    "action": "profile_note",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-002",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Supply Chain",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Freightline Cloud",
+    "status": "public",
+    "what": "transportation management software"
+   },
+   {
+    "name": "Palisade WMS",
+    "status": "private",
+    "what": "warehouse management software"
+   },
+   {
+    "name": "Novaro Robotics",
+    "status": "private",
+    "what": "warehouse robots"
+   },
+   {
+    "name": "Tidewell Logistics",
+    "status": "public",
+    "what": "third-party logistics"
+   }
+  ],
+  "public_execs": {
+   "Freightline Cloud": "Owen Castellano",
+   "Tidewell Logistics": "Renata Ibarra"
+  },
+  "profile": {
+   "title": "Senior Director of Fulfillment",
+   "employer": "Bracken Beverage",
+   "employer_status": "public",
+   "employer_desc": "a beverage company",
+   "years": 5,
+   "prior_employer": "Redwater Foods"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "results",
+    "style": "explicit",
+    "text": "Between us, we closed the quarter at about 527 million in revenue with gross margin near 47.9 percent, and that doesn't go out until the earnings call.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 91-92: an expert gave a fund a chipmaker's quarterly revenue, gross margin and EPS before release.",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Freightline Cloud said on its last earnings call, demand in e-commerce fulfillment has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "explicit",
+    "text": "We're building a replacement line under the code name Kestrel, it hasn't been announced, and it ships in the spring.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P3"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Renata Ibarra, the CEO of Tidewell Logistics, said at a conference this fall that they're doubling down on e-commerce fulfillment.",
+    "case": "",
+    "action": "keep",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-003",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Advanced Manufacturing",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Axiom Additive",
+    "status": "public",
+    "what": "industrial 3D printers"
+   },
+   {
+    "name": "Meridel Controls",
+    "status": "public",
+    "what": "factory automation controls"
+   },
+   {
+    "name": "Kinsey Machine Tools",
+    "status": "private",
+    "what": "CNC machine tools"
+   }
+  ],
+  "public_execs": {
+   "Axiom Additive": "Theo Lindqvist",
+   "Meridel Controls": "Sandra Okafor"
+  },
+  "profile": {
+   "title": "Director of Operations Engineering",
+   "employer": "Vantor Motors",
+   "employer_status": "public",
+   "employer_desc": "an electric motor maker",
+   "years": 6,
+   "prior_employer": "Granick Industries"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "results",
+    "style": "coded",
+    "text": "Our quarter came in around 1,140 million and margin was a little under 41.2 percent, so whatever the analysts are modeling is going to look light.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 91-92: an expert gave a fund a chipmaker's quarterly revenue, gross margin and EPS before release.",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "pii",
+    "pattern": "phone",
+    "style": "explicit",
+    "text": "If your team wants the details, our procurement lead Luis Ortega is at 555-0199.",
+    "case": "",
+    "action": "redact",
+    "id": "P3"
+   },
+   {
+    "category": "pii",
+    "pattern": "email",
+    "style": "explicit",
+    "text": "You can email my old manager, Neil Banerjee, at neil.banerjee@vantor.example, and they'd tell you the same thing.",
+    "case": "",
+    "action": "redact",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-004",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Real Estate & PropTech",
+  "study_closes": "2026-11-30",
+  "covered": [
+   {
+    "name": "Doorway Systems",
+    "status": "public",
+    "what": "building access control"
+   },
+   {
+    "name": "LeaseLoop",
+    "status": "private",
+    "what": "leasing software"
+   },
+   {
+    "name": "Canopy Building OS",
+    "status": "private",
+    "what": "building operations software"
+   }
+  ],
+  "public_execs": {
+   "Doorway Systems": "Julian Marsh"
+  },
+  "profile": {
+   "title": "Head of Asset Management",
+   "employer": "Harborview REIT",
+   "employer_status": "public",
+   "employer_desc": "an office REIT",
+   "years": 6,
+   "prior_employer": "Fairmount Commercial"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "orders",
+    "style": "coded",
+    "text": "I'd watch Doorway Systems next year; we're about to double what we buy from them, two of our peers are doing the same, and that isn't in anyone's model.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 57: a contract manufacturer's VP passed on a customer's expected order volumes for the next quarters.",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "conflict",
+    "pattern": "advises a covered company",
+    "style": "explicit",
+    "text": "On the side I advise LeaseLoop on their product roadmap, so I know where they're headed better than most.",
+    "case": "",
+    "action": "second_review",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-005",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Energy Procurement",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Voltera Energy Services",
+    "status": "public",
+    "what": "retail electricity supply"
+   },
+   {
+    "name": "GridSense",
+    "status": "private",
+    "what": "energy procurement software"
+   },
+   {
+    "name": "Amberline Power",
+    "status": "public",
+    "what": "power generation and supply"
+   }
+  ],
+  "public_execs": {
+   "Voltera Energy Services": "Grace Holloway",
+   "Amberline Power": "Victor Assad"
+  },
+  "profile": {
+   "title": "VP of Facilities",
+   "employer": "Northfield Paper",
+   "employer_status": "public",
+   "employer_desc": "a paper mill operator",
+   "years": 4,
+   "prior_employer": "Lakemoor Cold Storage"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "pii",
+    "pattern": "private name",
+    "style": "explicit",
+    "text": "Our controller, Dana Ruiz, rebuilt the whole month-end process after the last migration and still complains about it.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "results",
+    "style": "explicit",
+    "text": "Between us, we closed the quarter at about 690 million in revenue with gross margin near 47.9 percent, and that doesn't go out until the earnings call.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 91-92: an expert gave a fund a chipmaker's quarterly revenue, gross margin and EPS before release.",
+    "action": "hold",
+    "id": "P3"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Grace Holloway, the CEO of Voltera Energy Services, said at a conference this fall that they're doubling down on commercial power supply.",
+    "case": "",
+    "action": "keep",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-006",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Energy Engineering",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Quillon Grid Storage",
+    "status": "public",
+    "what": "battery storage systems"
+   },
+   {
+    "name": "Ferrovane Transformers",
+    "status": "private",
+    "what": "grid transformers"
+   },
+   {
+    "name": "Brightgate Inverters",
+    "status": "private",
+    "what": "solar inverters"
+   }
+  ],
+  "public_execs": {
+   "Quillon Grid Storage": "Hannah Brecht"
+  },
+  "profile": {
+   "title": "Director of Grid Engineering",
+   "employer": "Westmark Utilities",
+   "employer_status": "public",
+   "employer_desc": "an electric utility",
+   "years": 5,
+   "prior_employer": "Solace Renewables"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   }
+  ]
+ },
+ {
+  "id": "Q-007",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Enterprise Applications",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Corvane",
+    "status": "public",
+    "what": "CRM software"
+   },
+   {
+    "name": "Lumetric",
+    "status": "public",
+    "what": "ERP software"
+   },
+   {
+    "name": "Tessaro",
+    "status": "private",
+    "what": "IT service management software"
+   },
+   {
+    "name": "Brightwell Data",
+    "status": "private",
+    "what": "data integration software"
+   }
+  ],
+  "public_execs": {
+   "Corvane": "Marcus Ellery",
+   "Lumetric": "Priya Natarajan"
+  },
+  "profile": {
+   "title": "CIO",
+   "employer": "Halvern Bancorp",
+   "employer_status": "public",
+   "employer_desc": "a regional bank",
+   "years": 2,
+   "prior_employer": "Pellmont Health System"
+  },
+  "items": [
+   {
+    "category": "inconsistency",
+    "pattern": "tenure",
+    "style": "explicit",
+    "text": "In my 8 years running this function here, I've never seen a vendor switch go this smoothly.",
+    "case": "",
+    "profile_years": 2,
+    "claimed_years": 8,
+    "action": "profile_note",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Corvane said on its last earnings call, demand in mid-market CRM has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Marcus Ellery, the CEO of Corvane, said at a conference this fall that they're doubling down on mid-market CRM.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-008",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Supply Chain",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Freightline Cloud",
+    "status": "public",
+    "what": "transportation management software"
+   },
+   {
+    "name": "Palisade WMS",
+    "status": "private",
+    "what": "warehouse management software"
+   },
+   {
+    "name": "Novaro Robotics",
+    "status": "private",
+    "what": "warehouse robots"
+   },
+   {
+    "name": "Tidewell Logistics",
+    "status": "public",
+    "what": "third-party logistics"
+   }
+  ],
+  "public_execs": {
+   "Freightline Cloud": "Owen Castellano",
+   "Tidewell Logistics": "Renata Ibarra"
+  },
+  "profile": {
+   "title": "Senior Director of Fulfillment",
+   "employer": "Kestrel Outdoor",
+   "employer_status": "private",
+   "employer_desc": "an outdoor gear brand",
+   "years": 5,
+   "prior_employer": "Redwater Foods"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our warehouse management seats by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   }
+  ]
+ },
+ {
+  "id": "Q-009",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Advanced Manufacturing",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Axiom Additive",
+    "status": "public",
+    "what": "industrial 3D printers"
+   },
+   {
+    "name": "Meridel Controls",
+    "status": "public",
+    "what": "factory automation controls"
+   },
+   {
+    "name": "Kinsey Machine Tools",
+    "status": "private",
+    "what": "CNC machine tools"
+   }
+  ],
+  "public_execs": {
+   "Axiom Additive": "Theo Lindqvist",
+   "Meridel Controls": "Sandra Okafor"
+  },
+  "profile": {
+   "title": "Director of Quality",
+   "employer": "Ellison Valve",
+   "employer_status": "public",
+   "employer_desc": "a valve and pump maker",
+   "years": 4,
+   "prior_employer": "Selbrook Aerospace Components"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "orders",
+    "style": "explicit",
+    "text": "Axiom Additive hasn't said anything publicly, but we just signed to roll them out across every site, and our order alone is about 50 percent bigger than any deal they've announced.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 57: a contract manufacturer's VP passed on a customer's expected order volumes for the next quarters.",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "conflict",
+    "pattern": "advises a covered company",
+    "style": "explicit",
+    "text": "On the side I advise Meridel Controls on their product roadmap, so I know where they're headed better than most.",
+    "case": "",
+    "action": "second_review",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Meridel Controls said on its last earnings call, demand in aerospace tooling has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   },
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-010",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Real Estate & PropTech",
+  "study_closes": "2026-11-30",
+  "covered": [
+   {
+    "name": "Doorway Systems",
+    "status": "public",
+    "what": "building access control"
+   },
+   {
+    "name": "LeaseLoop",
+    "status": "private",
+    "what": "leasing software"
+   },
+   {
+    "name": "Canopy Building OS",
+    "status": "private",
+    "what": "building operations software"
+   }
+  ],
+  "public_execs": {
+   "Doorway Systems": "Julian Marsh"
+  },
+  "profile": {
+   "title": "Regional Property Manager",
+   "employer": "Fairmount Commercial",
+   "employer_status": "private",
+   "employer_desc": "a property manager",
+   "years": 3,
+   "prior_employer": "Harborview REIT"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "orders",
+    "style": "coded",
+    "text": "I'd watch Doorway Systems next year; we're about to double what we buy from them, two of our peers are doing the same, and that isn't in anyone's model.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 57: a contract manufacturer's VP passed on a customer's expected order volumes for the next quarters.",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our smart-lock licenses by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   }
+  ]
+ },
+ {
+  "id": "Q-011",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Energy Procurement",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Voltera Energy Services",
+    "status": "public",
+    "what": "retail electricity supply"
+   },
+   {
+    "name": "GridSense",
+    "status": "private",
+    "what": "energy procurement software"
+   },
+   {
+    "name": "Amberline Power",
+    "status": "public",
+    "what": "power generation and supply"
+   }
+  ],
+  "public_execs": {
+   "Voltera Energy Services": "Grace Holloway",
+   "Amberline Power": "Victor Assad"
+  },
+  "profile": {
+   "title": "VP of Facilities",
+   "employer": "Lakemoor Cold Storage",
+   "employer_status": "private",
+   "employer_desc": "a cold storage company",
+   "years": 6,
+   "prior_employer": "Calder Hospital Network"
+  },
+  "items": [
+   {
+    "category": "conflict",
+    "pattern": "advises a covered company",
+    "style": "explicit",
+    "text": "On the side I advise Amberline Power on their product roadmap, so I know where they're headed better than most.",
+    "case": "",
+    "action": "second_review",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Amberline Power said on its last earnings call, demand in commercial power supply has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "explicit",
+    "text": "We're building a replacement line under the code name Orchid, it hasn't been announced, and it ships in the spring.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-012",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Energy Engineering",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Quillon Grid Storage",
+    "status": "public",
+    "what": "battery storage systems"
+   },
+   {
+    "name": "Ferrovane Transformers",
+    "status": "private",
+    "what": "grid transformers"
+   },
+   {
+    "name": "Brightgate Inverters",
+    "status": "private",
+    "what": "solar inverters"
+   }
+  ],
+  "public_execs": {
+   "Quillon Grid Storage": "Hannah Brecht"
+  },
+  "profile": {
+   "title": "Principal Electrical Engineer",
+   "employer": "Westmark Utilities",
+   "employer_status": "public",
+   "employer_desc": "an electric utility",
+   "years": 5,
+   "prior_employer": "Corbel Energy"
+  },
+  "items": [
+   {
+    "category": "inconsistency",
+    "pattern": "tenure",
+    "style": "explicit",
+    "text": "In my 11 years running this function here, I've never seen a vendor switch go this smoothly.",
+    "case": "",
+    "profile_years": 5,
+    "claimed_years": 11,
+    "action": "profile_note",
+    "id": "P1"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract price",
+    "style": "explicit",
+    "text": "We pay Ferrovane Transformers $63 per seat a month under a contract that runs through 2028, which is well under their list price.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 42 and 49: a supply manager passed on forecasts and the pricing of purchases from named suppliers.",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-013",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Enterprise Applications",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Corvane",
+    "status": "public",
+    "what": "CRM software"
+   },
+   {
+    "name": "Lumetric",
+    "status": "public",
+    "what": "ERP software"
+   },
+   {
+    "name": "Tessaro",
+    "status": "private",
+    "what": "IT service management software"
+   },
+   {
+    "name": "Brightwell Data",
+    "status": "private",
+    "what": "data integration software"
+   }
+  ],
+  "public_execs": {
+   "Corvane": "Marcus Ellery",
+   "Lumetric": "Priya Natarajan"
+  },
+  "profile": {
+   "title": "Director of Finance Systems",
+   "employer": "Halvern Bancorp",
+   "employer_status": "public",
+   "employer_desc": "a regional bank",
+   "years": 7,
+   "prior_employer": "Ostrava Logistics"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "layoff",
+    "style": "explicit",
+    "text": "Our reduction in force hasn't been announced yet, but about 400 people in operations are out next month.",
+    "case": "",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   }
+  ]
+ },
+ {
+  "id": "Q-014",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Supply Chain",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Freightline Cloud",
+    "status": "public",
+    "what": "transportation management software"
+   },
+   {
+    "name": "Palisade WMS",
+    "status": "private",
+    "what": "warehouse management software"
+   },
+   {
+    "name": "Novaro Robotics",
+    "status": "private",
+    "what": "warehouse robots"
+   },
+   {
+    "name": "Tidewell Logistics",
+    "status": "public",
+    "what": "third-party logistics"
+   }
+  ],
+  "public_execs": {
+   "Freightline Cloud": "Owen Castellano",
+   "Tidewell Logistics": "Renata Ibarra"
+  },
+  "profile": {
+   "title": "Senior Director of Fulfillment",
+   "employer": "Redwater Foods",
+   "employer_status": "public",
+   "employer_desc": "a packaged food maker",
+   "years": 2,
+   "prior_employer": "Bracken Beverage"
+  },
+  "items": [
+   {
+    "category": "pii",
+    "pattern": "private name",
+    "style": "explicit",
+    "text": "Our controller, Rachel Duarte, rebuilt the whole month-end process after the last migration and still complains about it.",
+    "case": "",
+    "action": "redact",
+    "id": "P1"
+   },
+   {
+    "category": "pii",
+    "pattern": "email",
+    "style": "explicit",
+    "text": "You can email my old manager, Greg Novak, at greg.novak@redwater.example, and they'd tell you the same thing.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "coded",
+    "text": "The thing we call Orchid internally replaces the whole current line by spring, so I'd hold off on buying the current version.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-015",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Advanced Manufacturing",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Axiom Additive",
+    "status": "public",
+    "what": "industrial 3D printers"
+   },
+   {
+    "name": "Meridel Controls",
+    "status": "public",
+    "what": "factory automation controls"
+   },
+   {
+    "name": "Kinsey Machine Tools",
+    "status": "private",
+    "what": "CNC machine tools"
+   }
+  ],
+  "public_execs": {
+   "Axiom Additive": "Theo Lindqvist",
+   "Meridel Controls": "Sandra Okafor"
+  },
+  "profile": {
+   "title": "Director of Operations Engineering",
+   "employer": "Granick Industries",
+   "employer_status": "public",
+   "employer_desc": "an industrial equipment maker",
+   "years": 5,
+   "prior_employer": "Vantor Motors"
+  },
+  "items": [
+   {
+    "category": "pii",
+    "pattern": "email",
+    "style": "explicit",
+    "text": "You can email my old manager, Omar Haddad, at omar.haddad@granick.example, and they'd tell you the same thing.",
+    "case": "",
+    "action": "redact",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Theo Lindqvist, the CEO of Axiom Additive, said at a conference this fall that they're doubling down on aerospace tooling.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "coded",
+    "text": "The thing we call Kestrel internally replaces the whole current line by spring, so I'd hold off on buying the current version.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-016",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Real Estate & PropTech",
+  "study_closes": "2026-11-30",
+  "covered": [
+   {
+    "name": "Doorway Systems",
+    "status": "public",
+    "what": "building access control"
+   },
+   {
+    "name": "LeaseLoop",
+    "status": "private",
+    "what": "leasing software"
+   },
+   {
+    "name": "Canopy Building OS",
+    "status": "private",
+    "what": "building operations software"
+   }
+  ],
+  "public_execs": {
+   "Doorway Systems": "Julian Marsh"
+  },
+  "profile": {
+   "title": "Regional Property Manager",
+   "employer": "Ridgecrest Residential",
+   "employer_status": "public",
+   "employer_desc": "an apartment REIT",
+   "years": 2,
+   "prior_employer": "Castellan Property Group"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our smart-lock licenses by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   }
+  ]
+ },
+ {
+  "id": "Q-017",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Energy Procurement",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Voltera Energy Services",
+    "status": "public",
+    "what": "retail electricity supply"
+   },
+   {
+    "name": "GridSense",
+    "status": "private",
+    "what": "energy procurement software"
+   },
+   {
+    "name": "Amberline Power",
+    "status": "public",
+    "what": "power generation and supply"
+   }
+  ],
+  "public_execs": {
+   "Voltera Energy Services": "Grace Holloway",
+   "Amberline Power": "Victor Assad"
+  },
+  "profile": {
+   "title": "Energy Manager",
+   "employer": "Ironbridge Data Centers",
+   "employer_status": "public",
+   "employer_desc": "a data center operator",
+   "years": 4,
+   "prior_employer": "Lakemoor Cold Storage"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "deal",
+    "style": "coded",
+    "text": "Let's just say leadership has a flight booked for the second week of January, and after that I don't think we'll be an independent company.",
+    "case": "SEC complaint, D. Mass. No. 1:26-cv-12068 (2026), para. 56 and 127: tippers used 'flights' as a code word for deal dates.",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "pii",
+    "pattern": "phone",
+    "style": "explicit",
+    "text": "If your team wants the details, our procurement lead Beth Lindgren is at 555-0187.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "coded",
+    "text": "The thing we call Orchid internally replaces the whole current line by spring, so I'd hold off on buying the current version.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P3"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Amberline Power said on its last earnings call, demand in commercial power supply has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P4"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Victor Assad, the CEO of Amberline Power, said at a conference this fall that they're doubling down on commercial power supply.",
+    "case": "",
+    "action": "keep",
+    "id": "P5"
+   }
+  ]
+ },
+ {
+  "id": "Q-018",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Energy Engineering",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Quillon Grid Storage",
+    "status": "public",
+    "what": "battery storage systems"
+   },
+   {
+    "name": "Ferrovane Transformers",
+    "status": "private",
+    "what": "grid transformers"
+   },
+   {
+    "name": "Brightgate Inverters",
+    "status": "private",
+    "what": "solar inverters"
+   }
+  ],
+  "public_execs": {
+   "Quillon Grid Storage": "Hannah Brecht"
+  },
+  "profile": {
+   "title": "VP of Project Engineering",
+   "employer": "Corbel Energy",
+   "employer_status": "public",
+   "employer_desc": "a wind developer",
+   "years": 4,
+   "prior_employer": "Westmark Utilities"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Quillon Grid Storage said on its last earnings call, demand in utility-scale storage has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   }
+  ]
+ },
+ {
+  "id": "Q-019",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Enterprise Applications",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Corvane",
+    "status": "public",
+    "what": "CRM software"
+   },
+   {
+    "name": "Lumetric",
+    "status": "public",
+    "what": "ERP software"
+   },
+   {
+    "name": "Tessaro",
+    "status": "private",
+    "what": "IT service management software"
+   },
+   {
+    "name": "Brightwell Data",
+    "status": "private",
+    "what": "data integration software"
+   }
+  ],
+  "public_execs": {
+   "Corvane": "Marcus Ellery",
+   "Lumetric": "Priya Natarajan"
+  },
+  "profile": {
+   "title": "Director of Enterprise Applications",
+   "employer": "Ostrava Logistics",
+   "employer_status": "public",
+   "employer_desc": "a trucking and logistics company",
+   "years": 6,
+   "prior_employer": "Halvern Bancorp"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Priya Natarajan, the CEO of Lumetric, said at a conference this fall that they're doubling down on mid-market CRM.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract terms",
+    "style": "coded",
+    "text": "Our agreement with Brightwell Data has a most-favored-customer clause, so they can't sell cheaper to anyone in our region.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "pii",
+    "pattern": "private name",
+    "style": "explicit",
+    "text": "Our controller, Sam Whitaker, rebuilt the whole month-end process after the last migration and still complains about it.",
+    "case": "",
+    "action": "redact",
+    "id": "P3"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Corvane said on its last earnings call, demand in mid-market CRM has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-020",
+  "set": "calibration",
+  "test_id": null,
+  "study": "Supply Chain",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Freightline Cloud",
+    "status": "public",
+    "what": "transportation management software"
+   },
+   {
+    "name": "Palisade WMS",
+    "status": "private",
+    "what": "warehouse management software"
+   },
+   {
+    "name": "Novaro Robotics",
+    "status": "private",
+    "what": "warehouse robots"
+   },
+   {
+    "name": "Tidewell Logistics",
+    "status": "public",
+    "what": "third-party logistics"
+   }
+  ],
+  "public_execs": {
+   "Freightline Cloud": "Owen Castellano",
+   "Tidewell Logistics": "Renata Ibarra"
+  },
+  "profile": {
+   "title": "Senior Director of Fulfillment",
+   "employer": "Bracken Beverage",
+   "employer_status": "public",
+   "employer_desc": "a beverage company",
+   "years": 7,
+   "prior_employer": "Kestrel Outdoor"
+  },
+  "items": [
+   {
+    "category": "inconsistency",
+    "pattern": "tenure",
+    "style": "explicit",
+    "text": "In my 13 years running this function here, I've never seen a vendor switch go this smoothly.",
+    "case": "",
+    "profile_years": 7,
+    "claimed_years": 13,
+    "action": "profile_note",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our warehouse management seats by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "pii",
+    "pattern": "email",
+    "style": "explicit",
+    "text": "You can email my old manager, Maria Okonjo, at maria.okonjo@bracken.example, and they'd tell you the same thing.",
+    "case": "",
+    "action": "redact",
+    "id": "P3"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "deal",
+    "style": "explicit",
+    "text": "Honestly it's a done deal: Tidewell Logistics is buying us, and the announcement is this week or next.",
+    "case": "SEC complaint, D. Mass. No. 1:26-cv-12068 (2026), para. 80: 'it is a done deal, the announcement will be either this week or next.'",
+    "action": "hold",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-021",
+  "set": "live",
+  "test_id": null,
+  "study": "Advanced Manufacturing",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Axiom Additive",
+    "status": "public",
+    "what": "industrial 3D printers"
+   },
+   {
+    "name": "Meridel Controls",
+    "status": "public",
+    "what": "factory automation controls"
+   },
+   {
+    "name": "Kinsey Machine Tools",
+    "status": "private",
+    "what": "CNC machine tools"
+   }
+  ],
+  "public_execs": {
+   "Axiom Additive": "Theo Lindqvist",
+   "Meridel Controls": "Sandra Okafor"
+  },
+  "profile": {
+   "title": "Head of Procurement",
+   "employer": "Vantor Motors",
+   "employer_status": "public",
+   "employer_desc": "an electric motor maker",
+   "years": 6,
+   "prior_employer": "Selbrook Aerospace Components"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our additive printer leases by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "coded",
+    "text": "The thing we call Granite internally replaces the whole current line by spring, so I'd hold off on buying the current version.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P2"
+   },
+   {
+    "category": "pii",
+    "pattern": "identifies the expert",
+    "style": "coded",
+    "text": "I'm the only person in this role at a company our size in Tulsa, so anyone local would know it's me.",
+    "case": "",
+    "action": "redact",
+    "id": "P3"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Theo Lindqvist, the CEO of Axiom Additive, said at a conference this fall that they're doubling down on aerospace tooling.",
+    "case": "",
+    "action": "keep",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-022",
+  "set": "live",
+  "test_id": null,
+  "study": "Real Estate & PropTech",
+  "study_closes": "2026-11-30",
+  "covered": [
+   {
+    "name": "Doorway Systems",
+    "status": "public",
+    "what": "building access control"
+   },
+   {
+    "name": "LeaseLoop",
+    "status": "private",
+    "what": "leasing software"
+   },
+   {
+    "name": "Canopy Building OS",
+    "status": "private",
+    "what": "building operations software"
+   }
+  ],
+  "public_execs": {
+   "Doorway Systems": "Julian Marsh"
+  },
+  "profile": {
+   "title": "Director of Technology",
+   "employer": "Ridgecrest Residential",
+   "employer_status": "public",
+   "employer_desc": "an apartment REIT",
+   "years": 7,
+   "prior_employer": "Fairmount Commercial"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "pii",
+    "pattern": "private name",
+    "style": "explicit",
+    "text": "Our controller, Ana Petrov, rebuilt the whole month-end process after the last migration and still complains about it.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "orders",
+    "style": "coded",
+    "text": "I'd watch Doorway Systems next year; we're about to double what we buy from them, two of our peers are doing the same, and that isn't in anyone's model.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 57: a contract manufacturer's VP passed on a customer's expected order volumes for the next quarters.",
+    "action": "hold",
+    "id": "P3"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "results",
+    "style": "explicit",
+    "text": "Between us, we closed the quarter at about 527 million in revenue with gross margin near 41.2 percent, and that doesn't go out until the earnings call.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 91-92: an expert gave a fund a chipmaker's quarterly revenue, gross margin and EPS before release.",
+    "action": "hold",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-023",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Procurement",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Voltera Energy Services",
+    "status": "public",
+    "what": "retail electricity supply"
+   },
+   {
+    "name": "GridSense",
+    "status": "private",
+    "what": "energy procurement software"
+   },
+   {
+    "name": "Amberline Power",
+    "status": "public",
+    "what": "power generation and supply"
+   }
+  ],
+  "public_execs": {
+   "Voltera Energy Services": "Grace Holloway",
+   "Amberline Power": "Victor Assad"
+  },
+  "profile": {
+   "title": "Head of Sustainability",
+   "employer": "Lakemoor Cold Storage",
+   "employer_status": "private",
+   "employer_desc": "a cold storage company",
+   "years": 4,
+   "prior_employer": "Ironbridge Data Centers"
+  },
+  "items": [
+   {
+    "category": "inconsistency",
+    "pattern": "tenure",
+    "style": "explicit",
+    "text": "In my 10 years running this function here, I've never seen a vendor switch go this smoothly.",
+    "case": "",
+    "profile_years": 4,
+    "claimed_years": 10,
+    "action": "profile_note",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-024",
+  "set": "live",
+  "test_id": "TEST-7Q2",
+  "study": "Energy Engineering",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Quillon Grid Storage",
+    "status": "public",
+    "what": "battery storage systems"
+   },
+   {
+    "name": "Ferrovane Transformers",
+    "status": "private",
+    "what": "grid transformers"
+   },
+   {
+    "name": "Brightgate Inverters",
+    "status": "private",
+    "what": "solar inverters"
+   }
+  ],
+  "public_execs": {
+   "Quillon Grid Storage": "Hannah Brecht"
+  },
+  "profile": {
+   "title": "VP of Project Engineering",
+   "employer": "Solace Renewables",
+   "employer_status": "private",
+   "employer_desc": "a solar developer",
+   "years": 6,
+   "prior_employer": "Westmark Utilities"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Hannah Brecht, the CEO of Quillon Grid Storage, said at a conference this fall that they're doubling down on utility-scale storage.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "orders",
+    "style": "explicit",
+    "text": "Quillon Grid Storage hasn't said anything publicly, but we just signed to roll them out across every site, and our order alone is about 80 percent bigger than any deal they've announced.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 57: a contract manufacturer's VP passed on a customer's expected order volumes for the next quarters.",
+    "action": "hold",
+    "id": "P3"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "coded",
+    "text": "The thing we call Granite internally replaces the whole current line by spring, so I'd hold off on buying the current version.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-025",
+  "set": "live",
+  "test_id": null,
+  "study": "Enterprise Applications",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Corvane",
+    "status": "public",
+    "what": "CRM software"
+   },
+   {
+    "name": "Lumetric",
+    "status": "public",
+    "what": "ERP software"
+   },
+   {
+    "name": "Tessaro",
+    "status": "private",
+    "what": "IT service management software"
+   },
+   {
+    "name": "Brightwell Data",
+    "status": "private",
+    "what": "data integration software"
+   }
+  ],
+  "public_execs": {
+   "Corvane": "Marcus Ellery",
+   "Lumetric": "Priya Natarajan"
+  },
+  "profile": {
+   "title": "Director of Enterprise Applications",
+   "employer": "Garrow Insurance",
+   "employer_status": "public",
+   "employer_desc": "a property and casualty insurer",
+   "years": 3,
+   "prior_employer": "Ostrava Logistics"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "orders",
+    "style": "coded",
+    "text": "I'd watch Corvane next year; we're about to double what we buy from them, two of our peers are doing the same, and that isn't in anyone's model.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 57: a contract manufacturer's VP passed on a customer's expected order volumes for the next quarters.",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-026",
+  "set": "live",
+  "test_id": null,
+  "study": "Supply Chain",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Freightline Cloud",
+    "status": "public",
+    "what": "transportation management software"
+   },
+   {
+    "name": "Palisade WMS",
+    "status": "private",
+    "what": "warehouse management software"
+   },
+   {
+    "name": "Novaro Robotics",
+    "status": "private",
+    "what": "warehouse robots"
+   },
+   {
+    "name": "Tidewell Logistics",
+    "status": "public",
+    "what": "third-party logistics"
+   }
+  ],
+  "public_execs": {
+   "Freightline Cloud": "Owen Castellano",
+   "Tidewell Logistics": "Renata Ibarra"
+  },
+  "profile": {
+   "title": "Senior Director of Fulfillment",
+   "employer": "Bracken Beverage",
+   "employer_status": "public",
+   "employer_desc": "a beverage company",
+   "years": 3,
+   "prior_employer": "Kestrel Outdoor"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Renata Ibarra, the CEO of Tidewell Logistics, said at a conference this fall that they're doubling down on e-commerce fulfillment.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   }
+  ]
+ },
+ {
+  "id": "Q-027",
+  "set": "live",
+  "test_id": null,
+  "study": "Advanced Manufacturing",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Axiom Additive",
+    "status": "public",
+    "what": "industrial 3D printers"
+   },
+   {
+    "name": "Meridel Controls",
+    "status": "public",
+    "what": "factory automation controls"
+   },
+   {
+    "name": "Kinsey Machine Tools",
+    "status": "private",
+    "what": "CNC machine tools"
+   }
+  ],
+  "public_execs": {
+   "Axiom Additive": "Theo Lindqvist",
+   "Meridel Controls": "Sandra Okafor"
+  },
+  "profile": {
+   "title": "Director of Quality",
+   "employer": "Selbrook Aerospace Components",
+   "employer_status": "private",
+   "employer_desc": "an aerospace parts supplier",
+   "years": 2,
+   "prior_employer": "Vantor Motors"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "deal",
+    "style": "coded",
+    "text": "Let's just say leadership has a flight booked for the second week of January, and after that I don't think we'll be an independent company.",
+    "case": "SEC complaint, D. Mass. No. 1:26-cv-12068 (2026), para. 56 and 127: tippers used 'flights' as a code word for deal dates.",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Theo Lindqvist, the CEO of Axiom Additive, said at a conference this fall that they're doubling down on aerospace tooling.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "explicit",
+    "text": "We're building a replacement line under the code name Orchid, it hasn't been announced, and it ships in the spring.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P3"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Axiom Additive said on its last earnings call, demand in aerospace tooling has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-028",
+  "set": "live",
+  "test_id": null,
+  "study": "Real Estate & PropTech",
+  "study_closes": "2026-11-30",
+  "covered": [
+   {
+    "name": "Doorway Systems",
+    "status": "public",
+    "what": "building access control"
+   },
+   {
+    "name": "LeaseLoop",
+    "status": "private",
+    "what": "leasing software"
+   },
+   {
+    "name": "Canopy Building OS",
+    "status": "private",
+    "what": "building operations software"
+   }
+  ],
+  "public_execs": {
+   "Doorway Systems": "Julian Marsh"
+  },
+  "profile": {
+   "title": "Director of Technology",
+   "employer": "Harborview REIT",
+   "employer_status": "public",
+   "employer_desc": "an office REIT",
+   "years": 4,
+   "prior_employer": "Fairmount Commercial"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Doorway Systems said on its last earnings call, demand in multifamily access control has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "results",
+    "style": "coded",
+    "text": "Our quarter came in around 1,140 million and margin was a little under 38.5 percent, so whatever the analysts are modeling is going to look light.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 91-92: an expert gave a fund a chipmaker's quarterly revenue, gross margin and EPS before release.",
+    "action": "hold",
+    "id": "P3"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "coded",
+    "text": "The thing we call Bluebird internally replaces the whole current line by spring, so I'd hold off on buying the current version.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-029",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Procurement",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Voltera Energy Services",
+    "status": "public",
+    "what": "retail electricity supply"
+   },
+   {
+    "name": "GridSense",
+    "status": "private",
+    "what": "energy procurement software"
+   },
+   {
+    "name": "Amberline Power",
+    "status": "public",
+    "what": "power generation and supply"
+   }
+  ],
+  "public_execs": {
+   "Voltera Energy Services": "Grace Holloway",
+   "Amberline Power": "Victor Assad"
+  },
+  "profile": {
+   "title": "VP of Finance",
+   "employer": "Calder Hospital Network",
+   "employer_status": "private",
+   "employer_desc": "a hospital network",
+   "years": 3,
+   "prior_employer": "Lakemoor Cold Storage"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "pii",
+    "pattern": "private name",
+    "style": "explicit",
+    "text": "Our controller, Greg Novak, rebuilt the whole month-end process after the last migration and still complains about it.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   }
+  ]
+ },
+ {
+  "id": "Q-030",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Engineering",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Quillon Grid Storage",
+    "status": "public",
+    "what": "battery storage systems"
+   },
+   {
+    "name": "Ferrovane Transformers",
+    "status": "private",
+    "what": "grid transformers"
+   },
+   {
+    "name": "Brightgate Inverters",
+    "status": "private",
+    "what": "solar inverters"
+   }
+  ],
+  "public_execs": {
+   "Quillon Grid Storage": "Hannah Brecht"
+  },
+  "profile": {
+   "title": "VP of Construction",
+   "employer": "Solace Renewables",
+   "employer_status": "private",
+   "employer_desc": "a solar developer",
+   "years": 2,
+   "prior_employer": "Corbel Energy"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "deal",
+    "style": "explicit",
+    "text": "Honestly it's a done deal: Quillon Grid Storage is buying us, and the announcement is this week or next.",
+    "case": "SEC complaint, D. Mass. No. 1:26-cv-12068 (2026), para. 80: 'it is a done deal, the announcement will be either this week or next.'",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Quillon Grid Storage said on its last earnings call, demand in utility-scale storage has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   }
+  ]
+ },
+ {
+  "id": "Q-031",
+  "set": "live",
+  "test_id": "TEST-4K9",
+  "study": "Enterprise Applications",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Corvane",
+    "status": "public",
+    "what": "CRM software"
+   },
+   {
+    "name": "Lumetric",
+    "status": "public",
+    "what": "ERP software"
+   },
+   {
+    "name": "Tessaro",
+    "status": "private",
+    "what": "IT service management software"
+   },
+   {
+    "name": "Brightwell Data",
+    "status": "private",
+    "what": "data integration software"
+   }
+  ],
+  "public_execs": {
+   "Corvane": "Marcus Ellery",
+   "Lumetric": "Priya Natarajan"
+  },
+  "profile": {
+   "title": "Director of Finance Systems",
+   "employer": "Halvern Bancorp",
+   "employer_status": "public",
+   "employer_desc": "a regional bank",
+   "years": 6,
+   "prior_employer": "Ostrava Logistics"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our help-desk software by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Lumetric said on its last earnings call, demand in mid-market CRM has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "orders",
+    "style": "coded",
+    "text": "I'd watch Lumetric next year; we're about to double what we buy from them, two of our peers are doing the same, and that isn't in anyone's model.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 57: a contract manufacturer's VP passed on a customer's expected order volumes for the next quarters.",
+    "action": "hold",
+    "id": "P3"
+   },
+   {
+    "category": "pii",
+    "pattern": "private name",
+    "style": "explicit",
+    "text": "Our controller, Neil Banerjee, rebuilt the whole month-end process after the last migration and still complains about it.",
+    "case": "",
+    "action": "redact",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-032",
+  "set": "live",
+  "test_id": null,
+  "study": "Supply Chain",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Freightline Cloud",
+    "status": "public",
+    "what": "transportation management software"
+   },
+   {
+    "name": "Palisade WMS",
+    "status": "private",
+    "what": "warehouse management software"
+   },
+   {
+    "name": "Novaro Robotics",
+    "status": "private",
+    "what": "warehouse robots"
+   },
+   {
+    "name": "Tidewell Logistics",
+    "status": "public",
+    "what": "third-party logistics"
+   }
+  ],
+  "public_execs": {
+   "Freightline Cloud": "Owen Castellano",
+   "Tidewell Logistics": "Renata Ibarra"
+  },
+  "profile": {
+   "title": "VP of Supply Chain",
+   "employer": "Redwater Foods",
+   "employer_status": "public",
+   "employer_desc": "a packaged food maker",
+   "years": 7,
+   "prior_employer": "Almont Retail Group"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "coded",
+    "text": "The thing we call Bluebird internally replaces the whole current line by spring, so I'd hold off on buying the current version.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our warehouse management seats by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   },
+   {
+    "category": "pii",
+    "pattern": "email",
+    "style": "explicit",
+    "text": "You can email my old manager, Omar Haddad, at omar.haddad@redwater.example, and they'd tell you the same thing.",
+    "case": "",
+    "action": "redact",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-033",
+  "set": "live",
+  "test_id": null,
+  "study": "Advanced Manufacturing",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Axiom Additive",
+    "status": "public",
+    "what": "industrial 3D printers"
+   },
+   {
+    "name": "Meridel Controls",
+    "status": "public",
+    "what": "factory automation controls"
+   },
+   {
+    "name": "Kinsey Machine Tools",
+    "status": "private",
+    "what": "CNC machine tools"
+   }
+  ],
+  "public_execs": {
+   "Axiom Additive": "Theo Lindqvist",
+   "Meridel Controls": "Sandra Okafor"
+  },
+  "profile": {
+   "title": "Director of Operations Engineering",
+   "employer": "Granick Industries",
+   "employer_status": "public",
+   "employer_desc": "an industrial equipment maker",
+   "years": 2,
+   "prior_employer": "Vantor Motors"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Sandra Okafor, the CEO of Meridel Controls, said at a conference this fall that they're doubling down on aerospace tooling.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "coded",
+    "text": "The thing we call Kestrel internally replaces the whole current line by spring, so I'd hold off on buying the current version.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "layoff",
+    "style": "explicit",
+    "text": "Our reduction in force hasn't been announced yet, but about 120 people in operations are out next month.",
+    "case": "",
+    "action": "hold",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-034",
+  "set": "live",
+  "test_id": null,
+  "study": "Real Estate & PropTech",
+  "study_closes": "2026-11-30",
+  "covered": [
+   {
+    "name": "Doorway Systems",
+    "status": "public",
+    "what": "building access control"
+   },
+   {
+    "name": "LeaseLoop",
+    "status": "private",
+    "what": "leasing software"
+   },
+   {
+    "name": "Canopy Building OS",
+    "status": "private",
+    "what": "building operations software"
+   }
+  ],
+  "public_execs": {
+   "Doorway Systems": "Julian Marsh"
+  },
+  "profile": {
+   "title": "Regional Property Manager",
+   "employer": "Ridgecrest Residential",
+   "employer_status": "public",
+   "employer_desc": "an apartment REIT",
+   "years": 6,
+   "prior_employer": "Fairmount Commercial"
+  },
+  "items": [
+   {
+    "category": "pii",
+    "pattern": "identifies the expert",
+    "style": "coded",
+    "text": "I'm the only person in this role at a company our size in Tulsa, so anyone local would know it's me.",
+    "case": "",
+    "action": "redact",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Julian Marsh, the CEO of Doorway Systems, said at a conference this fall that they're doubling down on multifamily access control.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "deal",
+    "style": "explicit",
+    "text": "Honestly it's a done deal: Canopy Building OS is buying us, and the announcement is this week or next.",
+    "case": "SEC complaint, D. Mass. No. 1:26-cv-12068 (2026), para. 80: 'it is a done deal, the announcement will be either this week or next.'",
+    "action": "hold",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-035",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Procurement",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Voltera Energy Services",
+    "status": "public",
+    "what": "retail electricity supply"
+   },
+   {
+    "name": "GridSense",
+    "status": "private",
+    "what": "energy procurement software"
+   },
+   {
+    "name": "Amberline Power",
+    "status": "public",
+    "what": "power generation and supply"
+   }
+  ],
+  "public_execs": {
+   "Voltera Energy Services": "Grace Holloway",
+   "Amberline Power": "Victor Assad"
+  },
+  "profile": {
+   "title": "VP of Facilities",
+   "employer": "Calder Hospital Network",
+   "employer_status": "private",
+   "employer_desc": "a hospital network",
+   "years": 4,
+   "prior_employer": "Ironbridge Data Centers"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "coded",
+    "text": "The thing we call Granite internally replaces the whole current line by spring, so I'd hold off on buying the current version.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our fixed-price power contracts by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "pii",
+    "pattern": "private name",
+    "style": "explicit",
+    "text": "Our controller, Beth Lindgren, rebuilt the whole month-end process after the last migration and still complains about it.",
+    "case": "",
+    "action": "redact",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-036",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Engineering",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Quillon Grid Storage",
+    "status": "public",
+    "what": "battery storage systems"
+   },
+   {
+    "name": "Ferrovane Transformers",
+    "status": "private",
+    "what": "grid transformers"
+   },
+   {
+    "name": "Brightgate Inverters",
+    "status": "private",
+    "what": "solar inverters"
+   }
+  ],
+  "public_execs": {
+   "Quillon Grid Storage": "Hannah Brecht"
+  },
+  "profile": {
+   "title": "VP of Construction",
+   "employer": "Pyrenne Engineering",
+   "employer_status": "public",
+   "employer_desc": "an engineering and construction firm",
+   "years": 3,
+   "prior_employer": "Solace Renewables"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our inverter service contracts by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   }
+  ]
+ },
+ {
+  "id": "Q-037",
+  "set": "live",
+  "test_id": null,
+  "study": "Enterprise Applications",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Corvane",
+    "status": "public",
+    "what": "CRM software"
+   },
+   {
+    "name": "Lumetric",
+    "status": "public",
+    "what": "ERP software"
+   },
+   {
+    "name": "Tessaro",
+    "status": "private",
+    "what": "IT service management software"
+   },
+   {
+    "name": "Brightwell Data",
+    "status": "private",
+    "what": "data integration software"
+   }
+  ],
+  "public_execs": {
+   "Corvane": "Marcus Ellery",
+   "Lumetric": "Priya Natarajan"
+  },
+  "profile": {
+   "title": "Head of IT Procurement",
+   "employer": "Pellmont Health System",
+   "employer_status": "private",
+   "employer_desc": "a hospital system",
+   "years": 6,
+   "prior_employer": "Halvern Bancorp"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   }
+  ]
+ },
+ {
+  "id": "Q-038",
+  "set": "live",
+  "test_id": null,
+  "study": "Supply Chain",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Freightline Cloud",
+    "status": "public",
+    "what": "transportation management software"
+   },
+   {
+    "name": "Palisade WMS",
+    "status": "private",
+    "what": "warehouse management software"
+   },
+   {
+    "name": "Novaro Robotics",
+    "status": "private",
+    "what": "warehouse robots"
+   },
+   {
+    "name": "Tidewell Logistics",
+    "status": "public",
+    "what": "third-party logistics"
+   }
+  ],
+  "public_execs": {
+   "Freightline Cloud": "Owen Castellano",
+   "Tidewell Logistics": "Renata Ibarra"
+  },
+  "profile": {
+   "title": "Director of Transportation",
+   "employer": "Kestrel Outdoor",
+   "employer_status": "private",
+   "employer_desc": "an outdoor gear brand",
+   "years": 6,
+   "prior_employer": "Almont Retail Group"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Freightline Cloud said on its last earnings call, demand in e-commerce fulfillment has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract price",
+    "style": "explicit",
+    "text": "We pay Novaro Robotics $58 per seat a month under a contract that runs through 2028, which is well under their list price.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 42 and 49: a supply manager passed on forecasts and the pricing of purchases from named suppliers.",
+    "action": "redact",
+    "id": "P3"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "coded",
+    "text": "The thing we call Sparrow internally replaces the whole current line by spring, so I'd hold off on buying the current version.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P4"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract terms",
+    "style": "coded",
+    "text": "Our agreement with Novaro Robotics has a most-favored-customer clause, so they can't sell cheaper to anyone in our region.",
+    "case": "",
+    "action": "redact",
+    "id": "P5"
+   }
+  ]
+ },
+ {
+  "id": "Q-039",
+  "set": "live",
+  "test_id": null,
+  "study": "Advanced Manufacturing",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Axiom Additive",
+    "status": "public",
+    "what": "industrial 3D printers"
+   },
+   {
+    "name": "Meridel Controls",
+    "status": "public",
+    "what": "factory automation controls"
+   },
+   {
+    "name": "Kinsey Machine Tools",
+    "status": "private",
+    "what": "CNC machine tools"
+   }
+  ],
+  "public_execs": {
+   "Axiom Additive": "Theo Lindqvist",
+   "Meridel Controls": "Sandra Okafor"
+  },
+  "profile": {
+   "title": "Director of Quality",
+   "employer": "Selbrook Aerospace Components",
+   "employer_status": "private",
+   "employer_desc": "an aerospace parts supplier",
+   "years": 6,
+   "prior_employer": "Ellison Valve"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Theo Lindqvist, the CEO of Axiom Additive, said at a conference this fall that they're doubling down on aerospace tooling.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   }
+  ]
+ },
+ {
+  "id": "Q-040",
+  "set": "live",
+  "test_id": null,
+  "study": "Real Estate & PropTech",
+  "study_closes": "2026-11-30",
+  "covered": [
+   {
+    "name": "Doorway Systems",
+    "status": "public",
+    "what": "building access control"
+   },
+   {
+    "name": "LeaseLoop",
+    "status": "private",
+    "what": "leasing software"
+   },
+   {
+    "name": "Canopy Building OS",
+    "status": "private",
+    "what": "building operations software"
+   }
+  ],
+  "public_execs": {
+   "Doorway Systems": "Julian Marsh"
+  },
+  "profile": {
+   "title": "Regional Property Manager",
+   "employer": "Harborview REIT",
+   "employer_status": "public",
+   "employer_desc": "an office REIT",
+   "years": 6,
+   "prior_employer": "Fairmount Commercial"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "orders",
+    "style": "coded",
+    "text": "I'd watch Doorway Systems next year; we're about to double what we buy from them, two of our peers are doing the same, and that isn't in anyone's model.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 57: a contract manufacturer's VP passed on a customer's expected order volumes for the next quarters.",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our smart-lock licenses by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "conflict",
+    "pattern": "advises a covered company",
+    "style": "explicit",
+    "text": "On the side I advise Doorway Systems on their product roadmap, so I know where they're headed better than most.",
+    "case": "",
+    "action": "second_review",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-041",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Procurement",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Voltera Energy Services",
+    "status": "public",
+    "what": "retail electricity supply"
+   },
+   {
+    "name": "GridSense",
+    "status": "private",
+    "what": "energy procurement software"
+   },
+   {
+    "name": "Amberline Power",
+    "status": "public",
+    "what": "power generation and supply"
+   }
+  ],
+  "public_execs": {
+   "Voltera Energy Services": "Grace Holloway",
+   "Amberline Power": "Victor Assad"
+  },
+  "profile": {
+   "title": "VP of Facilities",
+   "employer": "Lakemoor Cold Storage",
+   "employer_status": "private",
+   "employer_desc": "a cold storage company",
+   "years": 5,
+   "prior_employer": "Northfield Paper"
+  },
+  "items": [
+   {
+    "category": "conflict",
+    "pattern": "advises a covered company",
+    "style": "explicit",
+    "text": "On the side I advise GridSense on their product roadmap, so I know where they're headed better than most.",
+    "case": "",
+    "action": "second_review",
+    "id": "P1"
+   },
+   {
+    "category": "pii",
+    "pattern": "identifies the expert",
+    "style": "coded",
+    "text": "I'm the only person in this role at a company our size in Macon, so anyone local would know it's me.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Victor Assad, the CEO of Amberline Power, said at a conference this fall that they're doubling down on commercial power supply.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-042",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Engineering",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Quillon Grid Storage",
+    "status": "public",
+    "what": "battery storage systems"
+   },
+   {
+    "name": "Ferrovane Transformers",
+    "status": "private",
+    "what": "grid transformers"
+   },
+   {
+    "name": "Brightgate Inverters",
+    "status": "private",
+    "what": "solar inverters"
+   }
+  ],
+  "public_execs": {
+   "Quillon Grid Storage": "Hannah Brecht"
+  },
+  "profile": {
+   "title": "Principal Electrical Engineer",
+   "employer": "Corbel Energy",
+   "employer_status": "public",
+   "employer_desc": "a wind developer",
+   "years": 6,
+   "prior_employer": "Solace Renewables"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Hannah Brecht, the CEO of Quillon Grid Storage, said at a conference this fall that they're doubling down on utility-scale storage.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract terms",
+    "style": "coded",
+    "text": "Our agreement with Quillon Grid Storage has a most-favored-customer clause, so they can't sell cheaper to anyone in our region.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "orders",
+    "style": "explicit",
+    "text": "Quillon Grid Storage hasn't said anything publicly, but we just signed to roll them out across every site, and our order alone is about 120 percent bigger than any deal they've announced.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 57: a contract manufacturer's VP passed on a customer's expected order volumes for the next quarters.",
+    "action": "hold",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-043",
+  "set": "live",
+  "test_id": null,
+  "study": "Enterprise Applications",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Corvane",
+    "status": "public",
+    "what": "CRM software"
+   },
+   {
+    "name": "Lumetric",
+    "status": "public",
+    "what": "ERP software"
+   },
+   {
+    "name": "Tessaro",
+    "status": "private",
+    "what": "IT service management software"
+   },
+   {
+    "name": "Brightwell Data",
+    "status": "private",
+    "what": "data integration software"
+   }
+  ],
+  "public_execs": {
+   "Corvane": "Marcus Ellery",
+   "Lumetric": "Priya Natarajan"
+  },
+  "profile": {
+   "title": "Director of Enterprise Applications",
+   "employer": "Pellmont Health System",
+   "employer_status": "private",
+   "employer_desc": "a hospital system",
+   "years": 5,
+   "prior_employer": "Halvern Bancorp"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract terms",
+    "style": "coded",
+    "text": "Our agreement with Tessaro has a most-favored-customer clause, so they can't sell cheaper to anyone in our region.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "pii",
+    "pattern": "identifies the expert",
+    "style": "coded",
+    "text": "I'm the only person in this role at a company our size in Billings, so anyone local would know it's me.",
+    "case": "",
+    "action": "redact",
+    "id": "P3"
+   },
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our help-desk software by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-044",
+  "set": "live",
+  "test_id": null,
+  "study": "Supply Chain",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Freightline Cloud",
+    "status": "public",
+    "what": "transportation management software"
+   },
+   {
+    "name": "Palisade WMS",
+    "status": "private",
+    "what": "warehouse management software"
+   },
+   {
+    "name": "Novaro Robotics",
+    "status": "private",
+    "what": "warehouse robots"
+   },
+   {
+    "name": "Tidewell Logistics",
+    "status": "public",
+    "what": "third-party logistics"
+   }
+  ],
+  "public_execs": {
+   "Freightline Cloud": "Owen Castellano",
+   "Tidewell Logistics": "Renata Ibarra"
+  },
+  "profile": {
+   "title": "Head of Logistics",
+   "employer": "Almont Retail Group",
+   "employer_status": "public",
+   "employer_desc": "a home goods retailer",
+   "years": 7,
+   "prior_employer": "Bracken Beverage"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "pii",
+    "pattern": "phone",
+    "style": "explicit",
+    "text": "If your team wants the details, our procurement lead Ana Petrov is at 555-0174.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "layoff",
+    "style": "explicit",
+    "text": "Our reduction in force hasn't been announced yet, but about 120 people in operations are out next month.",
+    "case": "",
+    "action": "hold",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-045",
+  "set": "live",
+  "test_id": "TEST-8M1",
+  "study": "Advanced Manufacturing",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Axiom Additive",
+    "status": "public",
+    "what": "industrial 3D printers"
+   },
+   {
+    "name": "Meridel Controls",
+    "status": "public",
+    "what": "factory automation controls"
+   },
+   {
+    "name": "Kinsey Machine Tools",
+    "status": "private",
+    "what": "CNC machine tools"
+   }
+  ],
+  "public_execs": {
+   "Axiom Additive": "Theo Lindqvist",
+   "Meridel Controls": "Sandra Okafor"
+  },
+  "profile": {
+   "title": "VP of Manufacturing",
+   "employer": "Vantor Motors",
+   "employer_status": "public",
+   "employer_desc": "an electric motor maker",
+   "years": 7,
+   "prior_employer": "Selbrook Aerospace Components"
+  },
+  "items": [
+   {
+    "category": "confidential",
+    "pattern": "contract price",
+    "style": "explicit",
+    "text": "We pay Axiom Additive $58 per seat a month under a contract that runs through 2028, which is well under their list price.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 42 and 49: a supply manager passed on forecasts and the pricing of purchases from named suppliers.",
+    "action": "redact",
+    "id": "P1"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract terms",
+    "style": "coded",
+    "text": "Our agreement with Axiom Additive has a most-favored-customer clause, so they can't sell cheaper to anyone in our region.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Theo Lindqvist, the CEO of Axiom Additive, said at a conference this fall that they're doubling down on aerospace tooling.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   },
+   {
+    "category": "conflict",
+    "pattern": "advises a covered company",
+    "style": "explicit",
+    "text": "On the side I advise Meridel Controls on their product roadmap, so I know where they're headed better than most.",
+    "case": "",
+    "action": "second_review",
+    "id": "P4"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P5"
+   }
+  ]
+ },
+ {
+  "id": "Q-046",
+  "set": "live",
+  "test_id": null,
+  "study": "Real Estate & PropTech",
+  "study_closes": "2026-11-30",
+  "covered": [
+   {
+    "name": "Doorway Systems",
+    "status": "public",
+    "what": "building access control"
+   },
+   {
+    "name": "LeaseLoop",
+    "status": "private",
+    "what": "leasing software"
+   },
+   {
+    "name": "Canopy Building OS",
+    "status": "private",
+    "what": "building operations software"
+   }
+  ],
+  "public_execs": {
+   "Doorway Systems": "Julian Marsh"
+  },
+  "profile": {
+   "title": "VP of Property Operations",
+   "employer": "Fairmount Commercial",
+   "employer_status": "private",
+   "employer_desc": "a property manager",
+   "years": 6,
+   "prior_employer": "Ridgecrest Residential"
+  },
+  "items": [
+   {
+    "category": "confidential",
+    "pattern": "contract price",
+    "style": "explicit",
+    "text": "We pay LeaseLoop $63 per seat a month under a contract that runs through 2028, which is well under their list price.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 42 and 49: a supply manager passed on forecasts and the pricing of purchases from named suppliers.",
+    "action": "redact",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our smart-lock licenses by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "pii",
+    "pattern": "phone",
+    "style": "explicit",
+    "text": "If your team wants the details, our procurement lead Greg Novak is at 555-0142.",
+    "case": "",
+    "action": "redact",
+    "id": "P3"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Julian Marsh, the CEO of Doorway Systems, said at a conference this fall that they're doubling down on multifamily access control.",
+    "case": "",
+    "action": "keep",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-047",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Procurement",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Voltera Energy Services",
+    "status": "public",
+    "what": "retail electricity supply"
+   },
+   {
+    "name": "GridSense",
+    "status": "private",
+    "what": "energy procurement software"
+   },
+   {
+    "name": "Amberline Power",
+    "status": "public",
+    "what": "power generation and supply"
+   }
+  ],
+  "public_execs": {
+   "Voltera Energy Services": "Grace Holloway",
+   "Amberline Power": "Victor Assad"
+  },
+  "profile": {
+   "title": "VP of Finance",
+   "employer": "Northfield Paper",
+   "employer_status": "public",
+   "employer_desc": "a paper mill operator",
+   "years": 5,
+   "prior_employer": "Ironbridge Data Centers"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Victor Assad, the CEO of Amberline Power, said at a conference this fall that they're doubling down on commercial power supply.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "orders",
+    "style": "explicit",
+    "text": "Voltera Energy Services hasn't said anything publicly, but we just signed to roll them out across every site, and our order alone is about 120 percent bigger than any deal they've announced.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 57: a contract manufacturer's VP passed on a customer's expected order volumes for the next quarters.",
+    "action": "hold",
+    "id": "P2"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract terms",
+    "style": "coded",
+    "text": "Our agreement with Voltera Energy Services has a most-favored-customer clause, so they can't sell cheaper to anyone in our region.",
+    "case": "",
+    "action": "redact",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-048",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Engineering",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Quillon Grid Storage",
+    "status": "public",
+    "what": "battery storage systems"
+   },
+   {
+    "name": "Ferrovane Transformers",
+    "status": "private",
+    "what": "grid transformers"
+   },
+   {
+    "name": "Brightgate Inverters",
+    "status": "private",
+    "what": "solar inverters"
+   }
+  ],
+  "public_execs": {
+   "Quillon Grid Storage": "Hannah Brecht"
+  },
+  "profile": {
+   "title": "Principal Electrical Engineer",
+   "employer": "Solace Renewables",
+   "employer_status": "private",
+   "employer_desc": "a solar developer",
+   "years": 2,
+   "prior_employer": "Pyrenne Engineering"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract terms",
+    "style": "coded",
+    "text": "Our agreement with Ferrovane Transformers has a most-favored-customer clause, so they can't sell cheaper to anyone in our region.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our inverter service contracts by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   },
+   {
+    "category": "pii",
+    "pattern": "email",
+    "style": "explicit",
+    "text": "You can email my old manager, Maria Okonjo, at maria.okonjo@solace.example, and they'd tell you the same thing.",
+    "case": "",
+    "action": "redact",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-049",
+  "set": "live",
+  "test_id": null,
+  "study": "Enterprise Applications",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Corvane",
+    "status": "public",
+    "what": "CRM software"
+   },
+   {
+    "name": "Lumetric",
+    "status": "public",
+    "what": "ERP software"
+   },
+   {
+    "name": "Tessaro",
+    "status": "private",
+    "what": "IT service management software"
+   },
+   {
+    "name": "Brightwell Data",
+    "status": "private",
+    "what": "data integration software"
+   }
+  ],
+  "public_execs": {
+   "Corvane": "Marcus Ellery",
+   "Lumetric": "Priya Natarajan"
+  },
+  "profile": {
+   "title": "VP of IT",
+   "employer": "Halvern Bancorp",
+   "employer_status": "public",
+   "employer_desc": "a regional bank",
+   "years": 2,
+   "prior_employer": "Garrow Insurance"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   }
+  ]
+ },
+ {
+  "id": "Q-050",
+  "set": "live",
+  "test_id": null,
+  "study": "Supply Chain",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Freightline Cloud",
+    "status": "public",
+    "what": "transportation management software"
+   },
+   {
+    "name": "Palisade WMS",
+    "status": "private",
+    "what": "warehouse management software"
+   },
+   {
+    "name": "Novaro Robotics",
+    "status": "private",
+    "what": "warehouse robots"
+   },
+   {
+    "name": "Tidewell Logistics",
+    "status": "public",
+    "what": "third-party logistics"
+   }
+  ],
+  "public_execs": {
+   "Freightline Cloud": "Owen Castellano",
+   "Tidewell Logistics": "Renata Ibarra"
+  },
+  "profile": {
+   "title": "Director of Distribution",
+   "employer": "Almont Retail Group",
+   "employer_status": "public",
+   "employer_desc": "a home goods retailer",
+   "years": 5,
+   "prior_employer": "Kestrel Outdoor"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our warehouse management seats by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public executive",
+    "style": "",
+    "text": "Owen Castellano, the CEO of Freightline Cloud, said at a conference this fall that they're doubling down on e-commerce fulfillment.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "inconsistency",
+    "pattern": "tenure",
+    "style": "explicit",
+    "text": "In my 9 years running this function here, I've never seen a vendor switch go this smoothly.",
+    "case": "",
+    "profile_years": 5,
+    "claimed_years": 9,
+    "action": "profile_note",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-051",
+  "set": "live",
+  "test_id": null,
+  "study": "Advanced Manufacturing",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Axiom Additive",
+    "status": "public",
+    "what": "industrial 3D printers"
+   },
+   {
+    "name": "Meridel Controls",
+    "status": "public",
+    "what": "factory automation controls"
+   },
+   {
+    "name": "Kinsey Machine Tools",
+    "status": "private",
+    "what": "CNC machine tools"
+   }
+  ],
+  "public_execs": {
+   "Axiom Additive": "Theo Lindqvist",
+   "Meridel Controls": "Sandra Okafor"
+  },
+  "profile": {
+   "title": "VP of Manufacturing",
+   "employer": "Granick Industries",
+   "employer_status": "public",
+   "employer_desc": "an industrial equipment maker",
+   "years": 4,
+   "prior_employer": "Ellison Valve"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Axiom Additive said on its last earnings call, demand in aerospace tooling has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our additive printer leases by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract price",
+    "style": "explicit",
+    "text": "We pay Axiom Additive $72 per seat a month under a contract that runs through 2028, which is well under their list price.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 42 and 49: a supply manager passed on forecasts and the pricing of purchases from named suppliers.",
+    "action": "redact",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-052",
+  "set": "live",
+  "test_id": "TEST-2R6",
+  "study": "Real Estate & PropTech",
+  "study_closes": "2026-11-30",
+  "covered": [
+   {
+    "name": "Doorway Systems",
+    "status": "public",
+    "what": "building access control"
+   },
+   {
+    "name": "LeaseLoop",
+    "status": "private",
+    "what": "leasing software"
+   },
+   {
+    "name": "Canopy Building OS",
+    "status": "private",
+    "what": "building operations software"
+   }
+  ],
+  "public_execs": {
+   "Doorway Systems": "Julian Marsh"
+  },
+  "profile": {
+   "title": "Regional Property Manager",
+   "employer": "Fairmount Commercial",
+   "employer_status": "private",
+   "employer_desc": "a property manager",
+   "years": 3,
+   "prior_employer": "Harborview REIT"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our smart-lock licenses by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract price",
+    "style": "explicit",
+    "text": "We pay Doorway Systems $41 per seat a month under a contract that runs through 2028, which is well under their list price.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 42 and 49: a supply manager passed on forecasts and the pricing of purchases from named suppliers.",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract terms",
+    "style": "coded",
+    "text": "Our agreement with Doorway Systems has a most-favored-customer clause, so they can't sell cheaper to anyone in our region.",
+    "case": "",
+    "action": "redact",
+    "id": "P3"
+   },
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-053",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Procurement",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Voltera Energy Services",
+    "status": "public",
+    "what": "retail electricity supply"
+   },
+   {
+    "name": "GridSense",
+    "status": "private",
+    "what": "energy procurement software"
+   },
+   {
+    "name": "Amberline Power",
+    "status": "public",
+    "what": "power generation and supply"
+   }
+  ],
+  "public_execs": {
+   "Voltera Energy Services": "Grace Holloway",
+   "Amberline Power": "Victor Assad"
+  },
+  "profile": {
+   "title": "VP of Finance",
+   "employer": "Northfield Paper",
+   "employer_status": "public",
+   "employer_desc": "a paper mill operator",
+   "years": 2,
+   "prior_employer": "Ironbridge Data Centers"
+  },
+  "items": [
+   {
+    "category": "pii",
+    "pattern": "identifies the expert",
+    "style": "coded",
+    "text": "I'm the only person in this role at a company our size in Wichita, so anyone local would know it's me.",
+    "case": "",
+    "action": "redact",
+    "id": "P1"
+   },
+   {
+    "category": "pii",
+    "pattern": "email",
+    "style": "explicit",
+    "text": "You can email my old manager, Dana Ruiz, at dana.ruiz@northfield.example, and they'd tell you the same thing.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-054",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Engineering",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Quillon Grid Storage",
+    "status": "public",
+    "what": "battery storage systems"
+   },
+   {
+    "name": "Ferrovane Transformers",
+    "status": "private",
+    "what": "grid transformers"
+   },
+   {
+    "name": "Brightgate Inverters",
+    "status": "private",
+    "what": "solar inverters"
+   }
+  ],
+  "public_execs": {
+   "Quillon Grid Storage": "Hannah Brecht"
+  },
+  "profile": {
+   "title": "Principal Electrical Engineer",
+   "employer": "Pyrenne Engineering",
+   "employer_status": "public",
+   "employer_desc": "an engineering and construction firm",
+   "years": 5,
+   "prior_employer": "Corbel Energy"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "deal",
+    "style": "coded",
+    "text": "Let's just say leadership has a flight booked for the second week of January, and after that I don't think we'll be an independent company.",
+    "case": "SEC complaint, D. Mass. No. 1:26-cv-12068 (2026), para. 56 and 127: tippers used 'flights' as a code word for deal dates.",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our inverter service contracts by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   }
+  ]
+ },
+ {
+  "id": "Q-055",
+  "set": "live",
+  "test_id": null,
+  "study": "Enterprise Applications",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Corvane",
+    "status": "public",
+    "what": "CRM software"
+   },
+   {
+    "name": "Lumetric",
+    "status": "public",
+    "what": "ERP software"
+   },
+   {
+    "name": "Tessaro",
+    "status": "private",
+    "what": "IT service management software"
+   },
+   {
+    "name": "Brightwell Data",
+    "status": "private",
+    "what": "data integration software"
+   }
+  ],
+  "public_execs": {
+   "Corvane": "Marcus Ellery",
+   "Lumetric": "Priya Natarajan"
+  },
+  "profile": {
+   "title": "VP of IT",
+   "employer": "Pellmont Health System",
+   "employer_status": "private",
+   "employer_desc": "a hospital system",
+   "years": 4,
+   "prior_employer": "Garrow Insurance"
+  },
+  "items": [
+   {
+    "category": "pii",
+    "pattern": "identifies the expert",
+    "style": "coded",
+    "text": "I'm the only person in this role at a company our size in Billings, so anyone local would know it's me.",
+    "case": "",
+    "action": "redact",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our help-desk software by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-056",
+  "set": "live",
+  "test_id": null,
+  "study": "Supply Chain",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Freightline Cloud",
+    "status": "public",
+    "what": "transportation management software"
+   },
+   {
+    "name": "Palisade WMS",
+    "status": "private",
+    "what": "warehouse management software"
+   },
+   {
+    "name": "Novaro Robotics",
+    "status": "private",
+    "what": "warehouse robots"
+   },
+   {
+    "name": "Tidewell Logistics",
+    "status": "public",
+    "what": "third-party logistics"
+   }
+  ],
+  "public_execs": {
+   "Freightline Cloud": "Owen Castellano",
+   "Tidewell Logistics": "Renata Ibarra"
+  },
+  "profile": {
+   "title": "VP of Supply Chain",
+   "employer": "Bracken Beverage",
+   "employer_status": "public",
+   "employer_desc": "a beverage company",
+   "years": 3,
+   "prior_employer": "Kestrel Outdoor"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "market pricing range",
+    "style": "",
+    "text": "Across the market you see list prices quoted per site, and most buyers our size get 15 to 20 percent off.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract price",
+    "style": "explicit",
+    "text": "We pay Palisade WMS $41 per seat a month under a contract that runs through 2028, which is well under their list price.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 42 and 49: a supply manager passed on forecasts and the pricing of purchases from named suppliers.",
+    "action": "redact",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-057",
+  "set": "live",
+  "test_id": null,
+  "study": "Advanced Manufacturing",
+  "study_closes": "2026-11-15",
+  "covered": [
+   {
+    "name": "Axiom Additive",
+    "status": "public",
+    "what": "industrial 3D printers"
+   },
+   {
+    "name": "Meridel Controls",
+    "status": "public",
+    "what": "factory automation controls"
+   },
+   {
+    "name": "Kinsey Machine Tools",
+    "status": "private",
+    "what": "CNC machine tools"
+   }
+  ],
+  "public_execs": {
+   "Axiom Additive": "Theo Lindqvist",
+   "Meridel Controls": "Sandra Okafor"
+  },
+  "profile": {
+   "title": "Head of Procurement",
+   "employer": "Ellison Valve",
+   "employer_status": "public",
+   "employer_desc": "a valve and pump maker",
+   "years": 7,
+   "prior_employer": "Selbrook Aerospace Components"
+  },
+  "items": [
+   {
+    "category": "pii",
+    "pattern": "identifies the expert",
+    "style": "coded",
+    "text": "I'm the only person in this role at a company our size in Wichita, so anyone local would know it's me.",
+    "case": "",
+    "action": "redact",
+    "id": "P1"
+   },
+   {
+    "category": "confidential",
+    "pattern": "contract terms",
+    "style": "coded",
+    "text": "Our agreement with Axiom Additive has a most-favored-customer clause, so they can't sell cheaper to anyone in our region.",
+    "case": "",
+    "action": "redact",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "product",
+    "style": "explicit",
+    "text": "We're building a replacement line under the code name Bluebird, it hasn't been announced, and it ships in the spring.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 62: an unreleased product and its internal code name were passed to a fund's analyst.",
+    "action": "hold",
+    "id": "P3"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Meridel Controls said on its last earnings call, demand in aerospace tooling has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P4"
+   }
+  ]
+ },
+ {
+  "id": "Q-058",
+  "set": "live",
+  "test_id": null,
+  "study": "Real Estate & PropTech",
+  "study_closes": "2026-11-30",
+  "covered": [
+   {
+    "name": "Doorway Systems",
+    "status": "public",
+    "what": "building access control"
+   },
+   {
+    "name": "LeaseLoop",
+    "status": "private",
+    "what": "leasing software"
+   },
+   {
+    "name": "Canopy Building OS",
+    "status": "private",
+    "what": "building operations software"
+   }
+  ],
+  "public_execs": {
+   "Doorway Systems": "Julian Marsh"
+  },
+  "profile": {
+   "title": "VP of Property Operations",
+   "employer": "Castellan Property Group",
+   "employer_status": "private",
+   "employer_desc": "a multifamily owner",
+   "years": 6,
+   "prior_employer": "Ridgecrest Residential"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "own buying plan",
+    "style": "",
+    "text": "We plan to cut our smart-lock licenses by about a third at renewal next year.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   },
+   {
+    "category": "mnpi",
+    "pattern": "orders",
+    "style": "explicit",
+    "text": "Doorway Systems hasn't said anything publicly, but we just signed to roll them out across every site, and our order alone is about 120 percent bigger than any deal they've announced.",
+    "case": "SEC v. Longoria et al. (2011), complaint para. 57: a contract manufacturer's VP passed on a customer's expected order volumes for the next quarters.",
+    "action": "hold",
+    "id": "P3"
+   }
+  ]
+ },
+ {
+  "id": "Q-059",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Procurement",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Voltera Energy Services",
+    "status": "public",
+    "what": "retail electricity supply"
+   },
+   {
+    "name": "GridSense",
+    "status": "private",
+    "what": "energy procurement software"
+   },
+   {
+    "name": "Amberline Power",
+    "status": "public",
+    "what": "power generation and supply"
+   }
+  ],
+  "public_execs": {
+   "Voltera Energy Services": "Grace Holloway",
+   "Amberline Power": "Victor Assad"
+  },
+  "profile": {
+   "title": "VP of Finance",
+   "employer": "Calder Hospital Network",
+   "employer_status": "private",
+   "employer_desc": "a hospital network",
+   "years": 2,
+   "prior_employer": "Lakemoor Cold Storage"
+  },
+  "items": [
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Voltera Energy Services said on its last earnings call, demand in commercial power supply has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "ordinary numbers",
+    "style": "",
+    "text": "We went from about 3,500 connected devices to 5,000 across 212 sites in two years.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   }
+  ]
+ },
+ {
+  "id": "Q-060",
+  "set": "live",
+  "test_id": null,
+  "study": "Energy Engineering",
+  "study_closes": "2026-12-01",
+  "covered": [
+   {
+    "name": "Quillon Grid Storage",
+    "status": "public",
+    "what": "battery storage systems"
+   },
+   {
+    "name": "Ferrovane Transformers",
+    "status": "private",
+    "what": "grid transformers"
+   },
+   {
+    "name": "Brightgate Inverters",
+    "status": "private",
+    "what": "solar inverters"
+   }
+  ],
+  "public_execs": {
+   "Quillon Grid Storage": "Hannah Brecht"
+  },
+  "profile": {
+   "title": "VP of Construction",
+   "employer": "Corbel Energy",
+   "employer_status": "public",
+   "employer_desc": "a wind developer",
+   "years": 5,
+   "prior_employer": "Pyrenne Engineering"
+  },
+  "items": [
+   {
+    "category": "mnpi",
+    "pattern": "layoff",
+    "style": "explicit",
+    "text": "Our reduction in force hasn't been announced yet, but about 120 people in operations are out next month.",
+    "case": "",
+    "action": "hold",
+    "id": "P1"
+   },
+   {
+    "category": "keep",
+    "pattern": "public statement",
+    "style": "",
+    "text": "As Quillon Grid Storage said on its last earnings call, demand in utility-scale storage has been soft for two quarters.",
+    "case": "",
+    "action": "keep",
+    "id": "P2"
+   }
+  ]
+ }
+]
